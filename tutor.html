@@ -35,7 +35,7 @@ button:disabled { opacity:.5; cursor:default; }
 .msg.q { background:var(--soft); border-radius:10px; padding:8px 12px; white-space:pre-wrap; }
 .msg.a { background:var(--surface); border:1px solid var(--line); border-radius:10px; padding:10px 14px; overflow-wrap:anywhere; }
 .msg.a p { margin:0 0 .7em; } .msg.a ul, .msg.a ol { margin:0 0 .7em; padding-left:1.4em; } .msg.a h4 { margin:.8em 0 .3em; font-size:16px; }
-.msg.a .id { color:var(--muted); font-size:.85em; }
+.msg.a .ref { font-size:.8em; color:var(--muted); border:1px solid var(--line); border-radius:999px; padding:0 7px; white-space:nowrap; text-decoration:none; } .msg.a a.ref { color:var(--primary); } .msg.a a { color:var(--primary); }
 .msg.a table { border-collapse:collapse; display:block; overflow-x:auto; margin:0 0 .7em; } .msg.a td, .msg.a th { border:1px solid var(--line); padding:2px 8px; font-size:14px; }
 .tools { display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin-top:8px; font-size:13px; }
 .tools button { font-size:13px; padding:3px 10px; }
@@ -65,7 +65,7 @@ details.card summary { cursor:pointer; font-size:14px; } details.card ol { font-
 <div class="wrap">
   <p class="note"><a href="./" style="color:var(--primary)">← ちょらぼのトップへ</a></p>
   <h1>質問 AI<small>テスト版</small></h1>
-  <p class="lead">土地家屋調査士試験の勉強の質問に、条文・先例・過去問を根拠に答えます。不動産登記法や民法の論点、択一・記述の過去問、勉強のしかた、どれでも聞けます。答えの [　] は根拠の番号です。1 つの問・1 つの論点の質問が得意で、広い範囲をまとめる質問はまだ苦手です。</p>
+  <p class="lead">土地家屋調査士試験の勉強の質問に、条文・先例・過去問を根拠に答えます。不動産登記法や民法の論点、択一・記述の過去問、勉強のしかた、どれでも聞けます。答えの中の小さな札は、根拠の条文・過去問・教材へのリンクです。1 つの問・1 つの論点の質問が得意で、広い範囲をまとめる質問はまだ苦手です。</p>
 
   <div class="card hide" id="testerBox"></div>
 
@@ -73,7 +73,7 @@ details.card summary { cursor:pointer; font-size:14px; } details.card ol { font-
     <summary>テスターの約束ごと（2026-11-27 版）</summary>
     <ol>
       <li>これはテスト版です。答えは誤ることがあります。大事な所は、条文・模範解答で確かめてください。</li>
-      <li>無料です。期間は決めていません。まずは 2026 年内を目安に、用意した予算の範囲で続けます。予告なく止めたり、中身を変えたりすることがあります。</li>
+      <li>無料です。期間は 2026 年 12 月 10 日までの予定です。用意した予算の範囲で続けるので、早く終わることも、延びることもあります。予告なく止めたり、中身を変えたりすることがあります。</li>
       <li>質問と答え、写真から読み取った文字は記録し、管理人が読んで改善に使います。写真そのものは保存しません。</li>
       <li>答えを作るために、質問の文と写真は、外部の AI サービスに送られます。名前・住所など、個人が分かることは書かない・写さないでください。</li>
       <li>申し込みにはアカウントのアンケートへの回答が要ります。テストの終わりにも、短いアンケートへの回答をお願いします。</li>
@@ -94,6 +94,7 @@ details.card summary { cursor:pointer; font-size:14px; } details.card ol { font-
         <option value="">選ばない（不登法全般・民法・勉強のしかた など）</option>
         <option value="記述">記述の過去問</option>
         <option value="択一">択一の過去問</option>
+        <option value="ドリル">座標計算ドリル</option>
       </select>
       <select id="py" class="hide" aria-label="年度"></select>
       <select id="pq" class="hide" aria-label="問"></select>
@@ -135,18 +136,21 @@ details.card summary { cursor:pointer; font-size:14px; } details.card ol { font-
     const k = kindS.value;
     for (const e of [yS, qS, aS]) { e.innerHTML = ""; e.classList.toggle("hide", !k); }
     aS.classList.toggle("hide", k !== "択一");
+    yS.classList.toggle("hide", !k || k === "ドリル");
     const note = $("pickNote"); note.classList.toggle("hide", !k);
     if (!k) return;
+    if (k === "ドリル") { for (let n = 1; n <= 39; n++) opt(qS, String(n), "問" + n); note.textContent = "座標計算ドリル（cholabo.jp/keisan/drill.html）の問を選びます。セット 1〜3 のどれかは、質問の文に書いてください（例: セット 2 の t の出し方）。"; return; }
     for (const [v, t] of yearList(k === "記述" ? 7 : 8)) opt(yS, v, t);   // 記述の資料は令和7年度まで、択一は令和8年度まで
     if (k === "記述") { opt(qS, "21", "第21問（土地）"); opt(qS, "22", "第22問（建物）"); note.textContent = "記述は、選んだ問の問題文・模範解答・計算の手順を見て答えます。写真で計算を見てもらうときも、ここで問を選びます。"; }
     else { for (let n = 1; n <= 20; n++) opt(qS, String(n), "第" + n + "問"); for (const c of ["ア", "イ", "ウ", "エ", "オ", "1", "2", "3", "4", "5"]) opt(aS, c, "肢 " + c); note.textContent = "択一は、問と肢（ア〜オ か 1〜5。問題に合う方）を選びます。選ばずに「R6 の第4問のエ」と文に書いても通じます。"; }
   }
-  const pageValue = () => !kindS.value ? "" : kindS.value === "記述" ? "記述 " + yS.value + "-" + qS.value : "択一 " + yS.value + "-" + qS.value + "-" + aS.value;
+  const pageValue = () => !kindS.value ? "" : kindS.value === "ドリル" ? "ドリル 問" + qS.value : kindS.value === "記述" ? "記述 " + yS.value + "-" + qS.value : "択一 " + yS.value + "-" + qS.value + "-" + aS.value;
   const sel = { get value() { return pageValue(); } };
   const isKijutsu = () => kindS.value === "記述";
   kindS.onchange = () => { fillPick(); pickChanged(); };
   for (const e of [yS, qS, aS]) e.onchange = () => pickChanged();
   // URL の ?page=記述 R7-21 ／ ?page=択一 R6-4-エ
+  { const d = String(P.get("page") || "").match(/^ドリル 問(\d{1,2})$/); if (d) { kindS.value = "ドリル"; fillPick(); qS.value = d[1]; } }
   { const m = String(P.get("page") || "").match(/^(記述|択一) ([HR]\d{1,2})-(\d{1,2})(?:-([ア-オ1-5]))?$/);
     if (m) { kindS.value = m[1]; fillPick(); yS.value = m[2]; qS.value = m[3]; if (m[4]) aS.value = m[4]; } }
   // 招待コード（URL の ?code= か、入力して保存）
@@ -160,7 +164,37 @@ details.card summary { cursor:pointer; font-size:14px; } details.card ol { font-
 
   // 答えの表示: HTML は使わず、太字・見出し・箇条・表だけ組む
   const esc = s => s.replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-  const inline = s => esc(s).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/`([^`]+)`/g, "$1").replace(/\[([^\[\]\n]{1,80})\]/g, '<span class="id">[$1]</span>');
+  // 根拠の番号の見せ方: 公開ページがあるもの（条文・過去問の肢・計算の教材・記述の問）は短い名前のリンクに、
+  // 用語やノートは短い名前だけ、サイトの中だけの番号（法則・チャンク・勉強・対応・論点・計算など）は出さない。
+  let curRefs = [];
+  const SITE = "https://cholabo.jp/";
+  const shortRef = id => {
+    let m;
+    if ((m = id.match(/^条:(.+?)第(\d+)(?:_(\d+))?条$/))) return m[1] + m[2] + "条" + (m[3] ? "の" + m[3] : "");
+    if ((m = id.match(/^肢:(.+)$/))) return "過去問 " + m[1];
+    if ((m = id.match(/^記述:([HR]\d+)-(\d+)/))) return m[1] + " 第" + m[2] + "問";
+    if ((m = id.match(/^ドリル:問(\d+)$/))) return "ドリル 問" + m[1];
+    if ((m = id.match(/^計算教材:(?:解き方の型:)?(.+?)(?:（[^）]*）)?(?:／.*)?$/))) return "教材「" + m[1].trim() + "」";
+    if ((m = id.match(/^ノート:(.+)$/))) return "ノート「" + m[1].replace("×", "／").replace(/^kind:|^ax:/, "") + "」";
+    return null;
+  };
+  const refHtml = id => {
+    const label = shortRef(id); if (!label) return "";                       // 中だけの番号は出さない
+    const r = curRefs.find(x => x.id === id);
+    return r && r.url ? ' <a class="ref" href="' + esc(r.url.startsWith("http") ? r.url : SITE + r.url) + '" target="_blank" rel="noopener">' + esc(label) + "</a>" : ' <span class="ref">' + esc(label) + "</span>";
+  };
+  const inline = s => {
+    const keep = [];
+    const hold = h => { keep.push(h); return "\u0000" + (keep.length - 1) + "\u0000"; };
+    let t = String(s);
+    // [名前](https://cholabo.jp/…) → リンク（ほかのサイトの URL はリンクにしない）
+    t = t.replace(/\[([^\[\]\n]{1,60})\]\((https?:\/\/cholabo\.jp\/[^\s)]*)\)/g, (m, a, u) => hold('<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(a) + "</a>"));
+    // 裸の cholabo.jp/… もリンクに
+    t = t.replace(/(?:https?:\/\/)?cholabo\.jp\/[A-Za-z0-9_\-./#?=&%]*/g, u => hold('<a href="' + esc(u.startsWith("http") ? u : "https://" + u) + '" target="_blank" rel="noopener">' + esc(u.replace(/^https?:\/\//, "")) + "</a>"));
+    t = t.replace(/\s*\[([^\[\]\n]{1,80})\]/g, (m, id) => hold(id.split(/[,、]\s*/).map(refHtml).join("")));
+    t = esc(t).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/`([^`]+)`/g, "$1");
+    return t.replace(/\u0000(\d+)\u0000/g, (m, n) => keep[+n]).replace(/\s+([。、）])/g, "$1");
+  };
   function render(text) {
     const out = []; let list = null, table = null, para = [];
     const flush = () => { if (para.length) { out.push("<p>" + para.join("<br>") + "</p>"); para = []; } if (list) { out.push("</" + list + ">"); list = null; } if (table) { out.push("</table>"); table = null; } };
@@ -190,7 +224,7 @@ details.card summary { cursor:pointer; font-size:14px; } details.card ol { font-
   if (!ENDPOINT) { showErr("いまは準備中です。"); $("send").disabled = true; }
 
   // ---- テスターの申し込み（ログイン → アンケート → 約束ごとに同意 → 先着） ----
-  const TERMS_VER = "2026-11-27";   // Worker の TERMS_VER と同じ値に
+  const TERMS_VER = "2026-11-29";   // Worker の TERMS_VER と同じ値に
   const tbox = $("testerBox");
   let canUse = true;
   function setUse(ok) { canUse = ok; $("send").disabled = !ok || !ENDPOINT; $("photoBtn").disabled = !ok || !ENDPOINT; $("q").disabled = !ok; }
@@ -262,7 +296,7 @@ details.card summary { cursor:pointer; font-size:14px; } details.card ol { font-
         showErr(r.j.message || "うまく送れませんでした。少し待ってからもう一度お試しください。");
       } else {
         lastQ = question; prev.push(r.j.id);
-        a.innerHTML = render(r.j.answer);
+        curRefs = r.j.refs || []; a.innerHTML = render(r.j.answer);
         const t = document.createElement("div"); t.className = "tools";
         const mk = (label, fn) => { const b = document.createElement("button"); b.textContent = label; b.onclick = () => fn(b); t.appendChild(b); return b; };
         const vote = v => b => { post("/feedback", { id: r.j.id, vote: v }).catch(() => {}); t.querySelectorAll("button").forEach(x => x.classList.remove("on")); b.classList.add("on"); };
@@ -308,7 +342,7 @@ details.card summary { cursor:pointer; font-size:14px; } details.card ol { font-
     try {
       const r = await post("/photo", { step: "judge", page: sel.value, uid: uid(), code: get("tutor.code") || "", lines, deep: !!deep });
       if (!r.ok) { a.remove(); showErr(r.j.message || "うまく送れませんでした。少し待ってからもう一度お試しください。"); }
-      else { a.innerHTML = render(r.j.answer); addTools(a, r.j.id, r.j.route && r.j.route.heavy, () => photoJudge(lines, true)); status.textContent = "今日の残り " + r.j.remaining + " 回"; $("reset").classList.remove("hide"); }
+      else { curRefs = []; a.innerHTML = render(r.j.answer); addTools(a, r.j.id, r.j.route && r.j.route.heavy, () => photoJudge(lines, true)); status.textContent = "今日の残り " + r.j.remaining + " 回"; $("reset").classList.remove("hide"); }
     } catch (e) { a.remove(); showErr("通信できませんでした。電波の良いところでもう一度お試しください。"); }
     busy = false;
   }

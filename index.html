@@ -70,6 +70,17 @@
     <!-- ハブ（案 2026-09-24）。択一の出題モードの下に、記述・読みもの・動画・データベースを同じ形の入口で並べる。
          色は持たせず、群ごとに小見出し。準備中のものは薄く出して押せない -->
     <nav id="hub" class="hub" aria-label="コンテンツ">
+      <!-- 質問 AI（テスト版、2026-11-27）。ログインして申し込んだ先着のテスターだけが使える。正本は experiments/kijutsu_ai/qa_kijutsu/web/tutor.html -->
+      <section class="hub-group">
+        <h2 class="db-heading">質問</h2>
+        <div class="db-grid">
+          <a class="db-btn" href="tutor.html">
+            <span class="db-btn-mark" aria-hidden="true">問</span>
+            <span class="db-btn-name">質問 AI</span>
+            <span class="db-btn-sub">テスト版・先着 20 人</span>
+          </a>
+        </div>
+      </section>
       <section class="hub-group">
         <h2 class="db-heading">記述</h2>
         <div class="db-grid">
@@ -134,6 +145,7 @@
     <section id="updates" class="updates" aria-label="更新情報">
       <h2 class="updates-heading">更新</h2>
       <ul class="updates-list">
+        <li><time datetime="2026-11-29">11/29</time>質問 AI（テスト版）を公開。ログインして申し込んだ先着 20 人</li>
         <li><time datetime="2026-11-28">11/28</time>座標計算の入門・応用編・ドリルを、x や θ を使う式に直した</li>
         <li><time datetime="2026-11-27">11/27</time>H20-14-エ の問題文・H19-12-ア の解説を修正（違和感報告から）</li>
         <li><time datetime="2026-11-25">11/25</time>測量士補の一問一答と計算問題 165 問の解説を公開（ログイン・報告つき）</li>
