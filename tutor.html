@@ -192,7 +192,8 @@ details.card summary { cursor:pointer; font-size:14px; } details.card ol { font-
     t = t.replace(/\[([^\[\]\n]{1,60})\]\((https?:\/\/cholabo\.jp\/[^\s)]*)\)/g, (m, a, u) => hold('<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(a) + "</a>"));
     // 裸の cholabo.jp/… もリンクに
     t = t.replace(/(?:https?:\/\/)?cholabo\.jp\/[A-Za-z0-9_\-./#?=&%]*/g, u => hold('<a href="' + esc(u.startsWith("http") ? u : "https://" + u) + '" target="_blank" rel="noopener">' + esc(u.replace(/^https?:\/\//, "")) + "</a>"));
-    t = t.replace(/\s*\[([^\[\]\n]{1,80})\]/g, (m, id) => hold(id.split(/[,、]\s*/).map(refHtml).join("")));
+    t = t.replace(/\s*\[([^\[\]\n]{1,80})\]/g, (m, id) => { const x = id.split(/[,、]\s*/).map(refHtml).join(""); return x ? hold(x) : ""; });
+    t = t.replace(/（\s*）|\(\s*\)/g, "");   // 中だけの番号を消して空になったかっこも消す（11/30）
     t = esc(t).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/`([^`]+)`/g, "$1");
     return t.replace(/\u0000(\d+)\u0000/g, (m, n) => keep[+n]).replace(/\s+([。、）])/g, "$1");
   };
