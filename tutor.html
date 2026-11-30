@@ -58,6 +58,7 @@ details.card summary { cursor:pointer; font-size:14px; } details.card ol { font-
 #testerBox p { margin:0 0 .5em; font-size:14px; } #testerBox label { display:flex; gap:6px; align-items:flex-start; color:var(--ink); font-size:14px; margin:.4em 0; } #testerBox a { color:var(--primary); }
 .pick { display:flex; flex-wrap:wrap; gap:6px; } .pick select { flex:1 1 9em; width:auto; min-width:0; } .pick #kind { flex:1 1 100%; }
 .hide { display:none; }
+.vh { position:absolute; width:1px; height:1px; opacity:0; overflow:hidden; pointer-events:none; }   /* 写真の入力欄。display:none だと iPhone の Safari で選ぶ画面が開かないことがある（11/30） */
 .busy::after { content:"…"; animation:b 1s steps(3) infinite; } @keyframes b { 50% { opacity:.3; } }
 </style>
 </head>
@@ -113,7 +114,7 @@ details.card summary { cursor:pointer; font-size:14px; } details.card ol { font-
   <textarea id="q" maxlength="400" placeholder="例: 何から始めればいいですか／R7 の土地で、なぜ地積更正が要るのですか"></textarea>
   <div class="row">
     <span class="note" id="status"></span>
-    <span><input type="file" id="photoFile" accept="image/jpeg,image/png,image/webp" class="hide"><button id="photoBtn" title="手書きの計算メモの写真から、どこでずれたかを見ます">写真で計算を見てもらう</button> <button id="reset" class="hide">新しい質問にする</button> <button id="send" class="primary">質問する</button></span>
+    <span><input type="file" id="photoFile" accept="image/*" class="vh" tabindex="-1" aria-hidden="true"><button id="photoBtn" title="手書きの計算メモの写真から、どこでずれたかを見ます">写真で計算を見てもらう</button> <button id="reset" class="hide">新しい質問にする</button> <button id="send" class="primary">質問する</button></span>
   </div>
 </div></div>
 
@@ -318,8 +319,10 @@ details.card summary { cursor:pointer; font-size:14px; } details.card ol { font-
     return new Promise((ok, ng) => {
       const img = new Image(), url = URL.createObjectURL(file);
       img.onload = () => {
-        const k = Math.min(1, 1600 / Math.max(img.width, img.height));
-        const c = document.createElement("canvas"); c.width = Math.round(img.width * k); c.height = Math.round(img.height * k);
+        const w = img.naturalWidth || img.width, hh = img.naturalHeight || img.height;
+        if (!w || !hh) { URL.revokeObjectURL(url); ng(new Error("image")); return; }
+        const k = Math.min(1, 1600 / Math.max(w, hh));
+        const c = document.createElement("canvas"); c.width = Math.round(w * k); c.height = Math.round(hh * k);
         c.getContext("2d").drawImage(img, 0, 0, c.width, c.height); URL.revokeObjectURL(url);
         ok(c.toDataURL("image/jpeg", 0.85));
       };
