@@ -31,7 +31,9 @@
   <meta name="theme-color" content="#0f171c" media="(prefers-color-scheme: dark)">
   <meta name="apple-mobile-web-app-title" content="調査士過去問">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"ちょらぼ","alternateName":["cholabo","土地家屋調査士 過去問アプリ"],"url":"https://cholabo.jp/"}</script>
-<script src="/sync.js?v=1.2"></script></head>
+<script src="/sync.js?v=1.2"></script>
+  <!-- 「アプリとして追加」ボタン（2026-12-02）。beforeinstallprompt を取りこぼさないよう head で defer -->
+  <script src="install.js?v=1.2" defer></script></head>
 <body>
   <main class="title-page">
     <div class="hero">
@@ -40,7 +42,11 @@
         <p class="brand">ちょらぼ</p>
         <!-- ログイン（2026-11-16）。sync.js の GOOGLE_CLIENT_ID が入るまでは出ない -->
         <a id="sokuryo-link" href="sokuryo/" style="position:absolute;top:10px;left:12px;z-index:2;font-size:.8rem;padding:4px 10px;border:1px solid currentColor;border-radius:999px;color:inherit;text-decoration:none;opacity:.85">測量士補</a>
-        <a id="acct-link" href="account.html" hidden style="position:absolute;top:10px;right:12px;font-size:.8rem;padding:4px 10px;border:1px solid currentColor;border-radius:999px;color:inherit;text-decoration:none;opacity:.85">ログイン</a>
+        <!-- 右上の角。ログインの下に「アプリとして追加」（2026-12-02、管理人）。中身は install.js が入れ、インストール済み・ホーム画面から開いたときは出ない -->
+        <div style="position:absolute;top:10px;right:12px;z-index:2;display:flex;flex-direction:column;align-items:flex-end;gap:6px">
+        <a id="acct-link" href="account.html" hidden style="font-size:.8rem;padding:4px 10px;border:1px solid currentColor;border-radius:999px;color:inherit;text-decoration:none;opacity:.85">ログイン</a>
+        <div id="install-app" hidden></div>
+        </div>
         <h1 class="wordmark">土地家屋調査士過去問</h1>
         <p class="subtitle">択一 肢別◯✕ 2,188肢｜記述 申請書ドリル｜読みもの</p>
       </div>
@@ -151,7 +157,7 @@
     <section id="updates" class="updates" aria-label="更新情報">
       <h2 class="updates-heading">更新</h2>
       <ul class="updates-list">
-        <li><time datetime="2026-12-02">12/2</time>教科書（仮）民法 総則 33 章をお試しで公開。太字を整理</li>
+        <li><time datetime="2026-12-02">12/2</time>教科書（仮）民法 総則をお試し公開、トップに「アプリ追加」ボタン</li>
         <li><time datetime="2026-11-30">11/30</time>過去問ダウンロードに R8 を追加。質問 AI の枠を 50 人に拡大</li>
         <li><time datetime="2026-11-29">11/29</time>質問 AI（テスト版）を公開。ログインして申し込んだ先着 20 人</li>
         <li><time datetime="2026-11-28">11/28</time>座標計算の入門・応用編・ドリルを、x や θ を使う式に直した</li>
