@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>24 章 無効と取消し｜ちょらぼ教科書（お試し）</title>
+<link rel="canonical" href="../kyokasho/c55_19.html">
+<meta name="description" content="土地家屋調査士試験のための民法の教科書（お試し版）。24 章「無効と取消し」。無効と取消し／取消権者／取消しの方法と効果／原状回復と現存利益">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ちょらぼ">
+<meta property="og:title" content="24 章 無効と取消し｜ちょらぼ教科書"><meta property="og:url" content="https://cholabo.jp/kyokasho/c55_19.html">
+<meta property="og:image" content="https://cholabo.jp/ogimage.png"><meta property="og:locale" content="ja_JP">
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>/* 教科書の段の見た目（build/kyokasho_kyo.py が各章に埋め込む）。2026-11-20
+   方針: 色は 3 つまで（緑＝決まり、金＝見方、藍＝基本の考え）。枠線と色面を減らし、余白と文字の大きさで区別する。 */
+:root{
+  --paper:#f6f4ef; --sheet:#fff; --ink:#22262b; --sub:#6b7078; --faint:#9a9ea5; --line:#e7e3da;
+  --green:#1d6b57; --green-w:#eef5f1; --gold:#9a6d12; --gold-w:#fbf5e4; --indigo:#434c9c; --indigo-w:#f1f2fa;
+  --maru:#c0392b; --batsu:#2b4bb0;
+  --serif:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
+  --sans:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic UI","Noto Sans JP",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.95;-webkit-font-smoothing:antialiased;font-feature-settings:"palt"}
+a{color:var(--green)}
+main{max-width:700px;margin:0 auto;padding:0 16px 80px}
+
+/* 上の帯: いまの章と、どこまで読んだか */
+.bar{position:sticky;top:0;z-index:10;background:rgba(246,244,239,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:700px;margin:0 auto;padding:10px 16px 9px;display:flex;align-items:baseline;gap:10px;font-size:13px;color:var(--sub)}
+.bar b{font-family:var(--serif);font-size:15px;color:var(--ink);letter-spacing:.04em}
+.bar .now{margin-left:auto;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:55%}
+.bar .prog{height:2px;background:transparent}.bar .prog i{display:block;height:2px;width:0;background:var(--green);transition:width .1s linear}
+
+/* 章の頭 */
+.hero{padding:44px 4px 20px}
+.hero .kick{font-size:12.5px;letter-spacing:.18em;color:var(--green);font-weight:700}
+.hero h1{font-family:var(--serif);font-size:38px;font-weight:700;letter-spacing:.08em;line-height:1.3;margin:6px 0 10px}
+.hero .sub{color:var(--sub);font-size:15px;line-height:1.8;margin:0 0 16px}
+.hero .stat{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--sub);padding-top:14px;border-top:1px solid var(--line)}
+.hero .stat b{font-family:var(--serif);font-size:20px;color:var(--ink);margin-right:3px;font-weight:700}
+.hero .iri{display:block;margin-top:14px;font-size:13px;line-height:1.6;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:12px;padding:8px 14px;background:var(--sheet)}
+.hero .iri:before{content:"先に読む";display:block;font-size:11px;letter-spacing:.12em;color:var(--faint)}
+.hero .iri:after{content:" ›";color:var(--green)}
+
+.sheet{background:var(--sheet);border-radius:18px;padding:26px 24px 24px;margin:18px 0;box-shadow:0 1px 2px rgba(40,35,20,.04),0 8px 24px -12px rgba(40,35,20,.10)}
+.sheet.fig0{padding:18px 24px 14px}
+.figcap{font-size:12.5px;color:var(--sub);text-align:center;line-height:1.7;margin:6px 0 0}
+.fig{display:block;margin:16px auto;max-width:100%;height:auto}
+
+.toc{padding:18px 24px}
+.toc .t{font-size:12px;letter-spacing:.14em;color:var(--faint)}
+.toc ol{list-style:none;margin:6px 0 0;padding:0;counter-reset:t}
+.toc li{counter-increment:t;border-top:1px solid var(--line)}.toc li:first-child{border-top:0}
+.toc a{display:flex;gap:12px;align-items:baseline;padding:9px 0;color:var(--ink);text-decoration:none;font-size:15px}
+.toc a:before{content:counter(t);font-family:var(--serif);font-size:15px;color:var(--green);width:1.2em;text-align:center}
+.toc a .n{margin-left:auto;font-size:12px;color:var(--faint)}
+
+/* 節 */
+.sheet h2{font-family:var(--serif);font-size:23px;font-weight:700;letter-spacing:.05em;line-height:1.5;margin:0 0 14px;display:flex;gap:12px;align-items:center}
+.sheet h2 .num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;font-family:var(--sans);font-size:14px;font-weight:700;display:grid;place-items:center;letter-spacing:0}
+.sheet.yomi h2 .num{background:var(--faint)}
+.sheet.yomi h2:after{content:"読みもの";font-family:var(--sans);font-size:11px;font-weight:400;color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:0 9px;letter-spacing:.08em}
+.sheet h3{font-size:15px;margin:22px 0 4px;color:var(--sub)}
+p{margin:14px 0}
+.koe,.hook{margin:18px 0 10px}
+
+/* 決まりの文 */
+.rule{position:relative;margin:16px 0 8px;padding:14px 16px 9px 20px;background:var(--green-w);border-radius:12px;font-weight:600;font-size:16.5px;line-height:1.85}
+.rule:before{content:"";position:absolute;left:8px;top:16px;bottom:14px;width:3px;border-radius:2px;background:var(--green)}
+.rule .meta{display:block;margin-top:5px;font-size:11.5px;font-weight:400;color:var(--faint);line-height:1.6}
+.rule .meta a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+.rule .meta summary{cursor:pointer;list-style:none}.rule .meta summary::-webkit-details-marker{display:none}
+.rule .meta .kq{color:var(--green);font-weight:600;white-space:nowrap;margin-left:2px}
+.rule .meta .kq:after{content:" ▾"}.rule .meta[open] .kq:after{content:" ▴"}
+.rule .meta ul{list-style:none;margin:8px 0 6px;padding:10px 12px;background:#fff;border-radius:10px;font-size:13px;color:#4a4f57;line-height:1.75}
+.rule .meta li{margin:0 0 10px}.rule .meta li:last-child{margin:0}
+.rule .meta .lab{font-weight:700;color:var(--green);text-decoration:none}
+.rule .meta .ans{font-weight:700;margin-left:4px}.rule .meta .o{color:var(--maru)}.rule .meta .x{color:var(--batsu)}
+.ctx{color:var(--faint)}
+
+/* 理由 */
+.why2{margin:6px 0 12px 20px;font-size:14.5px;color:#4a4f57;line-height:1.85}
+.why2 b,.why2 summary{font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--green);margin-right:8px}
+.why2.tatamu{margin-top:0}.why2.tatamu summary{cursor:pointer;list-style:none;display:inline-block;color:var(--faint);font-weight:400;letter-spacing:.06em}
+.why2.tatamu summary::-webkit-details-marker{display:none}
+.why2.tatamu summary:after{content:" ▾"}.why2.tatamu[open] summary:after{content:" ▴"}
+.why2.tatamu[open] summary{display:block;color:var(--green);font-weight:700;letter-spacing:.12em}
+
+/* 出題・あとでつながる */
+.deru,.ato{margin:12px 0;padding:10px 0 0;border-top:1px dashed var(--line);font-size:13.5px;color:#4a4f57;line-height:1.8}
+.deru b,.ato b{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;margin-right:8px;color:var(--green)}
+.ato b{color:var(--sub)}
+.deru .labs{display:block;font-size:11.5px;color:var(--faint);margin-top:2px}.deru .labs a{color:var(--faint);text-underline-offset:3px}
+
+/* 見方・基本の考え */
+.back,.kangae{margin:16px 0;padding:12px 16px;border-radius:12px;font-size:14.5px;line-height:1.85}
+.back{background:var(--gold-w)}.back a{color:var(--gold);font-weight:700;text-decoration:none;font-size:14.5px}
+.kangae{background:var(--indigo-w)}.kangae b{color:var(--indigo)}.kangae a{font-size:12px;color:var(--indigo);margin-left:6px;text-decoration:none;white-space:nowrap}
+
+/* 確かめ */
+.q{margin:20px 0 6px;padding:16px 18px 14px;border:1.5px solid var(--line);border-radius:16px;background:#fdfcfa}
+.q>b{display:inline-block;font-size:11px;letter-spacing:.14em;color:#fff;background:var(--ink);border-radius:999px;padding:1px 11px;margin-bottom:6px;font-weight:700}
+.q br:first-of-type{display:none}
+.q .btns{display:flex;gap:10px;margin-top:10px}
+.q button{flex:1;height:46px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font-size:20px;font-family:var(--sans);color:var(--ink);cursor:pointer;transition:background .15s,border-color .15s}
+.q button:hover{border-color:#bbb}
+.q.done button.ok{background:#e4f3ea;border-color:#7dbf9c;font-weight:700}
+.q.done button.ng{background:#fbe3e1;border-color:#e3a39c}
+.chu{display:block;color:#9a6d12;font-size:12.5px;line-height:1.7;margin-top:2px}
+.kakomon .q{margin:14px 0 4px}.kakomon .q>b{background:var(--green)}
+.q .kr{display:block;margin:6px 0 4px;padding-left:10px;border-left:3px solid var(--line);color:var(--ink)}.q a.ap{font-size:12.5px;color:var(--green);text-decoration:none;font-weight:700}
+.q .ans{display:none;margin-top:10px;font-size:14px;line-height:1.8;color:#4a4f57}.q.done .ans{display:block}
+
+/* まとめ・表 */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.7;margin:10px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}
+thead th,tr:first-child th{font-size:12px;color:var(--sub);font-weight:700;letter-spacing:.06em;border-bottom:1.5px solid var(--ink)}
+tr:not(:first-child) th:first-child{color:var(--sub);font-weight:600;white-space:nowrap}
+table{table-layout:auto;word-break:break-all;overflow-wrap:anywhere}
+.matome h2 .num{background:var(--ink)}
+.shiten{margin:6px 0 18px;padding:14px 16px 8px;border-radius:12px;background:var(--green-w)}
+.shiten h3{margin:0 0 6px;font-size:12px;color:var(--green);letter-spacing:.08em}
+.shiten ol{margin:0;padding-left:1.3em}.shiten li{margin:0 0 10px;font-size:14.5px;line-height:1.85}
+.shiten li b{display:block}
+/* 過去問に出ていない決まり（11/24 夜）: 最初の畳んだ版の見た目で、畳まない。灰色の小さな札に、決まりの文を箇条で */
+.hoka{margin:22px 0 4px;padding:12px 16px 8px;border-radius:12px;background:var(--paper)}
+.hoka .hoka-t{font-size:14px;font-weight:700;color:var(--sub)}
+.hoka p{font-size:13px;color:var(--sub);line-height:1.8;margin:6px 0 8px}
+.hoka ul{margin:0;padding-left:1.2em}.hoka li{font-size:14px;line-height:1.85;margin:0 0 8px}
+.hoka li .src{font-size:11.5px;color:var(--faint);white-space:nowrap}.hoka li .src a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+
+.foot{display:flex;justify-content:space-between;gap:12px;margin:26px 0 10px;font-size:14px}
+.foot a,.foot span{flex:1;padding:14px 16px;border-radius:14px;background:var(--sheet);text-decoration:none;color:var(--ink);box-shadow:0 1px 2px rgba(40,35,20,.04)}
+.foot small{display:block;font-size:11px;color:var(--faint);letter-spacing:.1em}
+.foot .next{text-align:right}.foot span{color:var(--faint)}
+.note{font-size:12px;color:var(--faint);line-height:1.8;margin:18px 4px}
+small{color:var(--sub)}
+
+@media (max-width:480px){
+  body{font-size:15.5px}.hero{padding-top:30px}.hero h1{font-size:31px}
+  .sheet{padding:22px 18px 20px;border-radius:16px}.sheet h2{font-size:20.5px}
+  .rule{font-size:16px}
+}
+.rule.saikei{background:#f6f5f1}.rule.saikei:before{background:var(--faint)}.rule .meta .sk{color:var(--sub)}
+.kj{display:flex;gap:10px;flex-wrap:wrap}.kj a{font-size:13.5px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 14px;color:var(--green);background:#fff}
+.sheet h3{font-size:13px;letter-spacing:.1em;color:var(--sub);margin:26px 0 2px;padding-top:14px;border-top:1px solid var(--line)}
+.saki{font-size:12px;color:var(--sub);margin:-2px 0 10px 20px}.saki:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-right:6px;vertical-align:1px}
+td.grp{font-size:12.5px;font-weight:700;color:var(--green);letter-spacing:.04em;padding-top:16px;border-bottom:1px solid var(--green)}
+table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:38%}
+/* スマホ幅の表（11/22 管理人「スマホだとやたら縦長になる」）: 行の見出しを折り返し、列の幅を決める。札の余白にはみ出して幅をかせぐ。列の数の class（c2〜c5）は build が付ける */
+@media (max-width:520px){
+  table{table-layout:fixed;font-size:13px;line-height:1.6;width:calc(100% + 20px);margin:10px -10px;word-break:normal;line-break:strict}
+  th,td{padding:8px 5px}
+  thead th,tr:first-child th{font-size:11.5px;letter-spacing:0}
+  tr:not(:first-child) th:first-child,table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:auto}
+  table.c2 tr:first-child>:first-child{width:30%}
+  table.c2.sakai tr:first-child>:first-child{width:38%}
+  table.c3 tr:first-child>:first-child{width:23%}
+  table.c4 tr:first-child>:first-child{width:25%}
+  table.c5 tr:first-child>:first-child{width:22%}
+  table.c3,table.c4,table.c5{font-size:12.5px}
+}
+
+/* 用語の小窓 */
+.yg{border-bottom:1px dotted currentColor;cursor:help}
+.yg:focus-visible{outline:2px solid #6b8e4e;outline-offset:2px;border-radius:3px}
+#ygp{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;width:min(560px,calc(100% - 24px));max-height:60vh;overflow:auto;background:#fffdf6;color:#222;border:1px solid #cfc7b0;border-radius:14px;padding:14px 16px 12px;box-shadow:0 10px 34px rgba(0,0,0,.2);z-index:60;font-size:14px;line-height:1.75}
+#ygp[hidden]{display:none}
+#ygp b{display:block;font-size:15px;margin-bottom:4px}
+#ygp p{margin:0 0 6px}
+#ygp p.e{color:#555;font-size:13px}
+#ygp a.c{display:block;margin:2px 0 0;font-size:13px;color:#1d6b57;text-decoration:none;font-weight:700}
+#ygp button{display:block;margin:6px 0 0 auto;border:1px solid #cfc7b0;background:#fff;border-radius:8px;padding:4px 12px;font:inherit;font-size:13px;cursor:pointer}
+
+/* ことばの箱（まぎらわしい語を並べて説明する） */
+dl.kotoba{margin:18px 0;padding:12px 16px 6px;background:#f7f5ee;border:1px solid #e3ddc9;border-radius:12px}
+dl.kotoba .kt{font-size:12px;letter-spacing:.12em;color:#7a6f52;margin-bottom:6px}
+dl.kotoba dt{font-weight:700;margin-top:8px}
+dl.kotoba dd{margin:2px 0 8px;line-height:1.8}
+
+/* 話の場面 */
+.bamen{margin:34px 0 12px;padding-top:18px;border-top:1px solid #e6e1d2;font-family:"Shippori Mincho",serif;font-weight:700;font-size:19px;line-height:1.5}
+.bamen > span:first-child{display:block;font-family:"Zen Kaku Gothic New",sans-serif;font-size:12px;font-weight:500;letter-spacing:.14em;color:#8a7a4f;margin-bottom:2px}
+h2 + .bamen{border-top:0;padding-top:0;margin-top:14px}
+p.ketsu{margin:14px 0;padding:10px 14px;border-left:4px solid #c9a44a;background:#fbf7ea;border-radius:0 10px 10px 0;font-weight:500}
+.sheet > .bamen:first-child{border-top:0;padding-top:0;margin-top:4px}
+/* 11/26 過去問の無い単元のまとめ: 区切りは場面と同じ、札は欄と同じ見た目（場面の中なので、上の余白だけ詰める） */
+.hoka.fuda{margin:14px 0 4px}
+.bamen.tangen > span:first-child{color:var(--sub)}
+/* 11/27 見本: 2 周目に回す所（過去問に出ていない単元のまとめ・章末の欄）を、題だけ出して折りたたむ */
+details.tatamu{margin:26px 0 10px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper)}
+details.tatamu > summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:10px;padding:12px 14px;font-size:15px;line-height:1.5}
+details.tatamu > summary::-webkit-details-marker{display:none}
+details.tatamu > summary:after{content:"開く";margin-left:auto;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu[open] > summary:after{content:"閉じる"}
+details.tatamu > summary .nishu{flex:none;font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff}
+details.tatamu > summary b{font-family:"Shippori Mincho",serif;font-size:16px}
+details.tatamu > summary em{font-style:normal;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu .tatamu-in{padding:0 14px 12px}
+details.tatamu .tatamu-in > p.koe:first-child{margin-top:4px}
+details.tatamu .hoka.fuda{background:#fff}
+.toc a .n{margin-left:auto}
+details.tatamu.ko{margin:14px 0 4px}
+details.tatamu.ko > summary b{font-family:inherit;font-size:14px;font-weight:700;color:var(--sub)}
+.nishu-note{margin:14px 0 0;padding:10px 14px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper);font-size:14px;line-height:1.8;color:var(--sub)}
+.nishu-note .nishu{font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff;margin-right:8px;white-space:nowrap}
+.sheet.matome > details.tatamu{margin:0}
+</style>
+<div class="bar"><div class="in"><a href="/" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">調査士</a><a href="./" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">目次</a><span>民法</span><b>無効と取消し</b><span class="now"></span></div><div class="prog"><i></i></div></div>
+<main>
+<header class="hero">  <script async src="https://www.googletagmanager.com/gtag/js?id=G-C34PHRSJN4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag("js", new Date());
+    gtag("config", "G-C34PHRSJN4");
+  </script>
+<div class="kick">教科書　民法</div><h1>無効と取消し</h1>
+<p class="sub">無効と取消しは、どちらも「効力が無い」に行き着きますが、だれが言えるかが違います。だれが取り消せるか、取り消すとどうなるかを見ます。</p>
+<div class="stat"><span><b>4</b>決まり</span><span><b>6</b>過去問の肢</span><span><b>4</b>確かめ</span></div>
+</header>
+<nav class="sheet toc"><div class="t">この章の流れ</div><ol><li><a href="#b1">無効と取消し</a></li><li><a href="#b2">取消権者</a></li><li><a href="#b3">取消しの方法</a></li><li><a href="#b4">取消しの効果</a></li><li><a href="#kakomon">この章の過去問を解く<span class="n">6 肢</span></a></li></ol></nav>
+<section class="sheet" id="s1">
+<div class="bamen" id="b1"><span>場面 1</span>無効と取消し</div><p class="koe">17 歳の高橋さんは、祖父から相続した土地を、父親の同意を得ないで、不動産業者に 800 万円で売りました。ところが、そのあと土地の値段が下がりました。不動産業者は「未成年者との契約なのだから、効力は無いはずだ。代金を返してくれ」と言い出しました。不動産業者の側から、契約の効力が無いと言うことはできるでしょうか。</p><p class="ketsu">できません。この契約は、無効ではなく、取り消すことができるものです。取り消すかどうかを決められるのは、高橋さんの側だけです。</p><p class="koe">意思能力が無いままでした契約は無効、未成年者が同意を得ないでした契約は取り消すことができる、と分かれていました。取り消すことができる契約は、取り消されるまでは有効です。取り消されて初めて、無効と同じになります。</p><p class="koe">取消しをすることができる人として、民法が挙げている人を、<b>取消権者</b>と呼びます。取消権者でない人は、取り消すことができません。これに対して、無効は、初めから効力が無いのですから、だれでも「効力が無い」と言うことができます。</p><p class="koe">取消しには、高橋さんのような制限行為能力者の取消しのほかに、錯誤・詐欺・強迫による取消しがあります。勘違いをしたり、だまされたり、おどされたりして、きずのある形でされた意思表示を、<b>瑕疵ある意思表示</b>と呼びます。取り消せるのは、制限行為能力者の側と、瑕疵ある意思表示をした人の側だけです。だから、売主が勘違い（錯誤）をして売ったとき、買主の側から、契約の効力を否定することはできません。</p><div class="rule" id="minpo-sosoku-torikeshiken-sha-120">取り消せるのは法が挙げる取消権者だけで、だれでも主張できるのは無効の性質である。<details class="meta"><summary><a href="../jobun/minpo120.html" target="_blank" rel="noopener" title="民法120条1項">民法120条1項</a>・<a href="../jobun/minpo120.html" target="_blank" rel="noopener" title="民法120条2項">民法120条2項</a>・<span title="最判昭40.9.10">最判昭40.9.10</span>　<span class="kq">過去問 2</span></summary><ul><li><a class="lab" href="../quiz.html?start=H23-1-ウ&mode=year" target="_blank" rel="noopener">H23-1-ウ</a>　Aが、A所有の甲土地を売り渡すつもりで、錯誤によりA所有の乙土地をBに対して売り渡した場合には、Aに重大な過失があるときであっても、Bは、当該売買契約の無効を主張することができる。 <span class="ans x">✕</span></li><li><a class="lab" href="../quiz.html?start=H20-3-イ&mode=year" target="_blank" rel="noopener">H20-3-イ</a>　<span class="ctx">無効な法律行為と取り消すことができる法律行為に関し、「この法律行為」が取り消すことができる法律行為のみを指しているか。</span> この法律行為は、だれでもその効力がない旨を主張することができる。 <span class="ans x">✕</span></li></ul></details></div><div class="q"><b>確かめ</b><div>錯誤によって売買契約をした売主に重大な過失がないとき、買主は、売主の錯誤を理由に、その売買契約の効力を否定することができる。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。錯誤による取消しができるのは、錯誤をした売主の側の取消権者だけです。相手方の買主の側から、効力を否定することはできません。</div></div><div class="bamen" id="b2"><span>場面 2</span>取消権者</div><svg class="fig" viewBox="0 0 320 311" width="320" role="img" aria-label="17 歳の高橋さんが、父親の同意なく土地を売り、自分で取り消す" data-ketsu="高橋さん→不動産業者｜○｜一人で取り消せる" data-obi="高橋さんは、一人で取り消せる"><path d="M52.0,210.0 Q160.0,260.2 261.7,213.0" fill="none" stroke="#22262b" stroke-width="3"/><path d="M268.0,210.0 L260.3,219.6 L255.7,209.7 z" fill="#22262b"/><circle cx="160.0" cy="235.1" r="10" fill="#1d6b57"/><circle cx="160.0" cy="235.1" r="4.6" fill="none" stroke="#fff" stroke-width="2.2"/><text x="160.0" y="258.1" font-size="11.5" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">一人で取り消せる</text><line x1="52.0" y1="81.0" x2="52.0" y2="124.0" stroke="#c0392b" stroke-width="2" stroke-dasharray="5 4"/><path d="M52.0,131.0 L47.0,121.0 L57.0,121.0 z" fill="#c0392b"/><line x1="73.0" y1="149.0" x2="239.0" y2="149.0" stroke="#22262b" stroke-width="2"/><path d="M246.0,149.0 L236.0,154.0 L236.0,144.0 z" fill="#22262b"/><line x1="73.0" y1="163.0" x2="239.0" y2="163.0" stroke="#22262b" stroke-width="2"/><path d="M246.0,163.0 L236.0,168.0 L236.0,158.0 z" fill="#22262b"/><g fill="#f6dcc8" stroke="#333" stroke-width="1.3"><circle cx="52.0" cy="15" r="8.5"/><path d="M37.0,42 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="52.0" y="60.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">父親</text><text x="52.0" y="75.0" font-size="10.5" text-anchor="middle" fill="#6b7078">出張中</text><g fill="#f1ead8" stroke="#333" stroke-width="1.3"><circle cx="52.0" cy="143" r="8.5"/><path d="M37.0,170 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="52.0" y="188.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">高橋さん</text><text x="52.0" y="203.0" font-size="10.5" text-anchor="middle" fill="#6b7078">17歳</text><g fill="#e6efd8" stroke="#333" stroke-width="1.3"><circle cx="268.0" cy="143" r="8.5"/><path d="M253.0,170 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="268.0" y="188.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">不動産業者</text><text x="63.0" y="110.0" font-size="11.5" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#c0392b">同意していない</text><text x="159.5" y="138.0" font-size="11" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">① 土地を売る</text><text x="159.5" y="177.0" font-size="11" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">② 「取り消します」</text><rect x="6" y="275" width="308" height="30" rx="8" fill="#f6f4ef"/><text x="16.0" y="294.6" font-size="10.5" font-weight="700" fill="#6b7078">結論</text><text x="179.0" y="295.1" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">高橋さんは、一人で取り消せる</text></svg><p class="koe">17 歳の高橋さんは、祖父から相続した土地を、父親の同意を得ないで、不動産業者に 800 万円で売りました。ここまでは、場面 1 と同じです。</p><p class="koe">高橋さんは、この売買を自分で取り消そうと考えました。ただ、父親は出張中で、しばらく連絡がつきません。高橋さんは、父親の同意を得なければ、取り消せないでしょうか。</p><p class="ketsu">高橋さんは、父親の同意が無くても、一人で取り消すことができます。</p><p class="koe">未成年者の法定代理人である父親も、同意をすることができる者として、取消権者に入ります。ただ、取り消すのに、父親を待つ必要はありません。未成年者である高橋さん自身も、取消権者です。取消しは、高橋さんが自分を守るためのものです。それに父親の同意まで要るとすると、守る意味がなくなります。</p><div class="rule" id="minpo-sosoku-seigen-tandoku-torikeshi-120-1">制限行為能力者自身も取消権者であり、取消権の行使は単独ですることができる。<details class="meta"><summary><a href="../jobun/minpo120.html" target="_blank" rel="noopener" title="民法120条1項">民法120条1項</a>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="../quiz.html?start=R6-1-イ&mode=year" target="_blank" rel="noopener">R6-1-イ</a>　未成年者が法定代理人の同意を得ずにしたことを理由として法律行為を取り消すことができる場合には、その取消権の行使は、未成年者が単独ですることができる。 <span class="ans o">◯</span></li></ul></details></div><div class="q"><b>確かめ</b><div>親の同意を得ずにギターを売った 16 歳の伊藤さんは、親が旅行中で連絡がつかなくても、一人でこの売買を取り消すことができる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。未成年者自身も取消権者で、取消しは一人ですることができます。親の同意は要りません。</div></div><div class="bamen" id="b3"><span>場面 3</span>取消しの方法</div><svg class="fig" viewBox="0 0 320 192" width="320" role="img" aria-label="高橋さんが不動産業者に、不動産業者が鈴木さんに土地を売り、高橋さんが不動産業者に取消しを伝える" data-ketsu="高橋さん→不動産業者｜○｜「取り消します」と伝える" data-obi="高橋さんは、不動産業者に「取り消します」と伝える"><path d="M52.0,50.6 Q106.0,15.4 154.1,46.7" fill="none" stroke="#22262b" stroke-width="3"/><path d="M160.0,50.6 L147.8,49.2 L153.8,40.0 z" fill="#22262b"/><circle cx="106.0" cy="33.0" r="10" fill="#1d6b57"/><circle cx="106.0" cy="33.0" r="4.6" fill="none" stroke="#fff" stroke-width="2.2"/><text x="106.0" y="16.0" font-size="11.5" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">「取り消します」と伝える</text><line x1="73.0" y1="75.6" x2="131.0" y2="75.6" stroke="#22262b" stroke-width="2"/><path d="M138.0,75.6 L128.0,80.6 L128.0,70.6 z" fill="#22262b"/><line x1="181.0" y1="75.6" x2="239.0" y2="75.6" stroke="#22262b" stroke-width="2"/><path d="M246.0,75.6 L236.0,80.6 L236.0,70.6 z" fill="#22262b"/><g fill="#f1ead8" stroke="#333" stroke-width="1.3"><circle cx="52.0" cy="62.56" r="8.5"/><path d="M37.0,89.56 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="52.0" y="107.6" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">高橋さん</text><text x="52.0" y="122.6" font-size="10.5" text-anchor="middle" fill="#6b7078">17歳</text><g fill="#e6efd8" stroke="#333" stroke-width="1.3"><circle cx="160.0" cy="62.56" r="8.5"/><path d="M145.0,89.56 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="160.0" y="107.6" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">不動産業者</text><g fill="#e6efd8" stroke="#333" stroke-width="1.3"><circle cx="268.0" cy="62.56" r="8.5"/><path d="M253.0,89.56 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="268.0" y="107.6" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">鈴木さん</text><text x="268.0" y="122.6" font-size="10.5" text-anchor="middle" fill="#6b7078">近所の人</text><text x="105.5" y="62.6" font-size="11" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">① 土地を売る</text><text x="213.5" y="62.6" font-size="11" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">② 土地を売る</text><rect x="6" y="138" width="308" height="48" rx="8" fill="#f6f4ef"/><text x="16.0" y="157.1" font-size="10.5" font-weight="700" fill="#6b7078">結論</text><text x="179.0" y="157.6" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">高橋さんは、不動産業者に</text><text x="179.0" y="175.6" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">「取り消します」と伝える</text></svg><p class="koe">17 歳の高橋さんは、祖父から相続した土地を、父親の同意を得ないで、不動産業者に 800 万円で売りました。ここまでは、場面 1 と同じです。</p><p class="koe">高橋さんが取り消す前に、不動産業者は、その土地を近所の鈴木さんに売っていました。高橋さんは、だれに「取り消します」と伝えればよいでしょうか。</p><p class="ketsu">契約の相手方の不動産業者に伝えます。土地を転売で買った鈴木さんに伝える必要はありません。</p><div class="rule" id="minpo-sosoku-torikeshi-aitegata-123">取消しは、相手方が確定している場合には、その相手方に対する意思表示によってする。<details class="meta"><summary><a href="../jobun/minpo123.html" target="_blank" rel="noopener" title="民法123条">民法123条</a>・<span title="大判昭6.6.22">大判昭6.6.22</span>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="../quiz.html?start=H25-1-エ&mode=year" target="_blank" rel="noopener">H25-1-エ</a>　<span class="ctx">未成年者Aが親権者Bの同意を得ることなく、自己が所有する甲土地についてCとの間で売買契約（本件売買契約）を締結した場合に関する。なお、Aは、婚姻しておらず、また、甲土地に係る処分の許可及び営業の許可も受けていないものとする。</span> Cが甲土地を更にDに売却した場合には、Aは、Dに対して取消しの意思表示をしなければ、本件売買契約を取り消すことができない。 <span class="ans x">✕</span></li></ul></details></div><div class="q"><b>確かめ</b><div>未成年者が同意を得ないで土地を売り、買主がその土地を第三者に転売した場合、未成年者は、その第三者に対して取消しの意思表示をしなければ、売買契約を取り消すことができない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。取消しは、契約の相手方に対する意思表示によってします。転売を受けた第三者は、取消しの意思表示の相手方になりません。</div></div><div class="bamen" id="b4"><span>場面 4</span>取消しの効果</div><p class="koe">17 歳の高橋さんは、祖父から相続した土地を、父親の同意を得ないで、不動産業者に 800 万円で売りました。ここまでは、場面 1 と同じです。</p><p class="koe">半年後、高橋さんは、不動産業者に「取り消します」と伝えました。不動産業者は「取り消されたのは今日からだ。昨日までの半年間は、この土地は私のものだった」と言っています。不動産業者の言うとおりでしょうか。</p><p class="ketsu">違います。取り消すと、売買は、初めから無効だったものとみなされます。不動産業者は、初めから土地の所有者でなかったことになります。</p><p class="koe">取り消した時から先だけ効力を失うのではありません。売買の時にさかのぼって、効力が無くなります。未成年者の取消しでも、強迫による取消しでも、同じです。</p><div class="rule" id="minpo-sosoku-torikeshi-sokyu-121">取り消された行為は、初めから無効であったものとみなされる。<details class="meta"><summary><a href="../jobun/minpo121.html" target="_blank" rel="noopener" title="民法121条">民法121条</a>　<span class="kq">過去問 2</span></summary><ul><li><a class="lab" href="../quiz.html?start=R5-1-ウ&mode=year" target="_blank" rel="noopener">R5-1-ウ</a>　買主が強迫を理由として売買契約を取り消したときは、当該契約は、初めから無効であったものとみなされる。 <span class="ans o">◯</span></li><li><a class="lab" href="../quiz.html?start=H20-3-ウ&mode=year" target="_blank" rel="noopener">H20-3-ウ</a>　<span class="ctx">無効な法律行為と取り消すことができる法律行為に関し、「この法律行為」が取り消すことができる法律行為のみを指しているか。</span> この法律行為は、その効力がない旨の主張をした時から将来に向かってのみ、効力を失う。 <span class="ans x">✕</span></li></ul></details></div><div class="q"><b>確かめ</b><div>佐藤さんは、おどされて家を売り、1 年後にその売買を取り消した。この売買は、取り消した日からではなく、初めから無効だったものとみなされる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。取り消された行為は、初めから無効であったものとみなされます。取り消した時から先だけ効力を失うのではありません。</div></div></section>
+<section class="sheet matome"><h2 data-t="まとめ"><span class="num">✓</span>この章のまとめ</h2><div class="shiten"><h3>この章を通して</h3><ol><li><b>取り消せるのは取消権者だけ。無効は、だれでも言える。</b>取り消すことができる契約は、取り消されるまでは有効です。取り消すかどうかは、民法が挙げる取消権者の側が決めます。</li><li><b>取消しは、守られる人が一人でできる。</b>未成年者も取消権者で、法定代理人の同意が無くても、一人で取り消せます。</li><li><b>取消しは、契約の相手方に伝え、さかのぼって効力を失わせる。</b>転売で買った人ではなく、契約の相手方に伝えます。取り消すと、取り消した時からではなく、初めから無効だったものとみなされます。</li></ol></div><table class="c2"><tr><th>場面</th><th>結論</th></tr><tr><th>無効と取消し</th><td>無効は、だれでも主張できる。取消しは、取消権者だけができる</td></tr><tr><th>取消権者</th><td>制限行為能力者本人も取消権者で、単独で取り消せる</td></tr><tr><th>取消しの方法</th><td>契約の相手方に意思表示をする。転売を受けた人にではない</td></tr><tr><th>取消しの効果</th><td>初めから無効であったものとみなす</td></tr></table><details class="tatamu"><summary><span class="nishu">2 周目</span><b>出ていない決まり</b><em>決まり 6</em></summary><div class="tatamu-in"><div class="hoka fuda"><p>次の決まりは、これまでの過去問には出ていません。</p><ul><li id="mt-sosoku-torikeshiken-sha-seigen">行為能力の制限によって取り消すことができる行為を取り消すことができるのは、①制限行為能力者（他の制限行為能力者の法定代理人としてした行為では、その他の制限行為能力者を含む）、②その代理人、③承継人、④同意をすることができる者に限られる。 <span class="src"><a href="../jobun/minpo120.html" target="_blank" rel="noopener" title="民法120条1項">民法120条1項</a></span></li><li id="mt-sosoku-torikeshiken-sha-kashi">錯誤、詐欺又は強迫によって取り消すことができる行為を取り消すことができるのは、①瑕疵ある意思表示をした者、②その代理人、③承継人に限られる。 <span class="src"><a href="../jobun/minpo120.html" target="_blank" rel="noopener" title="民法120条2項">民法120条2項</a></span></li><li id="mp-sosoku-genjo-kaifuku">無効な行為に基づく債務の履行として給付を受けた者は、相手方を原状に復させる義務を負う（取り消されて初めから無効とみなされた行為も同じ）。 <span class="src"><span title="民法121条の2第1項">民法121条の2第1項</span>・<a href="../jobun/minpo121.html" target="_blank" rel="noopener" title="民法121条">民法121条</a></span></li><li id="mp-sosoku-genjo-kaifuku-genzon">行為の時に意思能力を有しなかった者や制限行為能力者であった者は、その行為によって受けた給付について、現に利益を受けている限度で返還すれば足りる。 <span class="src"><span title="民法121条の2第3項">民法121条の2第3項</span></span></li><li id="mt-sosoku-genzon-seikatsuhi">制限行為能力者が、取り消すことができる法律行為によって相手方から受け取った金銭を自己の債務の弁済や生活費に充てたときは、その分だけ自己の財産からの支出を免れて利益が残っているから、行為を取り消した後、その額を現に受けている利益として相手方に返還しなければならない。 <span class="src"><span title="民法121条の2第3項">民法121条の2第3項</span>・<span title="大判昭7.10.26">大判昭7.10.26</span></span></li><li id="mt-sosoku-genzon-tobaku">被保佐人が保佐人の同意を得ずに金銭を借り入れ、その金銭を賭博に浪費したときは、利益は現存しないから、その契約を取り消した被保佐人は、借り入れた金銭を返還する義務を負わない。 <span class="src"><span title="民法121条の2第3項">民法121条の2第3項</span>・<span title="最判昭50.6.27">最判昭50.6.27</span></span></li></ul></div></div></details></section>
+<section class="sheet kakomon" id="kakomon"><h2 data-t="過去問"><span class="num">問</span>この章の過去問を解く</h2><p class="koe">この章の決まりから出た過去問は 6 肢です（H20〜R6）。◯か✕かを選ぶと、答えと、元になる決まりが出ます。</p><div class="q"><b>H23-1-ウ</b><div>Aが、A所有の甲土地を売り渡すつもりで、錯誤によりA所有の乙土地をBに対して売り渡した場合には、Aに重大な過失があるときであっても、Bは、当該売買契約の無効を主張することができる。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">取り消せるのは法が挙げる取消権者だけで、だれでも主張できるのは無効の性質である。</span><a class="ap" href="../quiz.html?start=H23-1-ウ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H20-3-イ</b><div><span class="ctx">無効な法律行為と取り消すことができる法律行為に関し、「この法律行為」が取り消すことができる法律行為のみを指しているか。</span> この法律行為は、だれでもその効力がない旨を主張することができる。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">取り消せるのは法が挙げる取消権者だけで、だれでも主張できるのは無効の性質である。</span><a class="ap" href="../quiz.html?start=H20-3-イ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>R6-1-イ</b><div>未成年者が法定代理人の同意を得ずにしたことを理由として法律行為を取り消すことができる場合には、その取消権の行使は、未成年者が単独ですることができる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">制限行為能力者自身も取消権者であり、取消権の行使は単独ですることができる。</span><a class="ap" href="../quiz.html?start=R6-1-イ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H25-1-エ</b><div><span class="ctx">未成年者Aが親権者Bの同意を得ることなく、自己が所有する甲土地についてCとの間で売買契約（本件売買契約）を締結した場合に関する。なお、Aは、婚姻しておらず、また、甲土地に係る処分の許可及び営業の許可も受けていないものとする。</span> Cが甲土地を更にDに売却した場合には、Aは、Dに対して取消しの意思表示をしなければ、本件売買契約を取り消すことができない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">取消しは、相手方が確定している場合には、その相手方に対する意思表示によってする。</span><a class="ap" href="../quiz.html?start=H25-1-エ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>R5-1-ウ</b><div>買主が強迫を理由として売買契約を取り消したときは、当該契約は、初めから無効であったものとみなされる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">取り消された行為は、初めから無効であったものとみなされる。</span><a class="ap" href="../quiz.html?start=R5-1-ウ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H20-3-ウ</b><div><span class="ctx">無効な法律行為と取り消すことができる法律行為に関し、「この法律行為」が取り消すことができる法律行為のみを指しているか。</span> この法律行為は、その効力がない旨の主張をした時から将来に向かってのみ、効力を失う。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">取り消された行為は、初めから無効であったものとみなされる。</span><a class="ap" href="../quiz.html?start=H20-3-ウ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div></section>
+<div class="foot"><a class="prev" href="c55_18.html"><small>前</small>無権代理と相続</a><a class="next" href="c55_19b.html"><small>次の章</small>追認</a></div>
+
+<section class="sheet koe-box" id="koe">
+<style>
+.koe-box{margin-top:28px}
+.koe-box h2{font-family:var(--serif);font-size:18px;margin:0 0 6px}
+.koe-box p{font-size:14px;color:var(--sub);margin:0 0 10px}
+.koe-box textarea{width:100%;min-height:96px;font:inherit;font-size:15px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);resize:vertical}
+.koe-box button{margin-top:8px;font:inherit;font-weight:700;font-size:14px;padding:8px 18px;border-radius:999px;border:1px solid var(--green);background:var(--green);color:#fff;cursor:pointer}
+.koe-box button:disabled{opacity:.5}
+.koe-box .st{font-size:13px;color:var(--sub);margin-top:6px;min-height:1.4em}
+a[data-mada]{pointer-events:none;opacity:.55}
+a[data-mada] small:after{content:"（準備中）"}
+</style>
+<h2>分かりにくい所を教えてください</h2>
+<p>お試し版です。分かりにくかった所、言葉が引っかかった所があれば、場面の番号を添えて送ってください（名前は要りません）。</p>
+<form id="koe-form"><textarea id="koe-t" maxlength="500" placeholder="例）場面 2 の「〜」が分かりにくい"></textarea><br><button id="koe-b" type="submit">送る</button><div class="st" id="koe-s" aria-live="polite"></div></form>
+<script>
+(function(){
+  var f=document.getElementById('koe-form'),t=document.getElementById('koe-t'),b=document.getElementById('koe-b'),s=document.getElementById('koe-s');
+  f.addEventListener('submit',function(e){e.preventDefault();var v=t.value.trim();if(!v){s.textContent='書いてから送ってください。';return;}
+    b.disabled=true;s.textContent='送信中…';
+    fetch('https://script.google.com/macros/s/AKfycbykTsPoM-VFHtSWZUmS-TTqZyi7gtJd637B94mw5i_rDgeNtd6_XCRLLTQQ7Z6Fj_x9/exec',{method:'POST',mode:'no-cors',body:new URLSearchParams({questionId:'教科書-c55_19',comment:v.slice(0,500)})})
+      .then(function(){t.value='';s.textContent='送りました。ありがとうございます。';if(window.gtag)gtag('event','kyokasho_koe',{chapter:'c55_19'});})
+      .catch(function(){s.textContent='送れませんでした。通信状態を確かめて、もう一度お試しください。';b.disabled=false;});});
+  document.querySelectorAll('.q button').forEach(function(x){x.addEventListener('click',function(){var q=x.closest('.q');if(q.dataset.sent)return;q.dataset.sent='1';
+    if(window.gtag)gtag('event','kyokasho_kakunin',{chapter:'c55_19',seikai:x.hasAttribute('data-ok')?'1':'0'});});});
+})();
+</script>
+</section>
+</main>
+<script>window.YG={"alias": {"意思表示": "ishi-hyoji", "第三者": "daisansha", "詐欺": "sagi-kyohaku", "代理人": "dairinin-dairiken", "過失": "kashitsu", "履行": "riko", "動産": "fudosan-dosan", "法律行為": "horitsu-koi", "無権代理": "mukendairi", "追認": "tsuinin", "未成年者": "hotei-dairinin", "法定代理人": "hotei-dairinin", "制限行為能力": "seigen-koi-noryokusha", "錯誤": "sakugo", "重大な過失": "juudai-na-kashitsu", "承継人": "hokatsu-shokei", "親権者": "hotei-dairinin", "制限行為能力者": "seigen-koi-noryokusha", "行為能力": "seigen-koi-noryokusha", "強迫": "sagi-kyohaku", "取消権": "torikeshi-muko", "取消権者": "torikeshi-muko", "承継": "hokatsu-shokei", "行為能力者": "seigen-koi-noryokusha", "弁済": "bensai", "被保佐人": "seinen-hikokennin", "保佐人": "seinen-hikokennin", "意思能力": "ishi-noryoku", "瑕疵": "kashi", "取り消す": "torikeshi-muko", "親権": "hotei-dairinin", "代理": "dairinin-dairiken", "現に利益を受けている限度": "k:現に利益を受けている限度", "みなす": "k:みなす", "無効": "torikeshi-muko", "取消し": "torikeshi-muko", "契約": "k:契約", "本人": "k:本人", "法定代理": "k:法定代理", "債務の履行": "k:債務の履行", "瑕疵ある意思表示": "k:瑕疵ある意思表示"}, "ent": {"ishi-hyoji": {"t": "意思表示", "m": "ある法律上の効果を望む意思を外に表すこと。契約の申込みと承諾、取消し、追認、遺言などはすべて意思表示。", "e": "AがBに「この土地を売る」と言うのが意思表示。詐欺・強迫によってされた意思表示は取り消せる（民法96条1項）。相手方が正当な理由なく到達を妨げたときは、通常到達すべきだった時に到達したものとみなす（民法97条2項）。", "c": "c55_02.html", "ct": "2 章「権利能力・意思能力」"}, "kashitsu": {"t": "過失", "m": "落ち度のこと。条文には「知り、又は過失によって知らなかった」のように、知らなかったことの落ち度を問う形で出てくる。", "e": "詐欺による取消しは、善意でかつ過失がない第三者に対抗できない。重大な過失による錯誤は原則取り消せないが、相手方が錯誤を知り、又は重大な過失で知らなかったときは取り消せる。代理人がした意思表示で過失が問題になるときは、代理人について決める。", "c": "c55_01.html", "ct": "1 章「民法の基本原則」"}, "dairinin-dairiken": {"t": "代理人・代理権", "m": "代理人は、本人に代わって行為をする人で、その権限を代理権という。代理人が代理権の範囲内でした行為（代理行為）は、本人について効果を生じる。", "e": "民法では、本人の死亡や、代理人の死亡・後見開始の審判で代理権が消える。本人が後見開始の審判を受けても、代理権は消えない。代理人が自分や第三者の利益のために代理権を使い、相手方がそれを知り又は知り得たときは、無権代理とみなす。", "c": "c55_14b.html", "ct": "16 章「詐欺・強迫」"}, "daisansha": {"t": "第三者", "m": "当事者以外の人。ただし条文ごとに範囲が違う。民法177条の「第三者」は、登記が無いことを主張する正当な利益のある人に限られ、無権原の占有者や前の所有者は含まない。", "e": "AからBへの売買の後にAから同じ土地を買ったCは177条の第三者（Bは登記がないと負ける）。土地を不法に占有しているDは第三者でない（Bは登記がなくても明渡しを請求できる）。", "c": "c55_06.html", "ct": "6 章「制限行為能力者の相手方の保護」"}, "ishi-noryoku": {"t": "意思能力", "m": "物事を判断できる力。意思表示をした時にこれが無かったときは、その法律行為は無効になる。行為能力の制限とは別のもの。", "c": "c55_02.html", "ct": "2 章「権利能力・意思能力」"}, "torikeshi-muko": {"t": "取消しと無効", "m": "無効は、初めから効力が無いこと（だれでも主張できる）。取消しは、いったん有効だったものを取消権者が取り消すことで初めから無効になること（取り消すまでは有効）。", "e": "通謀虚偽表示は無効（民法94条1項）、詐欺・強迫や制限行為能力者の行為は取り消せる（民法96条1項・5条2項）。取消権は追認できる時から5年、行為の時から20年で消える（民法126条）。", "c": "c55_03.html", "ct": "3 章「未成年者」"}, "riko": {"t": "履行", "m": "義務（債務）を実際に果たすこと。", "e": "他人の代理人として契約をした人は、代理権の証明も本人の追認も無いときは、相手方の選択で履行か損害賠償の責任を負う。遺産分割協議で負担した債務を一人が履行しなくても、それを理由に他の相続人は協議を解除できない。", "c": "c55_16.html", "ct": "21 章「無権代理」"}, "seinen-hikokennin": {"t": "成年被後見人・被保佐人・被補助人", "m": "判断能力の程度に応じた三段階。成年被後見人（判断能力を欠く常況、後見人が代理）、被保佐人（著しく不十分、保佐人の同意が要る行為がある）、被補助人（不十分、審判で定めた行為だけ）。保佐人は被保佐人に付けられる人、補助人は被補助人に付けられる人で、家庭裁判所の審判で定めた特定の法律行為については代理権を持つ。", "e": "成年被後見人の法律行為は取り消せるが日用品の購入は取り消せない（民法9条）。被保佐人が保証をするには保佐人の同意が要る（民法13条1項2号）。補助開始の審判には本人の同意が要る（民法15条2項）。", "c": "c55_05.html", "ct": "5 章「保佐・補助」"}, "mukendairi": {"t": "無権代理", "m": "代理権が無いのに代理人として契約をすること。本人が追認しなければ本人に効力は生じない。追認されるまでは宙ぶらりんで、相手方は取り消せる。", "e": "Bが代理権も無いのにAの代理人としてAの土地をCに売った場合、Aが追認すれば有効、拒絶すれば無効。Bが後にAを単独で相続すると追認を拒絶できない。無権代理人は相手方に履行または損害賠償の責任を負う（民法117条）。", "c": "c55_15b.html", "ct": "19 章「自己契約・双方代理と代理権の濫用」"}, "horitsu-koi": {"t": "法律行為", "m": "意思表示によって権利や義務を発生・変更・消滅させる行為。売買契約・贈与・遺言・取消しなど。「取り消すことができる法律行為」のように、条文の主語としてよく出る。", "e": "成年被後見人の法律行為は取り消せるが、日用品の購入その他日常生活に関する行為は取り消せない（民法9条）。不法な条件を付した法律行為は無効（民法132条）。", "c": "c55_02.html", "ct": "2 章「権利能力・意思能力」"}, "bensai": {"t": "弁済", "m": "債務を果たすこと。債権者の側からは「弁済を受ける」という。", "e": "抵当権者は、担保の不動産から、他の債権者より先に弁済を受けられる。債務の一部でも弁済すると債務の承認に当たり、時効は残りを含む債務全体について更新する。", "c": "c55_13b.html", "ct": "14 章「虚偽表示の類推適用」"}, "sagi-kyohaku": {"t": "詐欺・強迫", "m": "詐欺はだまして意思表示をさせること、強迫はおどして意思表示をさせること。どちらも取り消せるが、第三者の保護に差がある。", "e": "詐欺の取消しは取消し前の善意無過失の第三者に対抗できないが、強迫の取消しは善意の第三者にも対抗できる（民法96条3項）。第三者が詐欺をしたときは相手方が知り得た場合だけ取り消せるが、第三者の強迫なら相手方の善悪を問わず取り消せる（同条2項）。", "c": "c55_14b.html", "ct": "16 章「詐欺・強迫」"}, "fudosan-dosan": {"t": "不動産・動産", "m": "不動産は、民法では土地とその定着物、不動産登記法では土地か建物をいう。動産は不動産と区別される物で、民法の加工の規定は動産についてのもの。", "e": "建物に改装を加えても加工の規定は使えず、改装部分は建物の所有者のものになる。動産の物権の譲渡は、引渡しが無いと第三者に対抗できない。", "c": "c55_10.html", "ct": "10 章「物」"}, "kashi": {"t": "瑕疵", "m": "「かし」と読む。きず・欠点（日常）。民法では、錯誤・詐欺・強迫による意思表示や、前の占有者の悪意などについて使う。", "e": "錯誤・詐欺・強迫で取り消せる行為は、瑕疵ある意思表示をした者とその代理人・承継人に限って取り消せる。前の占有者の占有を併せて主張すると、その瑕疵も引き継ぎ、前の占有者が悪意なら悪意も引き継ぐ。", "c": "c55_15.html", "ct": "18 章「代理」"}, "tsuinin": {"t": "追認", "m": "取り消せる行為や無権代理を、後から「それでよい」と認めて確定させること。追認すると以後は取り消せない。", "e": "制限行為能力者の行為を法定代理人が追認する。無権代理を本人が追認する（民法113条）。追認できる時以後に履行を請求したり給付を受けたりすると追認したものとみなされる（民法125条）。無効な行為の追認は新たな行為をしたものとみなされ、初めから有効にはならない（民法119条）。", "c": "c55_03.html", "ct": "3 章「未成年者」"}, "hotei-dairinin": {"t": "法定代理人", "m": "本人の意思によらず法律で代理権を持つ人。未成年者の親権者、成年被後見人の成年後見人など。", "e": "未成年者が所有する土地の分筆は親権者が本人に代わって申請でき、家庭裁判所の許可は要らない。申請書には法定代理人が記名押印すれば足り、本人の押印は要らない。代理権限を証する情報は戸籍謄本や後見登記の登記事項証明書。", "c": "c55_03.html", "ct": "3 章「未成年者」"}, "hokatsu-shokei": {"t": "包括承継", "m": "相続や合併のように、権利義務を丸ごと引き継ぐこと。引き継ぐ人が包括承継人（一般承継人）。売買のように個別の権利だけを引き継ぐ特定承継と区別する。", "e": "相続人は被相続人の地位をそのまま引き継ぐので、被相続人から土地を買った人に対して相続人は「第三者」ではなく、買主は登記なしで対抗できる。仮装名義人の相続人も第三者に当たらない。不動産登記では、相続人は被相続人名義のまま表示に関する登記を申請できる（法30条）。", "c": "c55_13.html", "ct": "13 章「虚偽表示と第三者」"}, "juudai-na-kashitsu": {"t": "重大な過失", "m": "「重過失」ともいう。表意者に重大な過失があると、錯誤を理由とする取消しは原則できない。", "e": "ただし、相手方が錯誤を知っていたか、重大な過失で知らなかったときは、重大な過失のある表意者でも取り消せる。", "c": "c55_14.html", "ct": "15 章「錯誤」"}, "seigen-koi-noryokusha": {"t": "制限行為能力者", "m": "一人で完全に有効な法律行為をする能力（行為能力）が制限されている人。未成年者・成年被後見人・被保佐人・被補助人の四つ。一人でした行為は取り消せる（範囲は種類による）。", "e": "未成年者が親の同意なくした売買は取り消せる（民法5条2項）。制限行為能力を理由とする取消しは善意の第三者にも対抗できる。制限行為能力者でも代理人にはなれ、その代理行為は行為能力の制限を理由に取り消せない（民法102条）。", "c": "c55_03.html", "ct": "3 章「未成年者」"}, "sakugo": {"t": "錯誤", "m": "思い違い。民法では、意思表示が思い違いに基づいてされたときに取り消せる場合を定める。不動産登記では、登記事項が最初から間違っていたことを「錯誤」といい、更正の登記の原因になる。", "e": "民法95条: 重大な過失による錯誤は取り消せないが、相手方が悪意または重過失なら取り消せる。不動産登記: 地積を測り間違えて登記したときは「錯誤」を原因に地積の更正の登記をする。後から状況が変わった「変更」とは区別する。", "c": "c55_14.html", "ct": "15 章「錯誤」"}, "k:現に利益を受けている限度": {"t": "現に利益を受けている限度", "m": "宣告で財産を得た人は、その権利を失いますが、返すのは、今も残っている利益の分（現に利益を受けている限度）です。", "c": "c55_07.html", "ct": "7 章「不在者の財産管理・失踪の宣告」"}, "k:みなす": {"t": "みなす", "m": "実際がどうであっても、法律の上ではそう扱うことです。反対の証拠を出しても、覆りません。", "c": "c55_02.html", "ct": "2 章「権利能力・意思能力」"}, "k:契約": {"t": "契約", "m": "契約は、申込みと承諾という、向かい合う二つの意思表示が合うことで成り立つ法律行為です。", "c": "c55_11.html", "ct": "11 章「法律行為」"}, "k:本人": {"t": "本人", "m": "代わりに法律行為をしてもらう人を本人、本人に代わって法律行為をする人を代理人と呼びます。", "c": "c55_14b.html", "ct": "16 章「詐欺・強迫」"}, "k:法定代理": {"t": "法定代理", "m": "本人が頼むのではなく、法律の定めで代理権が生じる代理を、法定代理と呼びます。", "c": "c55_15.html", "ct": "18 章「代理」"}, "k:債務の履行": {"t": "債務の履行", "m": "すでに負っている債務を果たすこと。", "c": "c55_15b.html", "ct": "19 章「自己契約・双方代理と代理権の濫用」"}, "k:瑕疵ある意思表示": {"t": "瑕疵ある意思表示", "m": "勘違いをしたり、だまされたり、おどされたりして、きずのある形でされた意思表示を、瑕疵ある意思表示と呼びます。"}}, "skip": ["不動産", "一不動産一登記記録", "非課税"]}</script>
+<script>document.querySelectorAll('.q button').forEach(b=>b.addEventListener('click',()=>{const q=b.closest('.q');q.classList.add('done');q.querySelectorAll('button').forEach(x=>x.classList.toggle('ok',x.hasAttribute('data-ok')));if(!b.hasAttribute('data-ok'))b.classList.add('ng');}));
+const bar=document.querySelector('.bar .prog i'),now=document.querySelector('.bar .now'),hs=[...document.querySelectorAll('.sheet h2')];
+function upd(){const d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?100*d.scrollTop/m:0)+'%';let c='';for(const x of hs){if(x.getBoundingClientRect().top<120)c=x.dataset.t||'';}now.textContent=c;}
+addEventListener('scroll',upd,{passive:true});upd();
+// 用語の小窓。本文に出てくる用語集の語（やさしい版と同じ用語集）に点線を引き、押すと意味を下に出す。
+// 同じ語は、場面ごと（場面の無い章は節ごと）に最初の 1 回。見出し・リンク・ボタン・過去問の一覧・図・表の見出しの中は対象にしない。
+// 太字（その場で教えている語）には点線を引かず、その場面ではもう引かない。教科書の章で教えた語は、小窓に「教えた章」へのリンクが出る。
+(function () {
+  if (!window.YG) return;
+  const A = YG.alias, E = YG.ent;
+  const SK = new Set(YG.skip || []);   // 中に用語を含むが別の語（不動産の中の「動産」など）。先に食わせて、小窓にしない
+  const ks = Object.keys(A).concat([...SK]).sort((a, b) => b.length - a.length);
+  if (!ks.length) return;
+  const re = new RegExp(ks.map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|'), 'g');
+  const NG = 'a,button,summary,.meta,.labs,svg,h1,h2,h3,th,.bamen,.yg,.saki,nav,.stat,.kick,script,style';
+  document.querySelectorAll('.hero,.sheet').forEach(sec => {
+    let seen = new Set();
+    const w = document.createTreeWalker(sec, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
+      acceptNode: n => n.nodeType === 1
+        ? (n.classList.contains('bamen') ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP)   // 場面の区切りだけ拾う
+        : ((n.parentElement && n.parentElement.closest(NG)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT)
+    });
+    const ns = []; while (w.nextNode()) ns.push(w.currentNode);
+    ns.forEach(n => {
+      if (n.nodeType === 1) { seen = new Set(); return; }   // 場面が変わったら、もう一度引く
+      const s = n.nodeValue; let last = 0, f = null, m; re.lastIndex = 0;
+      const futo = n.parentElement.tagName === 'B';
+      while ((m = re.exec(s))) {
+        if (SK.has(m[0])) continue;
+        const id = A[m[0]]; if (seen.has(id)) continue; seen.add(id);
+        if (futo) continue;
+        f = f || document.createDocumentFragment();
+        f.append(s.slice(last, m.index));
+        const b = document.createElement('span'); b.className = 'yg'; b.tabIndex = 0; b.setAttribute('role', 'button'); b.dataset.y = id; b.textContent = m[0];
+        f.append(b); last = m.index + m[0].length;
+      }
+      if (f) { f.append(s.slice(last)); n.replaceWith(f); }
+    });
+  });
+  const p = document.createElement('div'); p.id = 'ygp'; p.hidden = true; p.setAttribute('role', 'dialog'); document.body.append(p);
+  function show(el) {
+    const e = E[el.dataset.y]; if (!e) return;
+    p.textContent = '';
+    const t = document.createElement('b'); t.textContent = e.t;
+    const m = document.createElement('p'); m.textContent = e.m; p.append(t, m);
+    if (e.e) { const x = document.createElement('p'); x.className = 'e'; x.textContent = e.e; p.append(x); }
+    if (e.c) { const a = document.createElement('a'); a.className = 'c'; a.href = e.c; a.textContent = e.ct + ' で学んだ語 ›'; p.append(a); }
+    const c = document.createElement('button'); c.type = 'button'; c.textContent = '閉じる'; c.addEventListener('click', () => { p.hidden = true; }); p.append(c);
+    p.hidden = false;
+  }
+  document.addEventListener('click', ev => {
+    const y = ev.target.closest('.yg'); if (y) { show(y); return; }
+    if (!ev.target.closest('#ygp')) p.hidden = true;
+  });
+  document.addEventListener('keydown', ev => {
+    if (ev.key === 'Escape') p.hidden = true;
+    if (ev.key === 'Enter' && document.activeElement && document.activeElement.classList.contains('yg')) show(document.activeElement);
+  });
+})();
+</script>
+</html>

@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>32 章 消滅時効｜ちょらぼ教科書（お試し）</title>
+<link rel="canonical" href="../kyokasho/c55_23.html">
+<meta name="description" content="土地家屋調査士試験のための民法の教科書（お試し版）。32 章「消滅時効」。起算点と期間">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ちょらぼ">
+<meta property="og:title" content="32 章 消滅時効｜ちょらぼ教科書"><meta property="og:url" content="https://cholabo.jp/kyokasho/c55_23.html">
+<meta property="og:image" content="https://cholabo.jp/ogimage.png"><meta property="og:locale" content="ja_JP">
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>/* 教科書の段の見た目（build/kyokasho_kyo.py が各章に埋め込む）。2026-11-20
+   方針: 色は 3 つまで（緑＝決まり、金＝見方、藍＝基本の考え）。枠線と色面を減らし、余白と文字の大きさで区別する。 */
+:root{
+  --paper:#f6f4ef; --sheet:#fff; --ink:#22262b; --sub:#6b7078; --faint:#9a9ea5; --line:#e7e3da;
+  --green:#1d6b57; --green-w:#eef5f1; --gold:#9a6d12; --gold-w:#fbf5e4; --indigo:#434c9c; --indigo-w:#f1f2fa;
+  --maru:#c0392b; --batsu:#2b4bb0;
+  --serif:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
+  --sans:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic UI","Noto Sans JP",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.95;-webkit-font-smoothing:antialiased;font-feature-settings:"palt"}
+a{color:var(--green)}
+main{max-width:700px;margin:0 auto;padding:0 16px 80px}
+
+/* 上の帯: いまの章と、どこまで読んだか */
+.bar{position:sticky;top:0;z-index:10;background:rgba(246,244,239,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:700px;margin:0 auto;padding:10px 16px 9px;display:flex;align-items:baseline;gap:10px;font-size:13px;color:var(--sub)}
+.bar b{font-family:var(--serif);font-size:15px;color:var(--ink);letter-spacing:.04em}
+.bar .now{margin-left:auto;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:55%}
+.bar .prog{height:2px;background:transparent}.bar .prog i{display:block;height:2px;width:0;background:var(--green);transition:width .1s linear}
+
+/* 章の頭 */
+.hero{padding:44px 4px 20px}
+.hero .kick{font-size:12.5px;letter-spacing:.18em;color:var(--green);font-weight:700}
+.hero h1{font-family:var(--serif);font-size:38px;font-weight:700;letter-spacing:.08em;line-height:1.3;margin:6px 0 10px}
+.hero .sub{color:var(--sub);font-size:15px;line-height:1.8;margin:0 0 16px}
+.hero .stat{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--sub);padding-top:14px;border-top:1px solid var(--line)}
+.hero .stat b{font-family:var(--serif);font-size:20px;color:var(--ink);margin-right:3px;font-weight:700}
+.hero .iri{display:block;margin-top:14px;font-size:13px;line-height:1.6;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:12px;padding:8px 14px;background:var(--sheet)}
+.hero .iri:before{content:"先に読む";display:block;font-size:11px;letter-spacing:.12em;color:var(--faint)}
+.hero .iri:after{content:" ›";color:var(--green)}
+
+.sheet{background:var(--sheet);border-radius:18px;padding:26px 24px 24px;margin:18px 0;box-shadow:0 1px 2px rgba(40,35,20,.04),0 8px 24px -12px rgba(40,35,20,.10)}
+.sheet.fig0{padding:18px 24px 14px}
+.figcap{font-size:12.5px;color:var(--sub);text-align:center;line-height:1.7;margin:6px 0 0}
+.fig{display:block;margin:16px auto;max-width:100%;height:auto}
+
+.toc{padding:18px 24px}
+.toc .t{font-size:12px;letter-spacing:.14em;color:var(--faint)}
+.toc ol{list-style:none;margin:6px 0 0;padding:0;counter-reset:t}
+.toc li{counter-increment:t;border-top:1px solid var(--line)}.toc li:first-child{border-top:0}
+.toc a{display:flex;gap:12px;align-items:baseline;padding:9px 0;color:var(--ink);text-decoration:none;font-size:15px}
+.toc a:before{content:counter(t);font-family:var(--serif);font-size:15px;color:var(--green);width:1.2em;text-align:center}
+.toc a .n{margin-left:auto;font-size:12px;color:var(--faint)}
+
+/* 節 */
+.sheet h2{font-family:var(--serif);font-size:23px;font-weight:700;letter-spacing:.05em;line-height:1.5;margin:0 0 14px;display:flex;gap:12px;align-items:center}
+.sheet h2 .num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;font-family:var(--sans);font-size:14px;font-weight:700;display:grid;place-items:center;letter-spacing:0}
+.sheet.yomi h2 .num{background:var(--faint)}
+.sheet.yomi h2:after{content:"読みもの";font-family:var(--sans);font-size:11px;font-weight:400;color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:0 9px;letter-spacing:.08em}
+.sheet h3{font-size:15px;margin:22px 0 4px;color:var(--sub)}
+p{margin:14px 0}
+.koe,.hook{margin:18px 0 10px}
+
+/* 決まりの文 */
+.rule{position:relative;margin:16px 0 8px;padding:14px 16px 9px 20px;background:var(--green-w);border-radius:12px;font-weight:600;font-size:16.5px;line-height:1.85}
+.rule:before{content:"";position:absolute;left:8px;top:16px;bottom:14px;width:3px;border-radius:2px;background:var(--green)}
+.rule .meta{display:block;margin-top:5px;font-size:11.5px;font-weight:400;color:var(--faint);line-height:1.6}
+.rule .meta a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+.rule .meta summary{cursor:pointer;list-style:none}.rule .meta summary::-webkit-details-marker{display:none}
+.rule .meta .kq{color:var(--green);font-weight:600;white-space:nowrap;margin-left:2px}
+.rule .meta .kq:after{content:" ▾"}.rule .meta[open] .kq:after{content:" ▴"}
+.rule .meta ul{list-style:none;margin:8px 0 6px;padding:10px 12px;background:#fff;border-radius:10px;font-size:13px;color:#4a4f57;line-height:1.75}
+.rule .meta li{margin:0 0 10px}.rule .meta li:last-child{margin:0}
+.rule .meta .lab{font-weight:700;color:var(--green);text-decoration:none}
+.rule .meta .ans{font-weight:700;margin-left:4px}.rule .meta .o{color:var(--maru)}.rule .meta .x{color:var(--batsu)}
+.ctx{color:var(--faint)}
+
+/* 理由 */
+.why2{margin:6px 0 12px 20px;font-size:14.5px;color:#4a4f57;line-height:1.85}
+.why2 b,.why2 summary{font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--green);margin-right:8px}
+.why2.tatamu{margin-top:0}.why2.tatamu summary{cursor:pointer;list-style:none;display:inline-block;color:var(--faint);font-weight:400;letter-spacing:.06em}
+.why2.tatamu summary::-webkit-details-marker{display:none}
+.why2.tatamu summary:after{content:" ▾"}.why2.tatamu[open] summary:after{content:" ▴"}
+.why2.tatamu[open] summary{display:block;color:var(--green);font-weight:700;letter-spacing:.12em}
+
+/* 出題・あとでつながる */
+.deru,.ato{margin:12px 0;padding:10px 0 0;border-top:1px dashed var(--line);font-size:13.5px;color:#4a4f57;line-height:1.8}
+.deru b,.ato b{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;margin-right:8px;color:var(--green)}
+.ato b{color:var(--sub)}
+.deru .labs{display:block;font-size:11.5px;color:var(--faint);margin-top:2px}.deru .labs a{color:var(--faint);text-underline-offset:3px}
+
+/* 見方・基本の考え */
+.back,.kangae{margin:16px 0;padding:12px 16px;border-radius:12px;font-size:14.5px;line-height:1.85}
+.back{background:var(--gold-w)}.back a{color:var(--gold);font-weight:700;text-decoration:none;font-size:14.5px}
+.kangae{background:var(--indigo-w)}.kangae b{color:var(--indigo)}.kangae a{font-size:12px;color:var(--indigo);margin-left:6px;text-decoration:none;white-space:nowrap}
+
+/* 確かめ */
+.q{margin:20px 0 6px;padding:16px 18px 14px;border:1.5px solid var(--line);border-radius:16px;background:#fdfcfa}
+.q>b{display:inline-block;font-size:11px;letter-spacing:.14em;color:#fff;background:var(--ink);border-radius:999px;padding:1px 11px;margin-bottom:6px;font-weight:700}
+.q br:first-of-type{display:none}
+.q .btns{display:flex;gap:10px;margin-top:10px}
+.q button{flex:1;height:46px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font-size:20px;font-family:var(--sans);color:var(--ink);cursor:pointer;transition:background .15s,border-color .15s}
+.q button:hover{border-color:#bbb}
+.q.done button.ok{background:#e4f3ea;border-color:#7dbf9c;font-weight:700}
+.q.done button.ng{background:#fbe3e1;border-color:#e3a39c}
+.chu{display:block;color:#9a6d12;font-size:12.5px;line-height:1.7;margin-top:2px}
+.kakomon .q{margin:14px 0 4px}.kakomon .q>b{background:var(--green)}
+.q .kr{display:block;margin:6px 0 4px;padding-left:10px;border-left:3px solid var(--line);color:var(--ink)}.q a.ap{font-size:12.5px;color:var(--green);text-decoration:none;font-weight:700}
+.q .ans{display:none;margin-top:10px;font-size:14px;line-height:1.8;color:#4a4f57}.q.done .ans{display:block}
+
+/* まとめ・表 */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.7;margin:10px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}
+thead th,tr:first-child th{font-size:12px;color:var(--sub);font-weight:700;letter-spacing:.06em;border-bottom:1.5px solid var(--ink)}
+tr:not(:first-child) th:first-child{color:var(--sub);font-weight:600;white-space:nowrap}
+table{table-layout:auto;word-break:break-all;overflow-wrap:anywhere}
+.matome h2 .num{background:var(--ink)}
+.shiten{margin:6px 0 18px;padding:14px 16px 8px;border-radius:12px;background:var(--green-w)}
+.shiten h3{margin:0 0 6px;font-size:12px;color:var(--green);letter-spacing:.08em}
+.shiten ol{margin:0;padding-left:1.3em}.shiten li{margin:0 0 10px;font-size:14.5px;line-height:1.85}
+.shiten li b{display:block}
+/* 過去問に出ていない決まり（11/24 夜）: 最初の畳んだ版の見た目で、畳まない。灰色の小さな札に、決まりの文を箇条で */
+.hoka{margin:22px 0 4px;padding:12px 16px 8px;border-radius:12px;background:var(--paper)}
+.hoka .hoka-t{font-size:14px;font-weight:700;color:var(--sub)}
+.hoka p{font-size:13px;color:var(--sub);line-height:1.8;margin:6px 0 8px}
+.hoka ul{margin:0;padding-left:1.2em}.hoka li{font-size:14px;line-height:1.85;margin:0 0 8px}
+.hoka li .src{font-size:11.5px;color:var(--faint);white-space:nowrap}.hoka li .src a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+
+.foot{display:flex;justify-content:space-between;gap:12px;margin:26px 0 10px;font-size:14px}
+.foot a,.foot span{flex:1;padding:14px 16px;border-radius:14px;background:var(--sheet);text-decoration:none;color:var(--ink);box-shadow:0 1px 2px rgba(40,35,20,.04)}
+.foot small{display:block;font-size:11px;color:var(--faint);letter-spacing:.1em}
+.foot .next{text-align:right}.foot span{color:var(--faint)}
+.note{font-size:12px;color:var(--faint);line-height:1.8;margin:18px 4px}
+small{color:var(--sub)}
+
+@media (max-width:480px){
+  body{font-size:15.5px}.hero{padding-top:30px}.hero h1{font-size:31px}
+  .sheet{padding:22px 18px 20px;border-radius:16px}.sheet h2{font-size:20.5px}
+  .rule{font-size:16px}
+}
+.rule.saikei{background:#f6f5f1}.rule.saikei:before{background:var(--faint)}.rule .meta .sk{color:var(--sub)}
+.kj{display:flex;gap:10px;flex-wrap:wrap}.kj a{font-size:13.5px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 14px;color:var(--green);background:#fff}
+.sheet h3{font-size:13px;letter-spacing:.1em;color:var(--sub);margin:26px 0 2px;padding-top:14px;border-top:1px solid var(--line)}
+.saki{font-size:12px;color:var(--sub);margin:-2px 0 10px 20px}.saki:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-right:6px;vertical-align:1px}
+td.grp{font-size:12.5px;font-weight:700;color:var(--green);letter-spacing:.04em;padding-top:16px;border-bottom:1px solid var(--green)}
+table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:38%}
+/* スマホ幅の表（11/22 管理人「スマホだとやたら縦長になる」）: 行の見出しを折り返し、列の幅を決める。札の余白にはみ出して幅をかせぐ。列の数の class（c2〜c5）は build が付ける */
+@media (max-width:520px){
+  table{table-layout:fixed;font-size:13px;line-height:1.6;width:calc(100% + 20px);margin:10px -10px;word-break:normal;line-break:strict}
+  th,td{padding:8px 5px}
+  thead th,tr:first-child th{font-size:11.5px;letter-spacing:0}
+  tr:not(:first-child) th:first-child,table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:auto}
+  table.c2 tr:first-child>:first-child{width:30%}
+  table.c2.sakai tr:first-child>:first-child{width:38%}
+  table.c3 tr:first-child>:first-child{width:23%}
+  table.c4 tr:first-child>:first-child{width:25%}
+  table.c5 tr:first-child>:first-child{width:22%}
+  table.c3,table.c4,table.c5{font-size:12.5px}
+}
+
+/* 用語の小窓 */
+.yg{border-bottom:1px dotted currentColor;cursor:help}
+.yg:focus-visible{outline:2px solid #6b8e4e;outline-offset:2px;border-radius:3px}
+#ygp{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;width:min(560px,calc(100% - 24px));max-height:60vh;overflow:auto;background:#fffdf6;color:#222;border:1px solid #cfc7b0;border-radius:14px;padding:14px 16px 12px;box-shadow:0 10px 34px rgba(0,0,0,.2);z-index:60;font-size:14px;line-height:1.75}
+#ygp[hidden]{display:none}
+#ygp b{display:block;font-size:15px;margin-bottom:4px}
+#ygp p{margin:0 0 6px}
+#ygp p.e{color:#555;font-size:13px}
+#ygp a.c{display:block;margin:2px 0 0;font-size:13px;color:#1d6b57;text-decoration:none;font-weight:700}
+#ygp button{display:block;margin:6px 0 0 auto;border:1px solid #cfc7b0;background:#fff;border-radius:8px;padding:4px 12px;font:inherit;font-size:13px;cursor:pointer}
+
+/* ことばの箱（まぎらわしい語を並べて説明する） */
+dl.kotoba{margin:18px 0;padding:12px 16px 6px;background:#f7f5ee;border:1px solid #e3ddc9;border-radius:12px}
+dl.kotoba .kt{font-size:12px;letter-spacing:.12em;color:#7a6f52;margin-bottom:6px}
+dl.kotoba dt{font-weight:700;margin-top:8px}
+dl.kotoba dd{margin:2px 0 8px;line-height:1.8}
+
+/* 話の場面 */
+.bamen{margin:34px 0 12px;padding-top:18px;border-top:1px solid #e6e1d2;font-family:"Shippori Mincho",serif;font-weight:700;font-size:19px;line-height:1.5}
+.bamen > span:first-child{display:block;font-family:"Zen Kaku Gothic New",sans-serif;font-size:12px;font-weight:500;letter-spacing:.14em;color:#8a7a4f;margin-bottom:2px}
+h2 + .bamen{border-top:0;padding-top:0;margin-top:14px}
+p.ketsu{margin:14px 0;padding:10px 14px;border-left:4px solid #c9a44a;background:#fbf7ea;border-radius:0 10px 10px 0;font-weight:500}
+.sheet > .bamen:first-child{border-top:0;padding-top:0;margin-top:4px}
+/* 11/26 過去問の無い単元のまとめ: 区切りは場面と同じ、札は欄と同じ見た目（場面の中なので、上の余白だけ詰める） */
+.hoka.fuda{margin:14px 0 4px}
+.bamen.tangen > span:first-child{color:var(--sub)}
+/* 11/27 見本: 2 周目に回す所（過去問に出ていない単元のまとめ・章末の欄）を、題だけ出して折りたたむ */
+details.tatamu{margin:26px 0 10px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper)}
+details.tatamu > summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:10px;padding:12px 14px;font-size:15px;line-height:1.5}
+details.tatamu > summary::-webkit-details-marker{display:none}
+details.tatamu > summary:after{content:"開く";margin-left:auto;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu[open] > summary:after{content:"閉じる"}
+details.tatamu > summary .nishu{flex:none;font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff}
+details.tatamu > summary b{font-family:"Shippori Mincho",serif;font-size:16px}
+details.tatamu > summary em{font-style:normal;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu .tatamu-in{padding:0 14px 12px}
+details.tatamu .tatamu-in > p.koe:first-child{margin-top:4px}
+details.tatamu .hoka.fuda{background:#fff}
+.toc a .n{margin-left:auto}
+details.tatamu.ko{margin:14px 0 4px}
+details.tatamu.ko > summary b{font-family:inherit;font-size:14px;font-weight:700;color:var(--sub)}
+.nishu-note{margin:14px 0 0;padding:10px 14px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper);font-size:14px;line-height:1.8;color:var(--sub)}
+.nishu-note .nishu{font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff;margin-right:8px;white-space:nowrap}
+.sheet.matome > details.tatamu{margin:0}
+</style>
+<div class="bar"><div class="in"><a href="/" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">調査士</a><a href="./" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">目次</a><span>民法</span><b>消滅時効</b><span class="now"></span></div><div class="prog"><i></i></div></div>
+<main>
+<header class="hero">  <script async src="https://www.googletagmanager.com/gtag/js?id=G-C34PHRSJN4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag("js", new Date());
+    gtag("config", "G-C34PHRSJN4");
+  </script>
+<div class="kick">教科書　民法</div><h1>消滅時効</h1>
+<p class="sub">使わないままの権利は、いつ消えるのでしょうか。権利ごとの期間と、数え始める時を見ます。</p>
+<div class="stat"><span><b>3</b>決まり</span><span><b>4</b>過去問の肢</span><span><b>3</b>確かめ</span></div>
+</header>
+<nav class="sheet toc"><div class="t">この章の流れ</div><ol><li><a href="#b1">債権の消滅時効</a></li><li><a href="#b2">所有権と消滅時効</a></li><li><a href="#b3">地役権の消滅時効</a></li><li><a href="#kakomon">この章の過去問を解く<span class="n">4 肢</span></a></li></ol></nav>
+<section class="sheet" id="s1">
+<div class="bamen" id="b1"><span>場面 1</span>債権の消滅時効</div><p class="koe">佐藤さんは、知人の田中さんに 100 万円を貸しました。返す日は、4 月 1 日と決めました。その日が来ても田中さんは返さず、佐藤さんも、返してほしいと言わないまま、年月がたちました。佐藤さんの「返してほしい」と言える権利は、いつ時効で消えるでしょうか。</p><p class="ketsu">返す日から 5 年たつと、時効で消えます。佐藤さんは、返す日が来て、返してもらえるようになったことを知っていたからです。</p><p class="koe">人に対して、お金を払うことなど、ある行いを求めることができる権利を、債権と呼ぶのでした（時効の援用・放棄の章）。佐藤さんが田中さんに 100 万円を返すよう求める権利も、債権です。</p><p class="koe">時効の期間を数え始める時を、<b>起算点</b>と呼びます。債権には、原則として、起算点の違う 2 つの期間があります。権利を実際に使うこと（行使）ができると知った時から 5 年と、権利を行使できる時から 10 年です。どちらかが先に過ぎれば、時効が完成します。返す日を決めて貸した佐藤さんは、返す日に、行使できることを知っています。だから、返す日から 5 年です。</p><div class="rule" id="mp-sosoku-saiken-shometsu-jikou">債権は、権利を行使できることを知った時から五年間、又は権利を行使できる時から十年間行使しないときは、時効によって消滅する。<div class="meta"><a href="../jobun/minpo166.html" target="_blank" rel="noopener" title="民法166条1項">民法166条1項</a></div></div><div class="q"><b>確かめ</b><div>鈴木さんは、返す日を決めて友人にお金を貸した。返す日を過ぎても、返してほしいと言わないままでいると、この権利の消滅時効は、返す日から 5 年で完成する。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。返す日を決めた鈴木さんは、返す日に、行使できることを知っています。行使できると知った時から 5 年で、時効が完成します。</div></div><div class="bamen" id="b2"><span>場面 2</span>所有権と消滅時効</div><p class="koe">佐藤さんは、山林を持っています。ところが、伊藤さんが勝手に、その山林の登記を自分の名前に移していました。伊藤さんは、山林を使っていません。佐藤さんが気づいたのは、それから 30 年後です。佐藤さんは、今からでも、伊藤さんに登記を消すよう求めることができるでしょうか。</p><p class="ketsu">求めることができます。所有権は、消滅時効にかかりません。所有権に基づいて、登記を消すよう求める権利も、消滅時効にかかりません。</p><p class="koe">勝手に登記を移しても、所有権は移りません。登記に名前が載っても、それだけでは所有者にならないのでした（法律行為の章）。山林の所有者は、佐藤さんのままです。事実と違う登記は、佐藤さんの所有権のじゃまになるので、佐藤さんは、登記を消すよう求めることができます。</p><p class="koe">自分の物を取り戻したり、じゃまを除いたりするよう求める、所有権に基づく権利は、物権的請求権の一つです。登記を消すよう求めるのは、じゃまを除くよう求めることに当たるので、佐藤さんのこの権利も、物権的請求権です。民法は、債権でも所有権でもない財産権は、行使できる時から 20 年、行使しないと時効で消える、と定めています。所有権は、ここからはっきり除かれています。</p><p class="koe">所有権に基づいて物を返すよう求める権利などは、所有権のはたらきの一つで、所有権から離れた別の権利ではありません。そのため、所有権と同じく、消滅時効にかかりません。</p><div class="rule" id="minpo-sosoku-shoyuken-seikyuken-jikou">所有権は消滅時効にかからず、所有権に基づく物権的請求権も独立に時効によって消滅することはない。<details class="meta"><summary><a href="../jobun/minpo166.html" target="_blank" rel="noopener" title="民法166条2項">民法166条2項</a>・<span title="大判大5.6.23">大判大5.6.23</span>　<span class="kq">過去問 3</span></summary><ul><li><a class="lab" href="../quiz.html?start=R8-2-ア&mode=year" target="_blank" rel="noopener">R8-2-ア</a>　A所有の甲土地にB名義の所有権移転登記がされている場合におけるAのBに対する所有権に基づく妨害排除請求権としての当該所有権移転登記の抹消登記手続請求権は、時効によっては、消滅しない。 <span class="ans o">◯</span></li><li><a class="lab" href="../quiz.html?start=R5-2-オ&mode=year" target="_blank" rel="noopener">R5-2-オ</a>　所有権が時効によって消滅することはないが、所有権に基づく返還請求権は時効によって消滅する。 <span class="ans x">✕</span></li><li><a class="lab" href="../quiz.html?start=H26-2-ア&mode=year" target="_blank" rel="noopener">H26-2-ア</a>　所有権に基づく物権的請求権は、10年の消滅時効により消滅する。 <span class="ans x">✕</span></li></ul></details></div><div class="back"><b>全体としてうまく回るか</b>：所有者が、物をしばらく使わずに置いておくことは、珍しくありません。使わない年月がたっただけで所有権を失うとしたら、だれも安心して土地を持っていられません。</div><div class="q"><b>確かめ</b><div>伊藤さんが、高橋さんの土地の登記を、勝手に自分の名前に移した。土地には高橋さんが住み続けている。それから 30 年たっていれば、高橋さんは、もう登記を消すよう求めることはできない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。所有権は消滅時効にかからず、所有権にもとづいて登記を消すよう求める権利も、時効で消えません。</div></div><div class="bamen" id="b3"><span>場面 3</span>地役権の消滅時効</div><p class="koe">佐藤さんは、自分の畑へ行くのに、鈴木さんの土地の中を通って近道をする権利を持っています。自分の土地の便益のために他人の土地を使う、このような権利を、<b>地役権</b>と呼びます（くわしくは、物権の編で見ます）。佐藤さんは、ときどき鈴木さんの土地を通っていましたが、別の道ができてからは、まったく通らなくなりました。最後に通った時から、20 年がたちました。佐藤さんの地役権は、どうなっているでしょうか。</p><p class="ketsu">時効で消えています。地役権は、行使できる時から 20 年行使しないと、時効で消えます。ときどき使う形の地役権は、最後に使った時から数えます。</p><p class="koe">地役権は、債権でも所有権でもない財産権なので、20 年の時効にかかります。20 年をいつから数えるかは、地役権の使われ方で 2 つに分かれます。ときどき使う形の地役権（継続的でなく行使される地役権）は、最後に使った時から数えます。いつも続けて使われている形の地役権（継続的に行使される地役権）は、使うのを妨げる事実が生じた時から数えます。</p><div class="rule" id="mp-bukken-chiekiken-shometsu-jikou">地役権は、権利を行使できる時から二十年間行使しないときは時効によって消滅し、その期間は、継続的でなく行使される地役権では最後の行使の時から、継続的に行使される地役権ではその行使を妨げる事実が生じた時から起算する。<details class="meta"><summary><a href="../jobun/minpo166.html" target="_blank" rel="noopener" title="民法166条2項">民法166条2項</a>・<span title="民法291条">民法291条</span>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="../quiz.html?start=R8-2-オ&mode=year" target="_blank" rel="noopener">R8-2-オ</a>　地役権は、時効によっては、消滅しない。 <span class="ans x">✕</span></li></ul></details></div><div class="q"><b>確かめ</b><div>田中さんは、隣の土地をときどき通って近道をする地役権を持っていたが、別の道ができてから一度も通らず、最後に通った時から 20 年がたった。この地役権の消滅時効は、完成している。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。地役権は、行使できる時から 20 年行使しないと、時効で消えます。ときどき使う形の地役権は、最後に使った時から数えます。</div></div></section>
+<section class="sheet matome"><h2 data-t="まとめ"><span class="num">✓</span>この章のまとめ</h2><div class="shiten"><h3>この章を通して</h3><ol><li><b>使わない権利は、時がたつと消える。</b>債権は、原則として、行使できると知った時から 5 年、行使できる時から 10 年、行使しないと時効で消えます。地役権のような、債権でも所有権でもない財産権は、行使できる時から 20 年です。</li><li><b>所有権だけは消えない。</b>所有権は消滅時効にかかりません。所有権に基づいて、登記を消すよう求めたり、物を返すよう求めたりする権利も、時効で消えません。</li><li><b>数え始める時は、権利の形で決まる。</b>地役権は、ときどき使う形なら最後に使った時から、いつも続けて使われる形なら使うのを妨げる事実が生じた時から数えます。</li></ol></div><table class="c2"><tr><th>場面</th><th>結論</th></tr><tr><th>債権の消滅時効</th><td>行使できると知った時から 5 年、行使できる時から 10 年。どちらかが先に過ぎれば完成する</td></tr><tr><th>所有権</th><td>所有権も、所有権に基づく請求権も、時効で消えない</td></tr><tr><th>地役権</th><td>行使できる時から 20 年で消える。ときどき使う形は最後に使った時から、続けて使う形は妨げる事実が生じた時から数える</td></tr></table><p>権利ごとの期間を並べます。</p><table class="c3"><tr><th>権利</th><th>知った時から</th><th>行使できる時から</th></tr><tr><th>債権（原則）</th><td>5 年</td><td>10 年</td></tr><tr><th>債権・所有権以外の財産権</th><td>—</td><td>20 年</td></tr><tr><th>所有権</th><td>かからない</td><td>かからない</td></tr></table><details class="tatamu"><summary><span class="nishu">2 周目</span><b>出ていない決まり</b><em>決まり 4</em></summary><div class="tatamu-in"><div class="hoka fuda"><p>次の決まりは、これまでの過去問には出ていません。</p><ul><li id="mt-sosoku-shometsu-jikou-jijitsujo-shogai">権利者が権利の存在や権利を行使できることを知らないことは事実上の障害にすぎず、権利を行使することができる時から進行する消滅時効の進行を妨げない。 <span class="src"><a href="../jobun/minpo166.html" target="_blank" rel="noopener" title="民法166条1項2号">民法166条1項2号</a>・<span title="大判昭12.9.17">大判昭12.9.17</span></span></li><li id="mt-sosoku-seimei-shintai-20nen-167">人の生命又は身体の侵害による損害賠償請求権は、権利を行使することができる時から20年間行使しないときに時効によって消滅する。 <span class="src"><span title="民法167条">民法167条</span>・<a href="../jobun/minpo166.html" target="_blank" rel="noopener" title="民法166条1項2号">民法166条1項2号</a></span></li><li id="mt-sosoku-saimu-furiko-baisho-kisanten">債務不履行による損害賠償請求権は本来の債権が形を変えたものにすぎないから、その消滅時効は、本来の債権の履行を請求することができる時から進行する。 <span class="src"><a href="../jobun/minpo166.html" target="_blank" rel="noopener" title="民法166条1項2号">民法166条1項2号</a>・<span title="最判昭35.11.1">最判昭35.11.1</span>・<span title="最判平10.4.24">最判平10.4.24</span></span></li><li id="mt-sosoku-kappu-kigen-rieki-soshitsu-jikou">割賦金弁済契約に、割賦払の約定に違反したときは債権者の請求により直ちに残債務全額を弁済すべき旨の約定がある場合、1回の不履行があっても各割賦金の消滅時効はそれぞれの約定弁済期の到来ごとに進行し、債権者が特に残債務全額の弁済を求める意思表示をしたときに限り、その時から全額について消滅時効が進行する。 <span class="src"><a href="../jobun/minpo166.html" target="_blank" rel="noopener" title="民法166条1項2号">民法166条1項2号</a>・<span title="最判昭42.6.23">最判昭42.6.23</span></span></li></ul></div></div></details></section>
+<section class="sheet kakomon" id="kakomon"><h2 data-t="過去問"><span class="num">問</span>この章の過去問を解く</h2><p class="koe">この章の決まりから出た過去問は 4 肢です（H26〜R8）。◯か✕かを選ぶと、答えと、元になる決まりが出ます。</p><div class="q"><b>R8-2-ア</b><div>A所有の甲土地にB名義の所有権移転登記がされている場合におけるAのBに対する所有権に基づく妨害排除請求権としての当該所有権移転登記の抹消登記手続請求権は、時効によっては、消滅しない。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">所有権は消滅時効にかからず、所有権に基づく物権的請求権も独立に時効によって消滅することはない。</span><a class="ap" href="../quiz.html?start=R8-2-ア&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>R5-2-オ</b><div>所有権が時効によって消滅することはないが、所有権に基づく返還請求権は時効によって消滅する。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">所有権は消滅時効にかからず、所有権に基づく物権的請求権も独立に時効によって消滅することはない。</span><a class="ap" href="../quiz.html?start=R5-2-オ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H26-2-ア</b><div>所有権に基づく物権的請求権は、10年の消滅時効により消滅する。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">所有権は消滅時効にかからず、所有権に基づく物権的請求権も独立に時効によって消滅することはない。</span><a class="ap" href="../quiz.html?start=H26-2-ア&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>R8-2-オ</b><div>地役権は、時効によっては、消滅しない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">地役権は、権利を行使できる時から二十年間行使しないときは時効によって消滅し、その期間は、継続的でなく行使される地役権では最後の行使の時から、継続的に行使される地役権ではその行使を妨げる事実が生じた時から起算する。</span><a class="ap" href="../quiz.html?start=R8-2-オ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div></section>
+<div class="foot"><a class="prev" href="c55_22b.html"><small>前</small>取得時効の対象・効果</a><a class="next" data-mada="1" aria-disabled="true"><small>次の章</small>物権とは</a></div>
+
+<section class="sheet koe-box" id="koe">
+<style>
+.koe-box{margin-top:28px}
+.koe-box h2{font-family:var(--serif);font-size:18px;margin:0 0 6px}
+.koe-box p{font-size:14px;color:var(--sub);margin:0 0 10px}
+.koe-box textarea{width:100%;min-height:96px;font:inherit;font-size:15px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);resize:vertical}
+.koe-box button{margin-top:8px;font:inherit;font-weight:700;font-size:14px;padding:8px 18px;border-radius:999px;border:1px solid var(--green);background:var(--green);color:#fff;cursor:pointer}
+.koe-box button:disabled{opacity:.5}
+.koe-box .st{font-size:13px;color:var(--sub);margin-top:6px;min-height:1.4em}
+a[data-mada]{pointer-events:none;opacity:.55}
+a[data-mada] small:after{content:"（準備中）"}
+</style>
+<h2>分かりにくい所を教えてください</h2>
+<p>お試し版です。分かりにくかった所、言葉が引っかかった所があれば、場面の番号を添えて送ってください（名前は要りません）。</p>
+<form id="koe-form"><textarea id="koe-t" maxlength="500" placeholder="例）場面 2 の「〜」が分かりにくい"></textarea><br><button id="koe-b" type="submit">送る</button><div class="st" id="koe-s" aria-live="polite"></div></form>
+<script>
+(function(){
+  var f=document.getElementById('koe-form'),t=document.getElementById('koe-t'),b=document.getElementById('koe-b'),s=document.getElementById('koe-s');
+  f.addEventListener('submit',function(e){e.preventDefault();var v=t.value.trim();if(!v){s.textContent='書いてから送ってください。';return;}
+    b.disabled=true;s.textContent='送信中…';
+    fetch('https://script.google.com/macros/s/AKfycbykTsPoM-VFHtSWZUmS-TTqZyi7gtJd637B94mw5i_rDgeNtd6_XCRLLTQQ7Z6Fj_x9/exec',{method:'POST',mode:'no-cors',body:new URLSearchParams({questionId:'教科書-c55_23',comment:v.slice(0,500)})})
+      .then(function(){t.value='';s.textContent='送りました。ありがとうございます。';if(window.gtag)gtag('event','kyokasho_koe',{chapter:'c55_23'});})
+      .catch(function(){s.textContent='送れませんでした。通信状態を確かめて、もう一度お試しください。';b.disabled=false;});});
+  document.querySelectorAll('.q button').forEach(function(x){x.addEventListener('click',function(){var q=x.closest('.q');if(q.dataset.sent)return;q.dataset.sent='1';
+    if(window.gtag)gtag('event','kyokasho_kakunin',{chapter:'c55_23',seikai:x.hasAttribute('data-ok')?'1':'0'});});});
+})();
+</script>
+</section>
+</main>
+<script>window.YG={"alias": {"意思表示": "ishi-hyoji", "履行": "riko", "法律行為": "horitsu-koi", "援用": "engyo", "取得時効": "shutoku-jiko", "弁済": "bensai", "物権的請求権": "bukkenteki-seikyuken", "返還請求権": "bukkenteki-seikyuken", "物権": "bukken", "債務不履行": "saimu-furikou", "債権": "saimusha", "債権者": "saimusha", "抹消": "masshou", "妨害排除請求権": "bukkenteki-seikyuken", "地役権": "chiekiken", "損害賠償": "k:損害賠償", "所有権移転登記": "k:所有権移転登記", "妨害排除請求": "k:妨害排除請求", "放棄": "k:放棄", "契約": "k:契約", "起算点": "k:起算点", "約定": "k:約定", "時効": "shutoku-jiko", "消滅時効": "shometsu-jiko", "財産権": "k:財産権"}, "ent": {"masshou": {"t": "抹消", "m": "記録されている登記を消すこと。権利の消滅（中身の効果）とは別で、登記記録の上で消す扱いをいう。", "e": "共用部分である旨の登記をするとき、登記官は職権で、表題部所有者の登記や権利に関する登記を抹消する。河川区域内の土地でなくなったときは、河川管理者が登記の抹消を嘱託する。"}, "ishi-hyoji": {"t": "意思表示", "m": "ある法律上の効果を望む意思を外に表すこと。契約の申込みと承諾、取消し、追認、遺言などはすべて意思表示。", "e": "AがBに「この土地を売る」と言うのが意思表示。詐欺・強迫によってされた意思表示は取り消せる（民法96条1項）。相手方が正当な理由なく到達を妨げたときは、通常到達すべきだった時に到達したものとみなす（民法97条2項）。", "c": "c55_02.html", "ct": "2 章「権利能力・意思能力」"}, "shutoku-jiko": {"t": "取得時効", "m": "他人の物を一定期間、所有の意思をもって平穏・公然に占有し続けると、その所有権を取得する仕組み。占有開始時に善意無過失なら10年、そうでなければ20年。", "e": "Bが隣地の一部を自分の土地だと信じて20年間使っていれば、援用によってその部分の所有権を取得する（民法162条）。時効で所有権を失う旧所有者や時効完成前の第三者には登記なしで対抗できるが、完成後の第三者には登記が要る。", "c": "c55_21.html", "ct": "28 章「時効の援用・放棄」"}, "saimu-furikou": {"t": "債務不履行", "m": "負担した債務が履行されないこと。", "e": "抵当権者は、被担保債権の債務不履行の後は、抵当不動産の賃料債権に物上代位できる。遺産分割協議で負担した債務が履行されなくても、債務不履行を理由に協議を解除することはできない（判例）。代理人が復代理人を選んだ後の責任も、委任契約の債務不履行の一般的な枠組みで判断される。"}, "riko": {"t": "履行", "m": "義務（債務）を実際に果たすこと。", "e": "他人の代理人として契約をした人は、代理権の証明も本人の追認も無いときは、相手方の選択で履行か損害賠償の責任を負う。遺産分割協議で負担した債務を一人が履行しなくても、それを理由に他の相続人は協議を解除できない。", "c": "c55_20b.html", "ct": "27 章「期限・期間」"}, "engyo": {"t": "援用", "m": "時効の効果を受ける人が「時効を主張する」と言うこと。時効は期間が過ぎただけでは効果が出ず、援用して初めて確定する。", "e": "20年占有したBが「時効取得した」と主張するのが援用（民法145条）。援用できるのは正当な利益のある者に限られ、時効完成後に債務を承認した者は援用できない（最大判昭41.4.20）。", "c": "c55_21.html", "ct": "28 章「時効の援用・放棄」"}, "horitsu-koi": {"t": "法律行為", "m": "意思表示によって権利や義務を発生・変更・消滅させる行為。売買契約・贈与・遺言・取消しなど。「取り消すことができる法律行為」のように、条文の主語としてよく出る。", "e": "成年被後見人の法律行為は取り消せるが、日用品の購入その他日常生活に関する行為は取り消せない（民法9条）。不法な条件を付した法律行為は無効（民法132条）。", "c": "c55_02.html", "ct": "2 章「権利能力・意思能力」"}, "saimusha": {"t": "債務者・債権者", "m": "債務者は、相手に対して物を渡す・お金を払うなどの義務（債務）を負う人。その相手で、それを求めることができる人が債権者。", "e": "贈与の約束なら、物をあげる側が債務者、もらう側が債権者。債務者が約束どおりにしないとき、債権者は損害賠償を請求できる。停止条件付法律行為は、条件が単に債務者の意思のみに係るときは無効になる。", "c": "c55_21.html", "ct": "28 章「時効の援用・放棄」"}, "chiekiken": {"t": "地役権", "m": "自分の土地（要役地）の便益のために、他人の土地（承役地）を使う権利。通行地役権、引水地役権など。土地の一部にも設定でき、その範囲を登記する。", "e": "承役地の一部に地役権を設定したときは、範囲を申請情報として地役権図面を付ける。一部の地役権者は分筆しなくても登記できるので、所有者に代位して分筆はできない。要役地の側に地役権の登記がある土地は合筆できず、承役地の側にあるだけなら合筆できる。"}, "bensai": {"t": "弁済", "m": "債務を果たすこと。債権者の側からは「弁済を受ける」という。", "e": "抵当権者は、担保の不動産から、他の債権者より先に弁済を受けられる。債務の一部でも弁済すると債務の承認に当たり、時効は残りを含む債務全体について更新する。", "c": "c55_21b.html", "ct": "29 章「時効の完成猶予・更新」"}, "bukkenteki-seikyuken": {"t": "物権的請求権", "m": "所有権などの物権に基づいて、物の支配を邪魔している相手に「返せ」「どけろ」「やめろ」と求める権利。返還請求・妨害排除請求・妨害予防請求の三つ。条文に直接の定めはなく、所有権の内容（民法206条）から当然に認められる。", "e": "自分の土地に他人の物が放置されていれば、その所有者に撤去を請求できる（放置したのが別人でも）。相手の故意・過失は要らない。所有権と一緒に存在するので消滅時効にかからない。建物を譲渡しても登記名義を残している人は、土地所有者からの建物収去請求を免れない（最判平6.2.8）。", "c": "c55_22b.html", "ct": "31 章「取得時効の対象・効果」"}, "bukken": {"t": "物権", "m": "権利の種類の一つ。地上権や不動産質権も物権に当たる。", "e": "物権の設定と移転は、当事者の意思表示だけで効力を生じる。不動産の物権の得喪と変更は登記、動産の物権の譲渡は引渡しがないと、第三者に対抗できない。", "c": "c55_22b.html", "ct": "31 章「取得時効の対象・効果」"}, "k:損害賠償": {"t": "損害賠償", "m": "鈴木さんは、不動産業者に、契約どおりにすること（履行）か、損害を償うこと（損害賠償）を求めることができます。", "c": "c55_16.html", "ct": "21 章「無権代理」"}, "k:所有権移転登記": {"t": "所有権移転登記", "m": "売買や相続などで所有権が移ったことを、登記記録に記録する登記。"}, "k:妨害排除請求": {"t": "妨害排除請求", "m": "自分の権利を妨げている物や状態を取り除くよう、相手に求めること。", "c": "c55_01.html", "ct": "1 章「民法の基本原則」"}, "k:放棄": {"t": "放棄", "m": "権利や利益を手放すこと。", "c": "c55_20b.html", "ct": "27 章「期限・期間」"}, "k:契約": {"t": "契約", "m": "契約は、申込みと承諾という、向かい合う二つの意思表示が合うことで成り立つ法律行為です。", "c": "c55_11.html", "ct": "11 章「法律行為」"}, "k:起算点": {"t": "起算点", "m": "時効の期間を数え始める時を、起算点と呼びます。"}, "k:約定": {"t": "約定", "m": "当事者の間の取決め。", "c": "c55_20b.html", "ct": "27 章「期限・期間」"}, "shometsu-jiko": {"t": "消滅時効", "m": "権利を一定期間使わないでいると消滅する仕組み。所有権は消滅時効にかからず、所有権に基づく物権的請求権も独立に時効消滅しない。", "e": "債権は権利を行使できることを知った時から5年、行使できる時から10年で消える（民法166条1項）。所有権と、所有権に基づく返還請求権は何年放っておいても消えない（民法166条2項、大判大5.6.23）。", "c": "c55_21.html", "ct": "28 章「時効の援用・放棄」"}, "k:財産権": {"t": "財産権", "m": "お金に換えられる価値を持つ権利を財産権と呼びます。", "c": "c55_22b.html", "ct": "31 章「取得時効の対象・効果」"}}, "skip": ["不動産", "一不動産一登記記録", "非課税"]}</script>
+<script>document.querySelectorAll('.q button').forEach(b=>b.addEventListener('click',()=>{const q=b.closest('.q');q.classList.add('done');q.querySelectorAll('button').forEach(x=>x.classList.toggle('ok',x.hasAttribute('data-ok')));if(!b.hasAttribute('data-ok'))b.classList.add('ng');}));
+const bar=document.querySelector('.bar .prog i'),now=document.querySelector('.bar .now'),hs=[...document.querySelectorAll('.sheet h2')];
+function upd(){const d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?100*d.scrollTop/m:0)+'%';let c='';for(const x of hs){if(x.getBoundingClientRect().top<120)c=x.dataset.t||'';}now.textContent=c;}
+addEventListener('scroll',upd,{passive:true});upd();
+// 用語の小窓。本文に出てくる用語集の語（やさしい版と同じ用語集）に点線を引き、押すと意味を下に出す。
+// 同じ語は、場面ごと（場面の無い章は節ごと）に最初の 1 回。見出し・リンク・ボタン・過去問の一覧・図・表の見出しの中は対象にしない。
+// 太字（その場で教えている語）には点線を引かず、その場面ではもう引かない。教科書の章で教えた語は、小窓に「教えた章」へのリンクが出る。
+(function () {
+  if (!window.YG) return;
+  const A = YG.alias, E = YG.ent;
+  const SK = new Set(YG.skip || []);   // 中に用語を含むが別の語（不動産の中の「動産」など）。先に食わせて、小窓にしない
+  const ks = Object.keys(A).concat([...SK]).sort((a, b) => b.length - a.length);
+  if (!ks.length) return;
+  const re = new RegExp(ks.map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|'), 'g');
+  const NG = 'a,button,summary,.meta,.labs,svg,h1,h2,h3,th,.bamen,.yg,.saki,nav,.stat,.kick,script,style';
+  document.querySelectorAll('.hero,.sheet').forEach(sec => {
+    let seen = new Set();
+    const w = document.createTreeWalker(sec, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
+      acceptNode: n => n.nodeType === 1
+        ? (n.classList.contains('bamen') ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP)   // 場面の区切りだけ拾う
+        : ((n.parentElement && n.parentElement.closest(NG)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT)
+    });
+    const ns = []; while (w.nextNode()) ns.push(w.currentNode);
+    ns.forEach(n => {
+      if (n.nodeType === 1) { seen = new Set(); return; }   // 場面が変わったら、もう一度引く
+      const s = n.nodeValue; let last = 0, f = null, m; re.lastIndex = 0;
+      const futo = n.parentElement.tagName === 'B';
+      while ((m = re.exec(s))) {
+        if (SK.has(m[0])) continue;
+        const id = A[m[0]]; if (seen.has(id)) continue; seen.add(id);
+        if (futo) continue;
+        f = f || document.createDocumentFragment();
+        f.append(s.slice(last, m.index));
+        const b = document.createElement('span'); b.className = 'yg'; b.tabIndex = 0; b.setAttribute('role', 'button'); b.dataset.y = id; b.textContent = m[0];
+        f.append(b); last = m.index + m[0].length;
+      }
+      if (f) { f.append(s.slice(last)); n.replaceWith(f); }
+    });
+  });
+  const p = document.createElement('div'); p.id = 'ygp'; p.hidden = true; p.setAttribute('role', 'dialog'); document.body.append(p);
+  function show(el) {
+    const e = E[el.dataset.y]; if (!e) return;
+    p.textContent = '';
+    const t = document.createElement('b'); t.textContent = e.t;
+    const m = document.createElement('p'); m.textContent = e.m; p.append(t, m);
+    if (e.e) { const x = document.createElement('p'); x.className = 'e'; x.textContent = e.e; p.append(x); }
+    if (e.c) { const a = document.createElement('a'); a.className = 'c'; a.href = e.c; a.textContent = e.ct + ' で学んだ語 ›'; p.append(a); }
+    const c = document.createElement('button'); c.type = 'button'; c.textContent = '閉じる'; c.addEventListener('click', () => { p.hidden = true; }); p.append(c);
+    p.hidden = false;
+  }
+  document.addEventListener('click', ev => {
+    const y = ev.target.closest('.yg'); if (y) { show(y); return; }
+    if (!ev.target.closest('#ygp')) p.hidden = true;
+  });
+  document.addEventListener('keydown', ev => {
+    if (ev.key === 'Escape') p.hidden = true;
+    if (ev.key === 'Enter' && document.activeElement && document.activeElement.classList.contains('yg')) show(document.activeElement);
+  });
+})();
+</script>
+</html>

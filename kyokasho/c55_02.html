@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2 章 権利能力・意思能力｜ちょらぼ教科書（お試し）</title>
+<link rel="canonical" href="../kyokasho/c55_02.html">
+<meta name="description" content="土地家屋調査士試験のための民法の教科書（お試し版）。2 章「権利能力・意思能力」。権利能力（出生・胎児）／同時死亡の推定／意思能力">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ちょらぼ">
+<meta property="og:title" content="2 章 権利能力・意思能力｜ちょらぼ教科書"><meta property="og:url" content="https://cholabo.jp/kyokasho/c55_02.html">
+<meta property="og:image" content="https://cholabo.jp/ogimage.png"><meta property="og:locale" content="ja_JP">
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>/* 教科書の段の見た目（build/kyokasho_kyo.py が各章に埋め込む）。2026-11-20
+   方針: 色は 3 つまで（緑＝決まり、金＝見方、藍＝基本の考え）。枠線と色面を減らし、余白と文字の大きさで区別する。 */
+:root{
+  --paper:#f6f4ef; --sheet:#fff; --ink:#22262b; --sub:#6b7078; --faint:#9a9ea5; --line:#e7e3da;
+  --green:#1d6b57; --green-w:#eef5f1; --gold:#9a6d12; --gold-w:#fbf5e4; --indigo:#434c9c; --indigo-w:#f1f2fa;
+  --maru:#c0392b; --batsu:#2b4bb0;
+  --serif:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
+  --sans:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic UI","Noto Sans JP",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.95;-webkit-font-smoothing:antialiased;font-feature-settings:"palt"}
+a{color:var(--green)}
+main{max-width:700px;margin:0 auto;padding:0 16px 80px}
+
+/* 上の帯: いまの章と、どこまで読んだか */
+.bar{position:sticky;top:0;z-index:10;background:rgba(246,244,239,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:700px;margin:0 auto;padding:10px 16px 9px;display:flex;align-items:baseline;gap:10px;font-size:13px;color:var(--sub)}
+.bar b{font-family:var(--serif);font-size:15px;color:var(--ink);letter-spacing:.04em}
+.bar .now{margin-left:auto;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:55%}
+.bar .prog{height:2px;background:transparent}.bar .prog i{display:block;height:2px;width:0;background:var(--green);transition:width .1s linear}
+
+/* 章の頭 */
+.hero{padding:44px 4px 20px}
+.hero .kick{font-size:12.5px;letter-spacing:.18em;color:var(--green);font-weight:700}
+.hero h1{font-family:var(--serif);font-size:38px;font-weight:700;letter-spacing:.08em;line-height:1.3;margin:6px 0 10px}
+.hero .sub{color:var(--sub);font-size:15px;line-height:1.8;margin:0 0 16px}
+.hero .stat{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--sub);padding-top:14px;border-top:1px solid var(--line)}
+.hero .stat b{font-family:var(--serif);font-size:20px;color:var(--ink);margin-right:3px;font-weight:700}
+.hero .iri{display:block;margin-top:14px;font-size:13px;line-height:1.6;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:12px;padding:8px 14px;background:var(--sheet)}
+.hero .iri:before{content:"先に読む";display:block;font-size:11px;letter-spacing:.12em;color:var(--faint)}
+.hero .iri:after{content:" ›";color:var(--green)}
+
+.sheet{background:var(--sheet);border-radius:18px;padding:26px 24px 24px;margin:18px 0;box-shadow:0 1px 2px rgba(40,35,20,.04),0 8px 24px -12px rgba(40,35,20,.10)}
+.sheet.fig0{padding:18px 24px 14px}
+.figcap{font-size:12.5px;color:var(--sub);text-align:center;line-height:1.7;margin:6px 0 0}
+.fig{display:block;margin:16px auto;max-width:100%;height:auto}
+
+.toc{padding:18px 24px}
+.toc .t{font-size:12px;letter-spacing:.14em;color:var(--faint)}
+.toc ol{list-style:none;margin:6px 0 0;padding:0;counter-reset:t}
+.toc li{counter-increment:t;border-top:1px solid var(--line)}.toc li:first-child{border-top:0}
+.toc a{display:flex;gap:12px;align-items:baseline;padding:9px 0;color:var(--ink);text-decoration:none;font-size:15px}
+.toc a:before{content:counter(t);font-family:var(--serif);font-size:15px;color:var(--green);width:1.2em;text-align:center}
+.toc a .n{margin-left:auto;font-size:12px;color:var(--faint)}
+
+/* 節 */
+.sheet h2{font-family:var(--serif);font-size:23px;font-weight:700;letter-spacing:.05em;line-height:1.5;margin:0 0 14px;display:flex;gap:12px;align-items:center}
+.sheet h2 .num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;font-family:var(--sans);font-size:14px;font-weight:700;display:grid;place-items:center;letter-spacing:0}
+.sheet.yomi h2 .num{background:var(--faint)}
+.sheet.yomi h2:after{content:"読みもの";font-family:var(--sans);font-size:11px;font-weight:400;color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:0 9px;letter-spacing:.08em}
+.sheet h3{font-size:15px;margin:22px 0 4px;color:var(--sub)}
+p{margin:14px 0}
+.koe,.hook{margin:18px 0 10px}
+
+/* 決まりの文 */
+.rule{position:relative;margin:16px 0 8px;padding:14px 16px 9px 20px;background:var(--green-w);border-radius:12px;font-weight:600;font-size:16.5px;line-height:1.85}
+.rule:before{content:"";position:absolute;left:8px;top:16px;bottom:14px;width:3px;border-radius:2px;background:var(--green)}
+.rule .meta{display:block;margin-top:5px;font-size:11.5px;font-weight:400;color:var(--faint);line-height:1.6}
+.rule .meta a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+.rule .meta summary{cursor:pointer;list-style:none}.rule .meta summary::-webkit-details-marker{display:none}
+.rule .meta .kq{color:var(--green);font-weight:600;white-space:nowrap;margin-left:2px}
+.rule .meta .kq:after{content:" ▾"}.rule .meta[open] .kq:after{content:" ▴"}
+.rule .meta ul{list-style:none;margin:8px 0 6px;padding:10px 12px;background:#fff;border-radius:10px;font-size:13px;color:#4a4f57;line-height:1.75}
+.rule .meta li{margin:0 0 10px}.rule .meta li:last-child{margin:0}
+.rule .meta .lab{font-weight:700;color:var(--green);text-decoration:none}
+.rule .meta .ans{font-weight:700;margin-left:4px}.rule .meta .o{color:var(--maru)}.rule .meta .x{color:var(--batsu)}
+.ctx{color:var(--faint)}
+
+/* 理由 */
+.why2{margin:6px 0 12px 20px;font-size:14.5px;color:#4a4f57;line-height:1.85}
+.why2 b,.why2 summary{font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--green);margin-right:8px}
+.why2.tatamu{margin-top:0}.why2.tatamu summary{cursor:pointer;list-style:none;display:inline-block;color:var(--faint);font-weight:400;letter-spacing:.06em}
+.why2.tatamu summary::-webkit-details-marker{display:none}
+.why2.tatamu summary:after{content:" ▾"}.why2.tatamu[open] summary:after{content:" ▴"}
+.why2.tatamu[open] summary{display:block;color:var(--green);font-weight:700;letter-spacing:.12em}
+
+/* 出題・あとでつながる */
+.deru,.ato{margin:12px 0;padding:10px 0 0;border-top:1px dashed var(--line);font-size:13.5px;color:#4a4f57;line-height:1.8}
+.deru b,.ato b{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;margin-right:8px;color:var(--green)}
+.ato b{color:var(--sub)}
+.deru .labs{display:block;font-size:11.5px;color:var(--faint);margin-top:2px}.deru .labs a{color:var(--faint);text-underline-offset:3px}
+
+/* 見方・基本の考え */
+.back,.kangae{margin:16px 0;padding:12px 16px;border-radius:12px;font-size:14.5px;line-height:1.85}
+.back{background:var(--gold-w)}.back a{color:var(--gold);font-weight:700;text-decoration:none;font-size:14.5px}
+.kangae{background:var(--indigo-w)}.kangae b{color:var(--indigo)}.kangae a{font-size:12px;color:var(--indigo);margin-left:6px;text-decoration:none;white-space:nowrap}
+
+/* 確かめ */
+.q{margin:20px 0 6px;padding:16px 18px 14px;border:1.5px solid var(--line);border-radius:16px;background:#fdfcfa}
+.q>b{display:inline-block;font-size:11px;letter-spacing:.14em;color:#fff;background:var(--ink);border-radius:999px;padding:1px 11px;margin-bottom:6px;font-weight:700}
+.q br:first-of-type{display:none}
+.q .btns{display:flex;gap:10px;margin-top:10px}
+.q button{flex:1;height:46px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font-size:20px;font-family:var(--sans);color:var(--ink);cursor:pointer;transition:background .15s,border-color .15s}
+.q button:hover{border-color:#bbb}
+.q.done button.ok{background:#e4f3ea;border-color:#7dbf9c;font-weight:700}
+.q.done button.ng{background:#fbe3e1;border-color:#e3a39c}
+.chu{display:block;color:#9a6d12;font-size:12.5px;line-height:1.7;margin-top:2px}
+.kakomon .q{margin:14px 0 4px}.kakomon .q>b{background:var(--green)}
+.q .kr{display:block;margin:6px 0 4px;padding-left:10px;border-left:3px solid var(--line);color:var(--ink)}.q a.ap{font-size:12.5px;color:var(--green);text-decoration:none;font-weight:700}
+.q .ans{display:none;margin-top:10px;font-size:14px;line-height:1.8;color:#4a4f57}.q.done .ans{display:block}
+
+/* まとめ・表 */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.7;margin:10px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}
+thead th,tr:first-child th{font-size:12px;color:var(--sub);font-weight:700;letter-spacing:.06em;border-bottom:1.5px solid var(--ink)}
+tr:not(:first-child) th:first-child{color:var(--sub);font-weight:600;white-space:nowrap}
+table{table-layout:auto;word-break:break-all;overflow-wrap:anywhere}
+.matome h2 .num{background:var(--ink)}
+.shiten{margin:6px 0 18px;padding:14px 16px 8px;border-radius:12px;background:var(--green-w)}
+.shiten h3{margin:0 0 6px;font-size:12px;color:var(--green);letter-spacing:.08em}
+.shiten ol{margin:0;padding-left:1.3em}.shiten li{margin:0 0 10px;font-size:14.5px;line-height:1.85}
+.shiten li b{display:block}
+/* 過去問に出ていない決まり（11/24 夜）: 最初の畳んだ版の見た目で、畳まない。灰色の小さな札に、決まりの文を箇条で */
+.hoka{margin:22px 0 4px;padding:12px 16px 8px;border-radius:12px;background:var(--paper)}
+.hoka .hoka-t{font-size:14px;font-weight:700;color:var(--sub)}
+.hoka p{font-size:13px;color:var(--sub);line-height:1.8;margin:6px 0 8px}
+.hoka ul{margin:0;padding-left:1.2em}.hoka li{font-size:14px;line-height:1.85;margin:0 0 8px}
+.hoka li .src{font-size:11.5px;color:var(--faint);white-space:nowrap}.hoka li .src a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+
+.foot{display:flex;justify-content:space-between;gap:12px;margin:26px 0 10px;font-size:14px}
+.foot a,.foot span{flex:1;padding:14px 16px;border-radius:14px;background:var(--sheet);text-decoration:none;color:var(--ink);box-shadow:0 1px 2px rgba(40,35,20,.04)}
+.foot small{display:block;font-size:11px;color:var(--faint);letter-spacing:.1em}
+.foot .next{text-align:right}.foot span{color:var(--faint)}
+.note{font-size:12px;color:var(--faint);line-height:1.8;margin:18px 4px}
+small{color:var(--sub)}
+
+@media (max-width:480px){
+  body{font-size:15.5px}.hero{padding-top:30px}.hero h1{font-size:31px}
+  .sheet{padding:22px 18px 20px;border-radius:16px}.sheet h2{font-size:20.5px}
+  .rule{font-size:16px}
+}
+.rule.saikei{background:#f6f5f1}.rule.saikei:before{background:var(--faint)}.rule .meta .sk{color:var(--sub)}
+.kj{display:flex;gap:10px;flex-wrap:wrap}.kj a{font-size:13.5px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 14px;color:var(--green);background:#fff}
+.sheet h3{font-size:13px;letter-spacing:.1em;color:var(--sub);margin:26px 0 2px;padding-top:14px;border-top:1px solid var(--line)}
+.saki{font-size:12px;color:var(--sub);margin:-2px 0 10px 20px}.saki:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-right:6px;vertical-align:1px}
+td.grp{font-size:12.5px;font-weight:700;color:var(--green);letter-spacing:.04em;padding-top:16px;border-bottom:1px solid var(--green)}
+table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:38%}
+/* スマホ幅の表（11/22 管理人「スマホだとやたら縦長になる」）: 行の見出しを折り返し、列の幅を決める。札の余白にはみ出して幅をかせぐ。列の数の class（c2〜c5）は build が付ける */
+@media (max-width:520px){
+  table{table-layout:fixed;font-size:13px;line-height:1.6;width:calc(100% + 20px);margin:10px -10px;word-break:normal;line-break:strict}
+  th,td{padding:8px 5px}
+  thead th,tr:first-child th{font-size:11.5px;letter-spacing:0}
+  tr:not(:first-child) th:first-child,table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:auto}
+  table.c2 tr:first-child>:first-child{width:30%}
+  table.c2.sakai tr:first-child>:first-child{width:38%}
+  table.c3 tr:first-child>:first-child{width:23%}
+  table.c4 tr:first-child>:first-child{width:25%}
+  table.c5 tr:first-child>:first-child{width:22%}
+  table.c3,table.c4,table.c5{font-size:12.5px}
+}
+
+/* 用語の小窓 */
+.yg{border-bottom:1px dotted currentColor;cursor:help}
+.yg:focus-visible{outline:2px solid #6b8e4e;outline-offset:2px;border-radius:3px}
+#ygp{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;width:min(560px,calc(100% - 24px));max-height:60vh;overflow:auto;background:#fffdf6;color:#222;border:1px solid #cfc7b0;border-radius:14px;padding:14px 16px 12px;box-shadow:0 10px 34px rgba(0,0,0,.2);z-index:60;font-size:14px;line-height:1.75}
+#ygp[hidden]{display:none}
+#ygp b{display:block;font-size:15px;margin-bottom:4px}
+#ygp p{margin:0 0 6px}
+#ygp p.e{color:#555;font-size:13px}
+#ygp a.c{display:block;margin:2px 0 0;font-size:13px;color:#1d6b57;text-decoration:none;font-weight:700}
+#ygp button{display:block;margin:6px 0 0 auto;border:1px solid #cfc7b0;background:#fff;border-radius:8px;padding:4px 12px;font:inherit;font-size:13px;cursor:pointer}
+
+/* ことばの箱（まぎらわしい語を並べて説明する） */
+dl.kotoba{margin:18px 0;padding:12px 16px 6px;background:#f7f5ee;border:1px solid #e3ddc9;border-radius:12px}
+dl.kotoba .kt{font-size:12px;letter-spacing:.12em;color:#7a6f52;margin-bottom:6px}
+dl.kotoba dt{font-weight:700;margin-top:8px}
+dl.kotoba dd{margin:2px 0 8px;line-height:1.8}
+
+/* 話の場面 */
+.bamen{margin:34px 0 12px;padding-top:18px;border-top:1px solid #e6e1d2;font-family:"Shippori Mincho",serif;font-weight:700;font-size:19px;line-height:1.5}
+.bamen > span:first-child{display:block;font-family:"Zen Kaku Gothic New",sans-serif;font-size:12px;font-weight:500;letter-spacing:.14em;color:#8a7a4f;margin-bottom:2px}
+h2 + .bamen{border-top:0;padding-top:0;margin-top:14px}
+p.ketsu{margin:14px 0;padding:10px 14px;border-left:4px solid #c9a44a;background:#fbf7ea;border-radius:0 10px 10px 0;font-weight:500}
+.sheet > .bamen:first-child{border-top:0;padding-top:0;margin-top:4px}
+/* 11/26 過去問の無い単元のまとめ: 区切りは場面と同じ、札は欄と同じ見た目（場面の中なので、上の余白だけ詰める） */
+.hoka.fuda{margin:14px 0 4px}
+.bamen.tangen > span:first-child{color:var(--sub)}
+/* 11/27 見本: 2 周目に回す所（過去問に出ていない単元のまとめ・章末の欄）を、題だけ出して折りたたむ */
+details.tatamu{margin:26px 0 10px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper)}
+details.tatamu > summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:10px;padding:12px 14px;font-size:15px;line-height:1.5}
+details.tatamu > summary::-webkit-details-marker{display:none}
+details.tatamu > summary:after{content:"開く";margin-left:auto;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu[open] > summary:after{content:"閉じる"}
+details.tatamu > summary .nishu{flex:none;font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff}
+details.tatamu > summary b{font-family:"Shippori Mincho",serif;font-size:16px}
+details.tatamu > summary em{font-style:normal;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu .tatamu-in{padding:0 14px 12px}
+details.tatamu .tatamu-in > p.koe:first-child{margin-top:4px}
+details.tatamu .hoka.fuda{background:#fff}
+.toc a .n{margin-left:auto}
+details.tatamu.ko{margin:14px 0 4px}
+details.tatamu.ko > summary b{font-family:inherit;font-size:14px;font-weight:700;color:var(--sub)}
+.nishu-note{margin:14px 0 0;padding:10px 14px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper);font-size:14px;line-height:1.8;color:var(--sub)}
+.nishu-note .nishu{font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff;margin-right:8px;white-space:nowrap}
+.sheet.matome > details.tatamu{margin:0}
+</style>
+<div class="bar"><div class="in"><a href="/" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">調査士</a><a href="./" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">目次</a><span>民法</span><b>権利能力・意思能力</b><span class="now"></span></div><div class="prog"><i></i></div></div>
+<main>
+<header class="hero">  <script async src="https://www.googletagmanager.com/gtag/js?id=G-C34PHRSJN4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag("js", new Date());
+    gtag("config", "G-C34PHRSJN4");
+  </script>
+<div class="kick">教科書　民法</div><h1>権利能力・意思能力</h1>
+<p class="sub">生まれたばかりの赤ちゃんは、土地の所有者になれるでしょうか。権利を持つための資格と、契約をするための力を見ます。</p>
+<div class="stat"><span><b>3</b>決まり</span><span><b>2</b>過去問の肢</span><span><b>3</b>確かめ</span></div>
+</header>
+<nav class="sheet toc"><div class="t">この章の流れ</div><ol><li><a href="#b1">権利能力</a></li><li><a href="#b2">同時死亡の推定</a></li><li><a href="#b3">意思能力</a></li><li><a href="#kakomon">この章の過去問を解く<span class="n">2 肢</span></a></li></ol></nav>
+<section class="sheet" id="s1">
+<div class="bamen" id="b1"><span>場面 1</span>権利能力</div><svg class="fig" viewBox="0 0 320 254" width="320" role="img" aria-label="祖父が遺言で、生まれたばかりの妹に畑の土地を与えた" data-obi="生まれたばかりでも、土地の所有者になれる"><line x1="84.0" y1="81.0" x2="84.0" y2="124.0" stroke="#22262b" stroke-width="2"/><path d="M84.0,131.0 L79.0,121.0 L89.0,121.0 z" fill="#22262b"/><line x1="105.0" y1="156.0" x2="184.0" y2="156.0" stroke="#22262b" stroke-width="2"/><path d="M191.0,156.0 L181.0,161.0 L181.0,151.0 z" fill="#22262b"/><g fill="#f6dcc8" stroke="#333" stroke-width="1.3"><circle cx="84.0" cy="15" r="8.5"/><path d="M69.0,42 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="84.0" y="60.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">祖父</text><text x="84.0" y="75.0" font-size="10.5" text-anchor="middle" fill="#6b7078">遺言を書いた</text><g fill="#f1ead8" stroke="#333" stroke-width="1.3"><circle cx="84.0" cy="143" r="8.5"/><path d="M69.0,170 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="84.0" y="188.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">妹</text><text x="84.0" y="203.0" font-size="10.5" text-anchor="middle" fill="#6b7078">生まれたばかり</text><rect x="196.0" y="134" width="80" height="44" rx="6" fill="#fff" stroke="#333" stroke-width="1.2"/><text x="236.0" y="160.0" font-size="12" text-anchor="middle" font-weight="700" fill="#22262b">畑の土地</text><text x="95.0" y="110.0" font-size="11.5" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">① 遺言で与える</text><text x="148.0" y="143.0" font-size="11" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">② 所有者になる</text><rect x="6" y="218" width="308" height="30" rx="8" fill="#f6f4ef"/><text x="16.0" y="237.5" font-size="10.5" font-weight="700" fill="#6b7078">結論</text><text x="179.0" y="238.0" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">生まれたばかりでも、土地の所有者になれる</text></svg><p class="koe">佐藤さんの祖父は、孫が生まれるのを楽しみにして、「生まれてくる孫に、畑の土地を与える」という遺言を書いていました。佐藤さんに妹が生まれ、その 1 週間後に、祖父が亡くなりました。遺言は、遺言をした人が亡くなった時に効力を生じます。祖父が亡くなった時に、畑の土地は、遺言で与えるとされた孫のものになるはずです。生まれたばかりの赤ちゃんは、土地の所有者になれるでしょうか。</p><p class="ketsu">なれます。人は、生まれた時から、権利を持つことができます。年齢は関係ありません。</p><p class="koe">権利を持ち、義務を負うことができる資格を、<b>権利能力</b>と呼びます。人は、生まれた時から亡くなる時まで、だれでも権利能力を持ちます。土地の所有者になることも、お金を請求する権利を持つこともできます。</p><div class="rule" id="mp-sosoku-kenri-noryoku-shussei">人が権利を持てるようになる（権利の主体となる）のは、出生の時からである。<div class="meta"><span title="民法3条1項">民法3条1項</span></div></div><p class="koe">赤ちゃんが、自分で契約をすることはできません。それでも、権利を持つことはできます。自分で契約ができるかどうかと、権利を持てるかどうかは、分けて考えます。</p><p class="koe">人のほかに、法律の規定によって成立した会社なども、その基本となるきまりで定めた目的の範囲内で、権利を持ち義務を負います。このような、人以外の権利の主体を、<b>法人</b>と呼びます。法人の章で見ます。</p><div class="q"><b>確かめ</b><div>人の権利能力は、成年に達した時から認められる。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。人は、出生の時から権利能力を持ちます。年齢は関係ありません。</div></div><div class="bamen" id="b2"><span>場面 2</span>同時死亡の推定</div><svg class="fig" viewBox="0 0 320 272" width="320" role="img" aria-label="同じ事故で亡くなった鈴木さんと長男、その父と孫" data-obi="鈴木さんの財産は、孫が代襲相続する鈴木さんの父は、相続人にならない"><line x1="73.0" y1="28.0" x2="131.0" y2="28.0" stroke="#22262b" stroke-width="2"/><path d="M138.0,28.0 L128.0,33.0 L128.0,23.0 z" fill="#22262b"/><line x1="160.0" y1="81.0" x2="160.0" y2="124.0" stroke="#22262b" stroke-width="2"/><path d="M160.0,131.0 L155.0,121.0 L165.0,121.0 z" fill="#22262b"/><line x1="181.0" y1="156.0" x2="239.0" y2="156.0" stroke="#22262b" stroke-width="2"/><path d="M246.0,156.0 L236.0,161.0 L236.0,151.0 z" fill="#22262b"/><g fill="#e6efd8" stroke="#333" stroke-width="1.3"><circle cx="52.0" cy="15" r="8.5"/><path d="M37.0,42 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="52.0" y="60.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">鈴木さんの父</text><text x="52.0" y="75.0" font-size="10.5" text-anchor="middle" fill="#6b7078">健在</text><g fill="#f6dcc8" stroke="#333" stroke-width="1.3"><circle cx="160.0" cy="15" r="8.5"/><path d="M145.0,42 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="160.0" y="60.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">鈴木さん</text><text x="160.0" y="75.0" font-size="10.5" text-anchor="middle" fill="#6b7078">事故で死亡</text><g fill="#f6dcc8" stroke="#333" stroke-width="1.3"><circle cx="160.0" cy="143" r="8.5"/><path d="M145.0,170 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="160.0" y="188.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">長男</text><text x="160.0" y="203.0" font-size="10.5" text-anchor="middle" fill="#6b7078">事故で死亡</text><g fill="#f1ead8" stroke="#333" stroke-width="1.3"><circle cx="268.0" cy="143" r="8.5"/><path d="M253.0,170 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="268.0" y="188.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">孫</text><text x="268.0" y="203.0" font-size="10.5" text-anchor="middle" fill="#6b7078">長男の子</text><text x="105.5" y="15.0" font-size="11" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">子</text><text x="171.0" y="110.0" font-size="11.5" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">子</text><text x="213.5" y="143.0" font-size="11" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">子</text><rect x="6" y="218" width="308" height="48" rx="8" fill="#f6f4ef"/><text x="16.0" y="237.5" font-size="10.5" font-weight="700" fill="#6b7078">結論</text><text x="179.0" y="238.0" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">鈴木さんの財産は、孫が代襲相続する</text><text x="179.0" y="256.0" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">鈴木さんの父は、相続人にならない</text></svg><p class="koe">鈴木さんと、その長男が、同じ事故で亡くなりました。どちらが先に亡くなったのか、分かりません。長男には、子（鈴木さんの孫）がいます。鈴木さんの子は、長男だけです。鈴木さんの妻はすでに亡くなっていて、鈴木さんの父は健在です。鈴木さんの財産は、だれが相続するでしょうか。</p><p class="ketsu">鈴木さんの孫が相続します。鈴木さんの父は、相続人になりません。</p><p class="koe">相続では、亡くなった人の配偶者（夫または妻）は、いつも相続人になります。配偶者のほかに、亡くなった人に子がいれば、子が相続人になります。子も、その代わりになる孫もいないときに、親が相続人になります。</p><p class="koe">権利能力は、亡くなった時に終わります。相続人になれるのは、原則として、相手が亡くなった時に生きていた人です。そこで、どちらが先に亡くなったのかが問題になります。分からないときは、二人は同時に亡くなったものと<b>推定</b>されます。同時に亡くなった二人の間では、相続は起きません。長男は、鈴木さんを相続しません。</p><p class="koe">それでも孫は、長男に代わって、鈴木さんの財産を相続します。これを<b>代襲相続</b>と呼びます（くわしくは、相続の章で見ます）。長男が鈴木さんより先に亡くなっていたら、孫が代わりに相続します。同時に亡くなったと推定されるときも、同じに扱います。鈴木さんには、長男に代わって相続する孫がいるので、鈴木さんの父は、相続人になりません。</p><p class="koe">亡くなって相続される人を<b>被相続人</b>と呼び、子や孫のように、その人から下の世代へまっすぐつながる子孫を<b>直系卑属</b>と呼びます。ここでは、鈴木さんが被相続人で、長男と孫が、鈴木さんの直系卑属です。</p><div class="rule" id="minpo-sosoku-doji-shibo-32-2">数人が死亡し死亡の先後が明らかでないときは同時に死亡したものと推定されるが、その場合でも、同時に死亡した子の子（被相続人の直系卑属である者に限る。）は代襲相続する。<details class="meta"><summary><a href="../jobun/minpo32_2.html" target="_blank" rel="noopener" title="民法32条の2">民法32条の2</a>・<a href="../jobun/minpo887.html" target="_blank" rel="noopener" title="民法887条2項">民法887条2項</a>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="../quiz.html?start=H26-3-1&mode=year" target="_blank" rel="noopener">H26-3-1</a>　<span class="ctx">Aには、その親族として、妻B、子C、父D、祖母F（既に死亡している母Eの母）及び孫G（Cの子）がいる場合において、Aについて相続が開始したときのAの相続人の範囲に関する。</span> AとCとが死亡し、その死亡の先後が明らかでない場合には、Dは、Aの相続人となる。 <span class="ans x">✕</span></li></ul></details></div><dl class="kotoba"><div class="kt">ことば</div><dt>みなす</dt><dd>実際がどうであっても、法律の上ではそう扱うことです。反対の証拠を出しても、覆りません。</dd><dt>推定する</dt><dd>反対の証拠が出るまで、そう扱うことです。証拠が出れば、覆ります。同時死亡は、こちらです。長男のほうが後に亡くなったと証明されれば、長男が鈴木さんを相続したことになります。</dd></dl><div class="q"><b>確かめ</b><div>田中さんと、ただ一人の子の長女が同じ事故で亡くなり、どちらが先か分からないとされていた。あとで、長女のほうが後に亡くなったと証明された。この場合、長女は田中さんを相続したことになる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。亡くなった順が分からないときに同時に亡くなったと扱うのは「推定」なので、反対の証拠が出れば覆ります。長女が後なら、長女が田中さんを相続します。</div></div><div class="bamen" id="b3"><span>場面 3</span>意思能力</div><p class="koe">高橋さんは、82 歳です。認知症が進み、自分が何をしているのか分からないことが増えました。ある日、訪ねてきた業者に言われるまま、300 万円のリフォームの契約書に署名しました。その時の高橋さんは、自分が何に署名しているのかも分からない状態でした。高橋さんの娘は、この契約を無かったことにしたいと考えています。高橋さんは、代金を払わなければならないでしょうか。</p><p class="ketsu">払う必要はありません。この契約は無効です。</p><p class="koe">自分のしていることの意味と結果が分かる力を、<b>意思能力</b>と呼びます。意思能力が無い状態でした契約は、<b>無効</b>です。無効は、初めから効力が無いことです。だれが何も言わなくても、効力はありません。契約から何の効力も生じないので、高橋さんが代金を払う義務も、相手方の業者の側の義務も、初めから生じません。</p><dl class="kotoba"><div class="kt">ことば</div><dt>法律行為</dt><dd>民法の条文や過去問では、契約などを<b>法律行為</b>と呼びます。権利や義務を生じさせる行為のことです。</dd><dt>意思表示</dt><dd>「買います」「売ります」のように、自分の意思を相手に示すことは、<b>意思表示</b>と呼びます。</dd></dl><div class="rule" id="minpo-sosoku-ishinouryoku-3-2">法律行為の当事者が意思表示をした時に意思能力を有しなかったときは、その法律行為は無効である。<details class="meta"><summary><a href="../jobun/minpo3_2.html" target="_blank" rel="noopener" title="民法3条の2">民法3条の2</a>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="../quiz.html?start=R5-1-ア&mode=year" target="_blank" rel="noopener">R5-1-ア</a>　買主が売買契約を締結した当時に意思能力を有しなかったために当該契約が無効とされる場合には、売主は、買主に対し、当該契約に基づく目的物の引渡義務を負わない。 <span class="ans o">◯</span></li></ul></details></div><div class="back"><b>どちらの責任が大きいか</b>：契約を守らなければならないのは、自分の意思で決めたことだからです。自分のしていることが分からない人は、自分の意思で決めたとは言えません。だから民法は、契約の相手方が気の毒でも、意思能力の無い人に契約の責任を負わせません。</div><p class="koe">権利能力は、だれにでもあります。意思能力は、人によって、時によって、あったり無かったりします。高橋さんにも権利能力はあるので、高橋さんが土地や預金の持ち主であることは変わりません。</p><p class="koe">ただ、「あの日、分かっていなかった」と、あとから証明するのは大変です。そこで民法は、判断する力が十分でない人を、あらかじめ決まった形で守る仕組みを用意しています。</p><div class="q"><b>確かめ</b><div>自分が何をしているのか分からない状態の人が、自宅を売る契約書に署名した。買主は、この契約にもとづいて、自宅を渡すよう求めることはできない。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。意思能力が無い状態でした契約は無効で、初めから何の効力も生じません。買主が自宅を渡すよう求める権利も生じません。</div></div></section>
+<section class="sheet matome"><h2 data-t="まとめ"><span class="num">✓</span>この章のまとめ</h2><div class="shiten"><h3>この章を通して</h3><ol><li><b>権利能力は、生まれた時から、だれにでもある。</b>年齢も、判断する力も関係ありません。生まれたばかりの赤ちゃんも、認知症の人も、土地の所有者になれます。</li><li><b>意思能力は、人によって、時によって違う。</b>契約をした時に、自分のしていることの意味と結果が分からなかったなら、その法律行為は無効です。</li><li><b>亡くなった順が分からなければ、同時と推定する。</b>同時に亡くなったと推定される二人の間では、相続が起きません。それでも、亡くなった子の子（孫）は、代わりに相続します。</li></ol></div><table class="c2"><tr><th>場面</th><th>結論</th></tr><tr><th>権利能力</th><td>権利を持ち、義務を負うことができる資格。人は、出生の時から持つ</td></tr><tr><th>同時死亡の推定</th><td>死亡の先後が分からないときは、同時に死亡したものと推定する。二人の間では相続が起きない。孫は代襲相続する</td></tr><tr><th>意思能力</th><td>意思能力が無い状態でした法律行為は、無効。代金を払う義務も、物を引き渡す義務も生じない</td></tr></table><details class="tatamu"><summary><span class="nishu">2 周目</span><b>出ていない決まり</b><em>決まり 2</em></summary><div class="tatamu-in"><div class="hoka fuda"><p>次の決まりは、これまでの過去問には出ていません。</p><ul><li id="mt-sosoku-taiji-reigai">胎児は、①不法行為に基づく損害賠償の請求権、②相続、③遺贈については、既に生まれたものとみなされるが、相続と遺贈についてのこの扱いは、胎児が死体で生まれたときは適用されない。 <span class="src"><span title="民法721条">民法721条</span>・<a href="../jobun/minpo886.html" target="_blank" rel="noopener" title="民法886条1項">民法886条1項</a>・<a href="../jobun/minpo886.html" target="_blank" rel="noopener" title="民法886条2項">民法886条2項</a></span></li><li id="mt-sosoku-taiji-songai-wakai">胎児が損害賠償の請求権について既に生まれたものとみなされるのは、出生前にその請求権を処分する能力を与える趣旨ではないから、出生前に親族が胎児のために加害者とした和解は、胎児に対して効力を生じない。 <span class="src"><span title="民法721条">民法721条</span>・<span title="大判昭7.10.6">大判昭7.10.6</span></span></li></ul></div></div></details></section>
+<section class="sheet kakomon" id="kakomon"><h2 data-t="過去問"><span class="num">問</span>この章の過去問を解く</h2><p class="koe">この章の決まりから出た過去問は 2 肢です（H26〜R5）。◯か✕かを選ぶと、答えと、元になる決まりが出ます。</p><div class="q"><b>H26-3-1</b><div><span class="ctx">Aには、その親族として、妻B、子C、父D、祖母F（既に死亡している母Eの母）及び孫G（Cの子）がいる場合において、Aについて相続が開始したときのAの相続人の範囲に関する。</span> AとCとが死亡し、その死亡の先後が明らかでない場合には、Dは、Aの相続人となる。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">数人が死亡し死亡の先後が明らかでないときは同時に死亡したものと推定されるが、その場合でも、同時に死亡した子の子（被相続人の直系卑属である者に限る。）は代襲相続する。</span><a class="ap" href="../quiz.html?start=H26-3-1&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>R5-1-ア</b><div>買主が売買契約を締結した当時に意思能力を有しなかったために当該契約が無効とされる場合には、売主は、買主に対し、当該契約に基づく目的物の引渡義務を負わない。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">法律行為の当事者が意思表示をした時に意思能力を有しなかったときは、その法律行為は無効である。</span><a class="ap" href="../quiz.html?start=R5-1-ア&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div></section>
+<div class="foot"><a class="prev" href="c55_01.html"><small>前</small>民法の基本原則</a><a class="next" href="c55_03.html"><small>次の章</small>未成年者</a></div>
+
+<section class="sheet koe-box" id="koe">
+<style>
+.koe-box{margin-top:28px}
+.koe-box h2{font-family:var(--serif);font-size:18px;margin:0 0 6px}
+.koe-box p{font-size:14px;color:var(--sub);margin:0 0 10px}
+.koe-box textarea{width:100%;min-height:96px;font:inherit;font-size:15px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);resize:vertical}
+.koe-box button{margin-top:8px;font:inherit;font-weight:700;font-size:14px;padding:8px 18px;border-radius:999px;border:1px solid var(--green);background:var(--green);color:#fff;cursor:pointer}
+.koe-box button:disabled{opacity:.5}
+.koe-box .st{font-size:13px;color:var(--sub);margin-top:6px;min-height:1.4em}
+a[data-mada]{pointer-events:none;opacity:.55}
+a[data-mada] small:after{content:"（準備中）"}
+</style>
+<h2>分かりにくい所を教えてください</h2>
+<p>お試し版です。分かりにくかった所、言葉が引っかかった所があれば、場面の番号を添えて送ってください（名前は要りません）。</p>
+<form id="koe-form"><textarea id="koe-t" maxlength="500" placeholder="例）場面 2 の「〜」が分かりにくい"></textarea><br><button id="koe-b" type="submit">送る</button><div class="st" id="koe-s" aria-live="polite"></div></form>
+<script>
+(function(){
+  var f=document.getElementById('koe-form'),t=document.getElementById('koe-t'),b=document.getElementById('koe-b'),s=document.getElementById('koe-s');
+  f.addEventListener('submit',function(e){e.preventDefault();var v=t.value.trim();if(!v){s.textContent='書いてから送ってください。';return;}
+    b.disabled=true;s.textContent='送信中…';
+    fetch('https://script.google.com/macros/s/AKfycbykTsPoM-VFHtSWZUmS-TTqZyi7gtJd637B94mw5i_rDgeNtd6_XCRLLTQQ7Z6Fj_x9/exec',{method:'POST',mode:'no-cors',body:new URLSearchParams({questionId:'教科書-c55_02',comment:v.slice(0,500)})})
+      .then(function(){t.value='';s.textContent='送りました。ありがとうございます。';if(window.gtag)gtag('event','kyokasho_koe',{chapter:'c55_02'});})
+      .catch(function(){s.textContent='送れませんでした。通信状態を確かめて、もう一度お試しください。';b.disabled=false;});});
+  document.querySelectorAll('.q button').forEach(function(x){x.addEventListener('click',function(){var q=x.closest('.q');if(q.dataset.sent)return;q.dataset.sent='1';
+    if(window.gtag)gtag('event','kyokasho_kakunin',{chapter:'c55_02',seikai:x.hasAttribute('data-ok')?'1':'0'});});});
+})();
+</script>
+</section>
+</main>
+<script>window.YG={"alias": {"意思表示": "ishi-hyoji", "無効": "torikeshi-muko", "法律行為": "horitsu-koi", "未成年者": "hotei-dairinin", "相続人": "sozoku-sozokunin", "代襲": "daishu-sozoku", "親族": "shinzoku-shinto", "被相続人": "hisouzokunin", "遺贈": "izo", "遺言": "igon", "代襲相続": "daishu-sozoku", "直系卑属": "chokkei", "署名": "shomei-kimei-oin", "損害賠償": "k:損害賠償", "不法行為": "k:不法行為", "法人": "k:法人", "みなす": "k:みなす", "推定する": "k:推定する"}, "ent": {"ishi-hyoji": {"t": "意思表示", "m": "ある法律上の効果を望む意思を外に表すこと。契約の申込みと承諾、取消し、追認、遺言などはすべて意思表示。", "e": "AがBに「この土地を売る」と言うのが意思表示。詐欺・強迫によってされた意思表示は取り消せる（民法96条1項）。相手方が正当な理由なく到達を妨げたときは、通常到達すべきだった時に到達したものとみなす（民法97条2項）。"}, "igon": {"t": "遺言", "m": "死後の財産の行き先などを、法律の方式に従って生前に定めておく一方的な意思表示。自筆証書（全文・日付・氏名を自書し押印）、公正証書などの方式がある。15歳になれば一人でできる。", "e": "「年月吉日」の日付は無効（最判昭54.5.31）。押印は指印でもよい。二人以上が同じ証書でした遺言は無効（民法975条）。後の遺言が前の遺言と抵触すれば、その部分は撤回したものとみなす（民法1023条）。「相続させる」遺言は遺産分割方法の指定で、死亡時に当然に承継される。"}, "torikeshi-muko": {"t": "取消しと無効", "m": "無効は、初めから効力が無いこと（だれでも主張できる）。取消しは、いったん有効だったものを取消権者が取り消すことで初めから無効になること（取り消すまでは有効）。", "e": "通謀虚偽表示は無効（民法94条1項）、詐欺・強迫や制限行為能力者の行為は取り消せる（民法96条1項・5条2項）。取消権は追認できる時から5年、行為の時から20年で消える（民法126条）。"}, "hotei-dairinin": {"t": "法定代理人", "m": "本人の意思によらず法律で代理権を持つ人。未成年者の親権者、成年被後見人の成年後見人など。", "e": "未成年者が所有する土地の分筆は親権者が本人に代わって申請でき、家庭裁判所の許可は要らない。申請書には法定代理人が記名押印すれば足り、本人の押印は要らない。代理権限を証する情報は戸籍謄本や後見登記の登記事項証明書。", "c": "c55_00.html", "ct": "0 章「民法の全体像」"}, "hisouzokunin": {"t": "被相続人", "m": "相続で、財産を受け継がれる側の人。被相続人の子や配偶者などが相続人になる。", "e": "被相続人は、遺言で遺産の分割の方法を定めたり、相続開始から5年を超えない期間で分割を禁じたりできる。被相続人の占有で取得時効が完成していても、共同相続人の1人が援用できるのは自分の相続分の限度まで。"}, "horitsu-koi": {"t": "法律行為", "m": "意思表示によって権利や義務を発生・変更・消滅させる行為。売買契約・贈与・遺言・取消しなど。「取り消すことができる法律行為」のように、条文の主語としてよく出る。", "e": "成年被後見人の法律行為は取り消せるが、日用品の購入その他日常生活に関する行為は取り消せない（民法9条）。不法な条件を付した法律行為は無効（民法132条）。"}, "shinzoku-shinto": {"t": "親族・親等", "m": "親族は、六親等内の血族、配偶者、三親等内の姻族。親等は親族間の世代の数で数え、兄弟姉妹やおじ・おばのような傍系は、一方から共通の祖先までさかのぼり、そこから他方まで下る世代の数で数える。", "e": "親と子は一親等、祖父母・孫・兄弟姉妹は二親等、おじ・おば・甥・姪は三親等、いとこは四親等。登記官は、自分の四親等内の親族が申請人である登記をすることができない（登記官の除斥）。"}, "shomei-kimei-oin": {"t": "署名・記名押印", "m": "どれも書面に名前を記す方法で、法令は署名・記名押印・記名を分けて求める。申請書や委任状は記名押印が原則で、署名したときは押印が要らない場合がある。", "e": "委任状に申請人が記名しただけなら、押印は欠かせない。委任による代理人が申請書に署名したときは、申請書への記名押印は要らない。建物図面・各階平面図は、申請人が記名し、作成者が署名か記名押印をする。"}, "daishu-sozoku": {"t": "代襲相続", "m": "相続人になるはずだった子や兄弟姉妹が、相続開始前に死亡・欠格・廃除で相続権を失ったとき、その子（孫・甥姪）が代わりに相続すること。相続放棄では代襲しない。", "e": "AよりBが先に死んでいれば、Bの子CがBの代わりにAを相続する（民法887条2項）。Bが相続放棄をしたときはCは代襲しない。兄弟姉妹の代襲は甥・姪までの一代限り（民法889条2項）。直系尊属には代襲の仕組みがない。"}, "chokkei": {"t": "直系尊属・直系卑属", "m": "直系は、親子の関係でたどれる親族。自分より上の世代（父母・祖父母）が直系尊属、下の世代（子・孫）が直系卑属。", "e": "相続では、子やその代襲者がいないときに直系尊属が相続人になり、親等の近い者が先になる。父母がいないときの祖父母は、父母を代襲するのではなく、自分が直系尊属として相続人になる。子を代襲できるのは被相続人の直系卑属である者に限られる。"}, "sozoku-sozokunin": {"t": "相続・相続人", "m": "相続は、亡くなった人（被相続人）の地位を相続人が受け継ぐこと。「相続人その他の一般承継人」のように、一般承継の一つに当たる。", "e": "表題部所有者や所有権の登記名義人が亡くなると、相続人は相続の登記をせずに、その人が申請できた表示の登記を申請できる。表題部所有者や所有権の登記名義人の相続人も、地図の区画や地番の誤りの訂正を申し出られる。", "c": "c55_00.html", "ct": "0 章「民法の全体像」"}, "izo": {"t": "遺贈", "m": "遺言で財産を無償で与えること。もらう人が受遺者。相続人でない人にもできる。遺贈による不動産の取得は、登記がなければ第三者に対抗できない。", "e": "Aが遺言で友人Bに土地を遺贈したとき、Bは登記をしないと相続人の債権者などの第三者に対抗できない（最判昭39.3.6）。負担付遺贈の受遺者は目的物の価額を超えない限度で負担を履行する（民法1002条）。"}, "k:損害賠償": {"t": "損害賠償", "m": "相手に与えた損害を、金銭で埋め合わせること。"}, "k:不法行為": {"t": "不法行為", "m": "わざと、又は不注意で、他人の権利や利益を侵害して損害を与える行為。した人は、損害を賠償する責任を負う。"}, "k:法人": {"t": "法人", "m": "法律の規定によって成立し、基本となるきまり（定款など）で定めた目的の範囲内で、権利を持ち義務を負う、人以外のもの。会社など。"}, "k:みなす": {"t": "みなす", "m": "実際がどうであっても、法律の上ではそう扱うことです。反対の証拠を出しても、覆りません。"}, "k:推定する": {"t": "推定する", "m": "反対の証拠が出るまで、そう扱うことです。証拠が出れば、覆ります。同時死亡は、こちらです。長男のほうが後に亡くなったと証明されれば、長男が鈴木さんを相続したことになります。"}}, "skip": ["不動産", "一不動産一登記記録", "非課税"]}</script>
+<script>document.querySelectorAll('.q button').forEach(b=>b.addEventListener('click',()=>{const q=b.closest('.q');q.classList.add('done');q.querySelectorAll('button').forEach(x=>x.classList.toggle('ok',x.hasAttribute('data-ok')));if(!b.hasAttribute('data-ok'))b.classList.add('ng');}));
+const bar=document.querySelector('.bar .prog i'),now=document.querySelector('.bar .now'),hs=[...document.querySelectorAll('.sheet h2')];
+function upd(){const d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?100*d.scrollTop/m:0)+'%';let c='';for(const x of hs){if(x.getBoundingClientRect().top<120)c=x.dataset.t||'';}now.textContent=c;}
+addEventListener('scroll',upd,{passive:true});upd();
+// 用語の小窓。本文に出てくる用語集の語（やさしい版と同じ用語集）に点線を引き、押すと意味を下に出す。
+// 同じ語は、場面ごと（場面の無い章は節ごと）に最初の 1 回。見出し・リンク・ボタン・過去問の一覧・図・表の見出しの中は対象にしない。
+// 太字（その場で教えている語）には点線を引かず、その場面ではもう引かない。教科書の章で教えた語は、小窓に「教えた章」へのリンクが出る。
+(function () {
+  if (!window.YG) return;
+  const A = YG.alias, E = YG.ent;
+  const SK = new Set(YG.skip || []);   // 中に用語を含むが別の語（不動産の中の「動産」など）。先に食わせて、小窓にしない
+  const ks = Object.keys(A).concat([...SK]).sort((a, b) => b.length - a.length);
+  if (!ks.length) return;
+  const re = new RegExp(ks.map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|'), 'g');
+  const NG = 'a,button,summary,.meta,.labs,svg,h1,h2,h3,th,.bamen,.yg,.saki,nav,.stat,.kick,script,style';
+  document.querySelectorAll('.hero,.sheet').forEach(sec => {
+    let seen = new Set();
+    const w = document.createTreeWalker(sec, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
+      acceptNode: n => n.nodeType === 1
+        ? (n.classList.contains('bamen') ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP)   // 場面の区切りだけ拾う
+        : ((n.parentElement && n.parentElement.closest(NG)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT)
+    });
+    const ns = []; while (w.nextNode()) ns.push(w.currentNode);
+    ns.forEach(n => {
+      if (n.nodeType === 1) { seen = new Set(); return; }   // 場面が変わったら、もう一度引く
+      const s = n.nodeValue; let last = 0, f = null, m; re.lastIndex = 0;
+      const futo = n.parentElement.tagName === 'B';
+      while ((m = re.exec(s))) {
+        if (SK.has(m[0])) continue;
+        const id = A[m[0]]; if (seen.has(id)) continue; seen.add(id);
+        if (futo) continue;
+        f = f || document.createDocumentFragment();
+        f.append(s.slice(last, m.index));
+        const b = document.createElement('span'); b.className = 'yg'; b.tabIndex = 0; b.setAttribute('role', 'button'); b.dataset.y = id; b.textContent = m[0];
+        f.append(b); last = m.index + m[0].length;
+      }
+      if (f) { f.append(s.slice(last)); n.replaceWith(f); }
+    });
+  });
+  const p = document.createElement('div'); p.id = 'ygp'; p.hidden = true; p.setAttribute('role', 'dialog'); document.body.append(p);
+  function show(el) {
+    const e = E[el.dataset.y]; if (!e) return;
+    p.textContent = '';
+    const t = document.createElement('b'); t.textContent = e.t;
+    const m = document.createElement('p'); m.textContent = e.m; p.append(t, m);
+    if (e.e) { const x = document.createElement('p'); x.className = 'e'; x.textContent = e.e; p.append(x); }
+    if (e.c) { const a = document.createElement('a'); a.className = 'c'; a.href = e.c; a.textContent = e.ct + ' で学んだ語 ›'; p.append(a); }
+    const c = document.createElement('button'); c.type = 'button'; c.textContent = '閉じる'; c.addEventListener('click', () => { p.hidden = true; }); p.append(c);
+    p.hidden = false;
+  }
+  document.addEventListener('click', ev => {
+    const y = ev.target.closest('.yg'); if (y) { show(y); return; }
+    if (!ev.target.closest('#ygp')) p.hidden = true;
+  });
+  document.addEventListener('keydown', ev => {
+    if (ev.key === 'Escape') p.hidden = true;
+    if (ev.key === 'Enter' && document.activeElement && document.activeElement.classList.contains('yg')) show(document.activeElement);
+  });
+})();
+</script>
+</html>

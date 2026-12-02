@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>0 章 民法の全体像｜ちょらぼ教科書（お試し）</title>
+<link rel="canonical" href="../kyokasho/c55_00.html">
+<meta name="description" content="土地家屋調査士試験のための民法の教科書（お試し版）。0 章「民法の全体像」。民法は何を決める法律か／5 つの編／見方 2 つ／調査士試験に出る範囲">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ちょらぼ">
+<meta property="og:title" content="0 章 民法の全体像｜ちょらぼ教科書"><meta property="og:url" content="https://cholabo.jp/kyokasho/c55_00.html">
+<meta property="og:image" content="https://cholabo.jp/ogimage.png"><meta property="og:locale" content="ja_JP">
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>/* 教科書の段の見た目（build/kyokasho_kyo.py が各章に埋め込む）。2026-11-20
+   方針: 色は 3 つまで（緑＝決まり、金＝見方、藍＝基本の考え）。枠線と色面を減らし、余白と文字の大きさで区別する。 */
+:root{
+  --paper:#f6f4ef; --sheet:#fff; --ink:#22262b; --sub:#6b7078; --faint:#9a9ea5; --line:#e7e3da;
+  --green:#1d6b57; --green-w:#eef5f1; --gold:#9a6d12; --gold-w:#fbf5e4; --indigo:#434c9c; --indigo-w:#f1f2fa;
+  --maru:#c0392b; --batsu:#2b4bb0;
+  --serif:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
+  --sans:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic UI","Noto Sans JP",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.95;-webkit-font-smoothing:antialiased;font-feature-settings:"palt"}
+a{color:var(--green)}
+main{max-width:700px;margin:0 auto;padding:0 16px 80px}
+
+/* 上の帯: いまの章と、どこまで読んだか */
+.bar{position:sticky;top:0;z-index:10;background:rgba(246,244,239,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:700px;margin:0 auto;padding:10px 16px 9px;display:flex;align-items:baseline;gap:10px;font-size:13px;color:var(--sub)}
+.bar b{font-family:var(--serif);font-size:15px;color:var(--ink);letter-spacing:.04em}
+.bar .now{margin-left:auto;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:55%}
+.bar .prog{height:2px;background:transparent}.bar .prog i{display:block;height:2px;width:0;background:var(--green);transition:width .1s linear}
+
+/* 章の頭 */
+.hero{padding:44px 4px 20px}
+.hero .kick{font-size:12.5px;letter-spacing:.18em;color:var(--green);font-weight:700}
+.hero h1{font-family:var(--serif);font-size:38px;font-weight:700;letter-spacing:.08em;line-height:1.3;margin:6px 0 10px}
+.hero .sub{color:var(--sub);font-size:15px;line-height:1.8;margin:0 0 16px}
+.hero .stat{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--sub);padding-top:14px;border-top:1px solid var(--line)}
+.hero .stat b{font-family:var(--serif);font-size:20px;color:var(--ink);margin-right:3px;font-weight:700}
+.hero .iri{display:block;margin-top:14px;font-size:13px;line-height:1.6;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:12px;padding:8px 14px;background:var(--sheet)}
+.hero .iri:before{content:"先に読む";display:block;font-size:11px;letter-spacing:.12em;color:var(--faint)}
+.hero .iri:after{content:" ›";color:var(--green)}
+
+.sheet{background:var(--sheet);border-radius:18px;padding:26px 24px 24px;margin:18px 0;box-shadow:0 1px 2px rgba(40,35,20,.04),0 8px 24px -12px rgba(40,35,20,.10)}
+.sheet.fig0{padding:18px 24px 14px}
+.figcap{font-size:12.5px;color:var(--sub);text-align:center;line-height:1.7;margin:6px 0 0}
+.fig{display:block;margin:16px auto;max-width:100%;height:auto}
+
+.toc{padding:18px 24px}
+.toc .t{font-size:12px;letter-spacing:.14em;color:var(--faint)}
+.toc ol{list-style:none;margin:6px 0 0;padding:0;counter-reset:t}
+.toc li{counter-increment:t;border-top:1px solid var(--line)}.toc li:first-child{border-top:0}
+.toc a{display:flex;gap:12px;align-items:baseline;padding:9px 0;color:var(--ink);text-decoration:none;font-size:15px}
+.toc a:before{content:counter(t);font-family:var(--serif);font-size:15px;color:var(--green);width:1.2em;text-align:center}
+.toc a .n{margin-left:auto;font-size:12px;color:var(--faint)}
+
+/* 節 */
+.sheet h2{font-family:var(--serif);font-size:23px;font-weight:700;letter-spacing:.05em;line-height:1.5;margin:0 0 14px;display:flex;gap:12px;align-items:center}
+.sheet h2 .num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;font-family:var(--sans);font-size:14px;font-weight:700;display:grid;place-items:center;letter-spacing:0}
+.sheet.yomi h2 .num{background:var(--faint)}
+.sheet.yomi h2:after{content:"読みもの";font-family:var(--sans);font-size:11px;font-weight:400;color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:0 9px;letter-spacing:.08em}
+.sheet h3{font-size:15px;margin:22px 0 4px;color:var(--sub)}
+p{margin:14px 0}
+.koe,.hook{margin:18px 0 10px}
+
+/* 決まりの文 */
+.rule{position:relative;margin:16px 0 8px;padding:14px 16px 9px 20px;background:var(--green-w);border-radius:12px;font-weight:600;font-size:16.5px;line-height:1.85}
+.rule:before{content:"";position:absolute;left:8px;top:16px;bottom:14px;width:3px;border-radius:2px;background:var(--green)}
+.rule .meta{display:block;margin-top:5px;font-size:11.5px;font-weight:400;color:var(--faint);line-height:1.6}
+.rule .meta a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+.rule .meta summary{cursor:pointer;list-style:none}.rule .meta summary::-webkit-details-marker{display:none}
+.rule .meta .kq{color:var(--green);font-weight:600;white-space:nowrap;margin-left:2px}
+.rule .meta .kq:after{content:" ▾"}.rule .meta[open] .kq:after{content:" ▴"}
+.rule .meta ul{list-style:none;margin:8px 0 6px;padding:10px 12px;background:#fff;border-radius:10px;font-size:13px;color:#4a4f57;line-height:1.75}
+.rule .meta li{margin:0 0 10px}.rule .meta li:last-child{margin:0}
+.rule .meta .lab{font-weight:700;color:var(--green);text-decoration:none}
+.rule .meta .ans{font-weight:700;margin-left:4px}.rule .meta .o{color:var(--maru)}.rule .meta .x{color:var(--batsu)}
+.ctx{color:var(--faint)}
+
+/* 理由 */
+.why2{margin:6px 0 12px 20px;font-size:14.5px;color:#4a4f57;line-height:1.85}
+.why2 b,.why2 summary{font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--green);margin-right:8px}
+.why2.tatamu{margin-top:0}.why2.tatamu summary{cursor:pointer;list-style:none;display:inline-block;color:var(--faint);font-weight:400;letter-spacing:.06em}
+.why2.tatamu summary::-webkit-details-marker{display:none}
+.why2.tatamu summary:after{content:" ▾"}.why2.tatamu[open] summary:after{content:" ▴"}
+.why2.tatamu[open] summary{display:block;color:var(--green);font-weight:700;letter-spacing:.12em}
+
+/* 出題・あとでつながる */
+.deru,.ato{margin:12px 0;padding:10px 0 0;border-top:1px dashed var(--line);font-size:13.5px;color:#4a4f57;line-height:1.8}
+.deru b,.ato b{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;margin-right:8px;color:var(--green)}
+.ato b{color:var(--sub)}
+.deru .labs{display:block;font-size:11.5px;color:var(--faint);margin-top:2px}.deru .labs a{color:var(--faint);text-underline-offset:3px}
+
+/* 見方・基本の考え */
+.back,.kangae{margin:16px 0;padding:12px 16px;border-radius:12px;font-size:14.5px;line-height:1.85}
+.back{background:var(--gold-w)}.back a{color:var(--gold);font-weight:700;text-decoration:none;font-size:14.5px}
+.kangae{background:var(--indigo-w)}.kangae b{color:var(--indigo)}.kangae a{font-size:12px;color:var(--indigo);margin-left:6px;text-decoration:none;white-space:nowrap}
+
+/* 確かめ */
+.q{margin:20px 0 6px;padding:16px 18px 14px;border:1.5px solid var(--line);border-radius:16px;background:#fdfcfa}
+.q>b{display:inline-block;font-size:11px;letter-spacing:.14em;color:#fff;background:var(--ink);border-radius:999px;padding:1px 11px;margin-bottom:6px;font-weight:700}
+.q br:first-of-type{display:none}
+.q .btns{display:flex;gap:10px;margin-top:10px}
+.q button{flex:1;height:46px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font-size:20px;font-family:var(--sans);color:var(--ink);cursor:pointer;transition:background .15s,border-color .15s}
+.q button:hover{border-color:#bbb}
+.q.done button.ok{background:#e4f3ea;border-color:#7dbf9c;font-weight:700}
+.q.done button.ng{background:#fbe3e1;border-color:#e3a39c}
+.chu{display:block;color:#9a6d12;font-size:12.5px;line-height:1.7;margin-top:2px}
+.kakomon .q{margin:14px 0 4px}.kakomon .q>b{background:var(--green)}
+.q .kr{display:block;margin:6px 0 4px;padding-left:10px;border-left:3px solid var(--line);color:var(--ink)}.q a.ap{font-size:12.5px;color:var(--green);text-decoration:none;font-weight:700}
+.q .ans{display:none;margin-top:10px;font-size:14px;line-height:1.8;color:#4a4f57}.q.done .ans{display:block}
+
+/* まとめ・表 */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.7;margin:10px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}
+thead th,tr:first-child th{font-size:12px;color:var(--sub);font-weight:700;letter-spacing:.06em;border-bottom:1.5px solid var(--ink)}
+tr:not(:first-child) th:first-child{color:var(--sub);font-weight:600;white-space:nowrap}
+table{table-layout:auto;word-break:break-all;overflow-wrap:anywhere}
+.matome h2 .num{background:var(--ink)}
+.shiten{margin:6px 0 18px;padding:14px 16px 8px;border-radius:12px;background:var(--green-w)}
+.shiten h3{margin:0 0 6px;font-size:12px;color:var(--green);letter-spacing:.08em}
+.shiten ol{margin:0;padding-left:1.3em}.shiten li{margin:0 0 10px;font-size:14.5px;line-height:1.85}
+.shiten li b{display:block}
+/* 過去問に出ていない決まり（11/24 夜）: 最初の畳んだ版の見た目で、畳まない。灰色の小さな札に、決まりの文を箇条で */
+.hoka{margin:22px 0 4px;padding:12px 16px 8px;border-radius:12px;background:var(--paper)}
+.hoka .hoka-t{font-size:14px;font-weight:700;color:var(--sub)}
+.hoka p{font-size:13px;color:var(--sub);line-height:1.8;margin:6px 0 8px}
+.hoka ul{margin:0;padding-left:1.2em}.hoka li{font-size:14px;line-height:1.85;margin:0 0 8px}
+.hoka li .src{font-size:11.5px;color:var(--faint);white-space:nowrap}.hoka li .src a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+
+.foot{display:flex;justify-content:space-between;gap:12px;margin:26px 0 10px;font-size:14px}
+.foot a,.foot span{flex:1;padding:14px 16px;border-radius:14px;background:var(--sheet);text-decoration:none;color:var(--ink);box-shadow:0 1px 2px rgba(40,35,20,.04)}
+.foot small{display:block;font-size:11px;color:var(--faint);letter-spacing:.1em}
+.foot .next{text-align:right}.foot span{color:var(--faint)}
+.note{font-size:12px;color:var(--faint);line-height:1.8;margin:18px 4px}
+small{color:var(--sub)}
+
+@media (max-width:480px){
+  body{font-size:15.5px}.hero{padding-top:30px}.hero h1{font-size:31px}
+  .sheet{padding:22px 18px 20px;border-radius:16px}.sheet h2{font-size:20.5px}
+  .rule{font-size:16px}
+}
+.rule.saikei{background:#f6f5f1}.rule.saikei:before{background:var(--faint)}.rule .meta .sk{color:var(--sub)}
+.kj{display:flex;gap:10px;flex-wrap:wrap}.kj a{font-size:13.5px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 14px;color:var(--green);background:#fff}
+.sheet h3{font-size:13px;letter-spacing:.1em;color:var(--sub);margin:26px 0 2px;padding-top:14px;border-top:1px solid var(--line)}
+.saki{font-size:12px;color:var(--sub);margin:-2px 0 10px 20px}.saki:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-right:6px;vertical-align:1px}
+td.grp{font-size:12.5px;font-weight:700;color:var(--green);letter-spacing:.04em;padding-top:16px;border-bottom:1px solid var(--green)}
+table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:38%}
+/* スマホ幅の表（11/22 管理人「スマホだとやたら縦長になる」）: 行の見出しを折り返し、列の幅を決める。札の余白にはみ出して幅をかせぐ。列の数の class（c2〜c5）は build が付ける */
+@media (max-width:520px){
+  table{table-layout:fixed;font-size:13px;line-height:1.6;width:calc(100% + 20px);margin:10px -10px;word-break:normal;line-break:strict}
+  th,td{padding:8px 5px}
+  thead th,tr:first-child th{font-size:11.5px;letter-spacing:0}
+  tr:not(:first-child) th:first-child,table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:auto}
+  table.c2 tr:first-child>:first-child{width:30%}
+  table.c2.sakai tr:first-child>:first-child{width:38%}
+  table.c3 tr:first-child>:first-child{width:23%}
+  table.c4 tr:first-child>:first-child{width:25%}
+  table.c5 tr:first-child>:first-child{width:22%}
+  table.c3,table.c4,table.c5{font-size:12.5px}
+}
+
+/* 用語の小窓 */
+.yg{border-bottom:1px dotted currentColor;cursor:help}
+.yg:focus-visible{outline:2px solid #6b8e4e;outline-offset:2px;border-radius:3px}
+#ygp{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;width:min(560px,calc(100% - 24px));max-height:60vh;overflow:auto;background:#fffdf6;color:#222;border:1px solid #cfc7b0;border-radius:14px;padding:14px 16px 12px;box-shadow:0 10px 34px rgba(0,0,0,.2);z-index:60;font-size:14px;line-height:1.75}
+#ygp[hidden]{display:none}
+#ygp b{display:block;font-size:15px;margin-bottom:4px}
+#ygp p{margin:0 0 6px}
+#ygp p.e{color:#555;font-size:13px}
+#ygp a.c{display:block;margin:2px 0 0;font-size:13px;color:#1d6b57;text-decoration:none;font-weight:700}
+#ygp button{display:block;margin:6px 0 0 auto;border:1px solid #cfc7b0;background:#fff;border-radius:8px;padding:4px 12px;font:inherit;font-size:13px;cursor:pointer}
+
+/* ことばの箱（まぎらわしい語を並べて説明する） */
+dl.kotoba{margin:18px 0;padding:12px 16px 6px;background:#f7f5ee;border:1px solid #e3ddc9;border-radius:12px}
+dl.kotoba .kt{font-size:12px;letter-spacing:.12em;color:#7a6f52;margin-bottom:6px}
+dl.kotoba dt{font-weight:700;margin-top:8px}
+dl.kotoba dd{margin:2px 0 8px;line-height:1.8}
+
+/* 話の場面 */
+.bamen{margin:34px 0 12px;padding-top:18px;border-top:1px solid #e6e1d2;font-family:"Shippori Mincho",serif;font-weight:700;font-size:19px;line-height:1.5}
+.bamen > span:first-child{display:block;font-family:"Zen Kaku Gothic New",sans-serif;font-size:12px;font-weight:500;letter-spacing:.14em;color:#8a7a4f;margin-bottom:2px}
+h2 + .bamen{border-top:0;padding-top:0;margin-top:14px}
+p.ketsu{margin:14px 0;padding:10px 14px;border-left:4px solid #c9a44a;background:#fbf7ea;border-radius:0 10px 10px 0;font-weight:500}
+.sheet > .bamen:first-child{border-top:0;padding-top:0;margin-top:4px}
+/* 11/26 過去問の無い単元のまとめ: 区切りは場面と同じ、札は欄と同じ見た目（場面の中なので、上の余白だけ詰める） */
+.hoka.fuda{margin:14px 0 4px}
+.bamen.tangen > span:first-child{color:var(--sub)}
+/* 11/27 見本: 2 周目に回す所（過去問に出ていない単元のまとめ・章末の欄）を、題だけ出して折りたたむ */
+details.tatamu{margin:26px 0 10px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper)}
+details.tatamu > summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:10px;padding:12px 14px;font-size:15px;line-height:1.5}
+details.tatamu > summary::-webkit-details-marker{display:none}
+details.tatamu > summary:after{content:"開く";margin-left:auto;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu[open] > summary:after{content:"閉じる"}
+details.tatamu > summary .nishu{flex:none;font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff}
+details.tatamu > summary b{font-family:"Shippori Mincho",serif;font-size:16px}
+details.tatamu > summary em{font-style:normal;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu .tatamu-in{padding:0 14px 12px}
+details.tatamu .tatamu-in > p.koe:first-child{margin-top:4px}
+details.tatamu .hoka.fuda{background:#fff}
+.toc a .n{margin-left:auto}
+details.tatamu.ko{margin:14px 0 4px}
+details.tatamu.ko > summary b{font-family:inherit;font-size:14px;font-weight:700;color:var(--sub)}
+.nishu-note{margin:14px 0 0;padding:10px 14px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper);font-size:14px;line-height:1.8;color:var(--sub)}
+.nishu-note .nishu{font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff;margin-right:8px;white-space:nowrap}
+.sheet.matome > details.tatamu{margin:0}
+</style>
+<div class="bar"><div class="in"><a href="/" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">調査士</a><a href="./" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">目次</a><span>民法</span><b>民法の全体像</b><span class="now"></span></div><div class="prog"><i></i></div></div>
+<main>
+<header class="hero">  <script async src="https://www.googletagmanager.com/gtag/js?id=G-C34PHRSJN4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag("js", new Date());
+    gtag("config", "G-C34PHRSJN4");
+  </script>
+<div class="kick">教科書　民法</div><h1>民法の全体像</h1>
+<p class="sub">民法は、人と人との間の、財産と家族についての決まりです。全体の作りと、読むときの見方と、調査士試験に出る範囲を、先に見ます。</p>
+</header>
+<nav class="sheet toc"><div class="t">この章の流れ</div><ol><li><a href="#s1">民法とは</a></li><li><a href="#s2">民法の構成</a></li><li><a href="#s3">民法の見方</a></li><li><a href="#s4">調査士試験と民法</a></li></ol></nav>
+<section class="sheet" id="s1"><h2 data-t="1　民法とは"><span class="num">1</span>民法とは</h2>
+<p class="koe">佐藤さんは、田中さんから土地を 1,000 万円で買う契約をしました。代金を払ったのに、田中さんは土地を引き渡してくれません。佐藤さんは、田中さんに何を求めることができるでしょうか。</p><p class="koe">別の日、佐藤さんの父親が亡くなりました。父親が持っていた土地は、だれのものになるでしょうか。</p><p class="koe">こうした問いに答えを出す法律が、<b>民法</b>です。民法が扱うのは、個人や会社どうしの間の、財産と家族についての関係です。税金や刑罰のような、国と人との間の関係は扱いません。</p><p class="ketsu">民法の答えは、こうです。佐藤さんは、田中さんに土地の引渡しを求めることができます。期間を決めて催促しても引き渡されないときは、契約をやめにして（解除）、払った代金を返してもらうことができます。田中さんの側に責任があるときは、受けた損害の埋め合わせ（損害の賠償）も、求めることができます。父親の土地は、佐藤さんたち家族（相続人）が引き継ぎます。</p><p class="koe">個人や会社どうしの関係を定める法律を、まとめて<b>私法</b>と呼びます。民法は、私法の中でいちばん基本になる法律です。土地を借りて建物を建てる場面には借地借家法がある、というように、特定の場面だけを扱う法律があるときは、そちらが先に使われます。基本になる法律を<b>一般法</b>、特定の場面を扱う法律を<b>特別法</b>と呼びます。</p><p class="koe">土地家屋調査士は、土地や建物の表示に関する登記の申請を、所有者に代わって行います。その土地や建物の所有者がだれなのかは、売買、相続、時効など、民法の決まりで決まります。だから、調査士試験に民法が出ます。</p></section>
+<section class="sheet" id="s2"><h2 data-t="2　民法の構成"><span class="num">2</span>民法の構成</h2>
+<p class="koe">民法は、5 つの<b>編</b>に分かれています。</p><table class="c3"><tr><th>編</th><th>何を決めているか</th><th>例（どれも、あとの章で見ます）</th></tr><tr><th>総則</th><td>ほかの編に共通する決まり</td><td>人、物、代理、時効</td></tr><tr><th>物権</th><td>物を直接に支配する権利</td><td>所有権、共有、地上権、抵当権</td></tr><tr><th>債権</th><td>特定の人に、ある行為を求める権利</td><td>売買、賃貸借、損害の賠償</td></tr><tr><th>親族</th><td>夫婦や親子などの関係</td><td>婚姻、親権、後見</td></tr><tr><th>相続</th><td>亡くなった人の財産の引き継ぎ</td><td>相続人、遺産分割、遺言</td></tr></table><svg class="fig" viewBox="0 0 340 148" width="340" role="img" aria-label="民法の 5 つの編。総則の下に、物権・債権（財産法）と親族・相続（家族法）"><rect x="8" y="8" width="324" height="44" rx="8" fill="#f6dcc8" stroke="#333"/><text x="170" y="27" font-size="13" text-anchor="middle">総則</text><text x="170" y="43" font-size="10.5" text-anchor="middle">共通の決まり</text><rect x="8" y="64" width="75" height="46" rx="8" fill="#e6efd8" stroke="#333"/><text x="45.5" y="83" font-size="13" text-anchor="middle">物権</text><text x="45.5" y="100" font-size="10" text-anchor="middle">物への権利</text><rect x="91" y="64" width="75" height="46" rx="8" fill="#e6efd8" stroke="#333"/><text x="128.5" y="83" font-size="13" text-anchor="middle">債権</text><text x="128.5" y="100" font-size="10" text-anchor="middle">人への請求</text><rect x="174" y="64" width="75" height="46" rx="8" fill="#f1ead8" stroke="#333"/><text x="211.5" y="83" font-size="13" text-anchor="middle">親族</text><text x="211.5" y="100" font-size="10" text-anchor="middle">夫婦・親子</text><rect x="257" y="64" width="75" height="46" rx="8" fill="#f1ead8" stroke="#333"/><text x="294.5" y="83" font-size="13" text-anchor="middle">相続</text><text x="294.5" y="100" font-size="10" text-anchor="middle">財産の引き継ぎ</text><path d="M8,118 v6 h158 v-6" fill="none" stroke="#666"/><text x="87.0" y="140" font-size="12" text-anchor="middle">財産法</text><path d="M174,118 v6 h158 v-6" fill="none" stroke="#666"/><text x="253.0" y="140" font-size="12" text-anchor="middle">家族法</text></svg><p class="koe">物権と債権は、財産についての決まりです（<b>財産法</b>）。親族と相続は、家族についての決まりです（<b>家族法</b>）。総則は、主に財産法に共通する決まりを集めた編で、財産法に数えます。</p><p class="koe">民法は、いくつもの場面に共通する決まりを、前にまとめて置く作りになっています。総則が最初にあるのは、そのためです。だから、1 つの出来事を考えるときにも、複数の編を行き来します。</p><p class="koe">契約についての決まりは、総則と債権の両方にあります。契約が有効かどうかのように、どの契約にも共通する決まりは、総則にあります。売買や賃貸借のような、契約の種類ごとの決まりは、債権にあります。</p><p class="koe">最初の土地の売買で見てみます。契約は有効に成立したのか。これは総則の話です。土地の所有権は、いつ佐藤さんに移るのか。これは物権の話です。田中さんが土地を引き渡さないとき、佐藤さんは何を求めることができるのか。これは債権の話です。</p></section>
+<section class="sheet" id="s3"><h2 data-t="3　民法の見方"><span class="num">3</span>民法の見方</h2>
+<p class="koe">民法の決まりは数が多く、1 つずつ覚えようとすると続きません。決まりの多くは、次の 2 つの見方を手がかりにすると、理由が見えてきます。この教科書では、決まりのあとに、この 2 つの見方を添えます。</p><h3>どちらの責任が大きいか</h3><p class="koe">民法の争いごとには、たいてい、守りたい人が二人います。二人とも守ることはできないので、民法はどちらかを選びます。選ぶときの物差しが、どちらの落ち度が大きいか、どちらが損を防ぐことができたか、です。</p><p class="koe">17 歳の佐藤さんが、親に黙ってバイクを買ったとします。民法は、この契約をあとから無かったことにできる（取り消せる）ことにして、佐藤さんの側を守ります。18 歳未満の人（未成年者）は経験が少なく、店は契約の前に年齢を確かめることができたからです。ところが、佐藤さんが「18 歳です」と店をだましていたら、取り消せません。今度は、だました佐藤さんの落ち度のほうが大きいからです。</p><h3>全体としてうまく回るか</h3><p class="koe">二人のどちらが気の毒か、だけでは決まらない決まりもあります。世の中の取引や暮らしが、全体として滞らないようにするための決まりです。</p><p class="koe">他人の土地でも、力ずくで奪ったのでも、隠れて使ったのでもなく、自分の土地として 20 年間使い続けた人は、その土地の所有権を得ます。これを取得時効と呼びます（くわしい条件は、取得時効の章で見ます）。元の所有者には気の毒です。それでも、長く続いた状態を前提にして、多くの人が暮らし、取引をしています。あとから覆すと、かえって混乱が大きくなります。</p><p class="koe">この 2 つは、条文に書かれた言葉ではありません。決まりを読むときの手がかりです。決まりを見て「なぜこうなるのか」と思ったら、どちらの見方で説明できるかを考えてみてください。</p></section>
+<section class="sheet" id="s4"><h2 data-t="4　調査士試験と民法"><span class="num">4</span>調査士試験と民法</h2>
+<p class="koe">調査士試験の午後の部の択一は、20 問です。そのうち民法は、最初の 3 問です。残りは、不動産登記法が 16 問、土地家屋調査士法が 1 問です。</p><p class="koe">平成 17 年度から令和 8 年度までの 22 年度で、民法は 66 問、330 肢が出ました。肢は、1 つの問の中に並んでいる、正しいか誤りかを判断する文のことです。1 問に 5 つあります。どの編が中心の問題だったかを数えると、次のとおりです。</p><svg class="fig" viewBox="0 0 340 142" width="340" role="img" aria-label="民法 66 問の内訳。総則 24 問、物権 29 問、相続 13 問、債権 0 問、親族 0 問"><text x="44" y="25" font-size="13" text-anchor="end">総則</text><rect x="52" y="10" width="180.0" height="20" rx="3" fill="#6b8e4e"/><text x="240.0" y="25" font-size="12.5">24 問</text><text x="44" y="51" font-size="13" text-anchor="end">物権</text><rect x="52" y="36" width="217.5" height="20" rx="3" fill="#6b8e4e"/><text x="277.5" y="51" font-size="12.5">29 問</text><text x="44" y="77" font-size="13" text-anchor="end">相続</text><rect x="52" y="62" width="97.5" height="20" rx="3" fill="#6b8e4e"/><text x="157.5" y="77" font-size="12.5">13 問</text><text x="44" y="103" font-size="13" text-anchor="end">債権</text><rect x="52" y="88" width="1" height="20" rx="3" fill="#bbb"/><text x="60.0" y="103" font-size="12.5">0 問</text><text x="44" y="129" font-size="13" text-anchor="end">親族</text><rect x="52" y="114" width="1" height="20" rx="3" fill="#bbb"/><text x="60.0" y="129" font-size="12.5">0 問</text></svg><p class="koe">債権や親族が中心の問題は、1 問もありません。債権や親族の決まりは、総則・物権・相続の問題の中の肢として、少し出るだけです（債権 7 肢、親族 2 肢）。平成 26 年度からの 13 年度では、そのうち 9 年度が「問 1 は総則、問 2 は物権、問 3 は相続」でした。</p><p class="koe">編の中でも、出る所は偏っています。</p><table class="c2"><tr><th>編</th><th>過去問の肢が多い所（数は肢の数。どれも、あとの章で見ます）</th></tr><tr><th>総則</th><td>意思表示 27、制限行為能力者 21、代理 14、取得時効 12、無効と取消し 12</td></tr><tr><th>物権</th><td>共有 24、相隣関係 20、登記がないと対抗できない第三者（登記をしないと、権利を主張できない相手。くわしくは、同じ題の章で見ます） 18、占有権 15、占有の訴え 13</td></tr><tr><th>相続</th><td>相続の承認と放棄（相続を受け入れるか、断るか。くわしくは、相続の編で見ます） 16、遺言 13、遺産分割 9</td></tr></table><p class="koe">抵当権などの担保物権（債権の担保のための物権。くわしくは、「物権とは」の章で見ます）は、民法の中では大きな分野です。それでも、調査士試験では 8 肢しか出ていません。</p><p class="koe">この教科書の民法は、条文の並びに沿って、総則から進みます。</p></section>
+<div class="foot"><span class="prev"><small>前</small>—</span><a class="next" href="c55_01.html"><small>次の章</small>民法の基本原則</a></div>
+
+<section class="sheet koe-box" id="koe">
+<style>
+.koe-box{margin-top:28px}
+.koe-box h2{font-family:var(--serif);font-size:18px;margin:0 0 6px}
+.koe-box p{font-size:14px;color:var(--sub);margin:0 0 10px}
+.koe-box textarea{width:100%;min-height:96px;font:inherit;font-size:15px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);resize:vertical}
+.koe-box button{margin-top:8px;font:inherit;font-weight:700;font-size:14px;padding:8px 18px;border-radius:999px;border:1px solid var(--green);background:var(--green);color:#fff;cursor:pointer}
+.koe-box button:disabled{opacity:.5}
+.koe-box .st{font-size:13px;color:var(--sub);margin-top:6px;min-height:1.4em}
+a[data-mada]{pointer-events:none;opacity:.55}
+a[data-mada] small:after{content:"（準備中）"}
+</style>
+<h2>分かりにくい所を教えてください</h2>
+<p>お試し版です。分かりにくかった所、言葉が引っかかった所があれば、場面の番号を添えて送ってください（名前は要りません）。</p>
+<form id="koe-form"><textarea id="koe-t" maxlength="500" placeholder="例）場面 2 の「〜」が分かりにくい"></textarea><br><button id="koe-b" type="submit">送る</button><div class="st" id="koe-s" aria-live="polite"></div></form>
+<script>
+(function(){
+  var f=document.getElementById('koe-form'),t=document.getElementById('koe-t'),b=document.getElementById('koe-b'),s=document.getElementById('koe-s');
+  f.addEventListener('submit',function(e){e.preventDefault();var v=t.value.trim();if(!v){s.textContent='書いてから送ってください。';return;}
+    b.disabled=true;s.textContent='送信中…';
+    fetch('https://script.google.com/macros/s/AKfycbykTsPoM-VFHtSWZUmS-TTqZyi7gtJd637B94mw5i_rDgeNtd6_XCRLLTQQ7Z6Fj_x9/exec',{method:'POST',mode:'no-cors',body:new URLSearchParams({questionId:'教科書-c55_00',comment:v.slice(0,500)})})
+      .then(function(){t.value='';s.textContent='送りました。ありがとうございます。';if(window.gtag)gtag('event','kyokasho_koe',{chapter:'c55_00'});})
+      .catch(function(){s.textContent='送れませんでした。通信状態を確かめて、もう一度お試しください。';b.disabled=false;});});
+  document.querySelectorAll('.q button').forEach(function(x){x.addEventListener('click',function(){var q=x.closest('.q');if(q.dataset.sent)return;q.dataset.sent='1';
+    if(window.gtag)gtag('event','kyokasho_kakunin',{chapter:'c55_00',seikai:x.hasAttribute('data-ok')?'1':'0'});});});
+})();
+</script>
+</section>
+</main>
+<script>window.YG={"alias": {"意思表示": "ishi-hyoji", "無効": "torikeshi-muko", "第三者": "daisansha", "対抗": "taiko", "取消し": "torikeshi-muko", "動産": "fudosan-dosan", "占有": "senyu", "引渡し": "hikiwatashi", "未成年者": "hotei-dairinin", "制限行為能力": "seigen-koi-noryokusha", "抵当権": "teitoken", "制限行為能力者": "seigen-koi-noryokusha", "取得時効": "shutoku-jiko", "行為能力": "seigen-koi-noryokusha", "相続人": "sozoku-sozokunin", "親族": "shinzoku-shinto", "時効": "shutoku-jiko", "行為能力者": "seigen-koi-noryokusha", "物権": "bukken", "共有": "kyoyu", "地上権": "chijoken", "担保": "tanpoken", "債権": "saimusha", "相隣関係": "sorin-kankei", "占有権": "senyu", "占有の訴え": "senyu-no-uttae", "賃貸": "chinshakuken", "遺言": "igon", "遺産分割": "isan-bunkatsu", "親権": "hotei-dairinin", "相続の承認": "gentei-shonin", "代理": "dairinin-dairiken", "土地家屋調査士": "shikakusha-dairinin", "表示に関する登記": "hyoji-kenri-toki", "種類": "shurui-kozo", "賃貸借": "k:賃貸借", "私法": "k:私法", "一般法": "k:一般法", "特別法": "k:特別法", "財産法": "k:財産法", "家族法": "k:家族法"}, "ent": {"ishi-hyoji": {"t": "意思表示", "m": "ある法律上の効果を望む意思を外に表すこと。契約の申込みと承諾、取消し、追認、遺言などはすべて意思表示。", "e": "AがBに「この土地を売る」と言うのが意思表示。詐欺・強迫によってされた意思表示は取り消せる（民法96条1項）。相手方が正当な理由なく到達を妨げたときは、通常到達すべきだった時に到達したものとみなす（民法97条2項）。"}, "shutoku-jiko": {"t": "取得時効", "m": "他人の物を一定期間、所有の意思をもって平穏・公然に占有し続けると、その所有権を取得する仕組み。占有開始時に善意無過失なら10年、そうでなければ20年。", "e": "Bが隣地の一部を自分の土地だと信じて20年間使っていれば、援用によってその部分の所有権を取得する（民法162条）。時効で所有権を失う旧所有者や時効完成前の第三者には登記なしで対抗できるが、完成後の第三者には登記が要る。"}, "igon": {"t": "遺言", "m": "死後の財産の行き先などを、法律の方式に従って生前に定めておく一方的な意思表示。自筆証書（全文・日付・氏名を自書し押印）、公正証書などの方式がある。15歳になれば一人でできる。", "e": "「年月吉日」の日付は無効（最判昭54.5.31）。押印は指印でもよい。二人以上が同じ証書でした遺言は無効（民法975条）。後の遺言が前の遺言と抵触すれば、その部分は撤回したものとみなす（民法1023条）。「相続させる」遺言は遺産分割方法の指定で、死亡時に当然に承継される。"}, "senyu-no-uttae": {"t": "占有の訴え", "m": "占有を奪われたり妨げられたりした占有者が、所有権の有無にかかわらず占有の回復や妨害の排除を求める訴え。占有回収（奪われた）・占有保持（妨害された）・占有保全（妨害のおそれ）の三つ。", "e": "借りて住んでいる人が追い出されたら、所有者でなくても占有回収の訴えができる（民法197条・200条）。奪われた時から1年以内。占有の訴えに対して本権を理由に裁判することはできないが、本権の訴えを別に起こすことはできる（民法202条）。"}, "dairinin-dairiken": {"t": "代理人・代理権", "m": "代理人は、本人に代わって行為をする人で、その権限を代理権という。代理人が代理権の範囲内でした行為（代理行為）は、本人について効果を生じる。", "e": "民法では、本人の死亡や、代理人の死亡・後見開始の審判で代理権が消える。本人が後見開始の審判を受けても、代理権は消えない。代理人が自分や第三者の利益のために代理権を使い、相手方がそれを知り又は知り得たときは、無権代理とみなす。"}, "taiko": {"t": "対抗", "m": "自分の権利を相手に対して主張して通すこと。「登記がなければ第三者に対抗できない」は、登記を備えていないと、その権利を第三者に向かって主張できないという意味。", "e": "AがBに土地を売り、その後Cにも売って C が先に登記したときは、BはCに所有権を対抗できない（民法177条）。無権原の占有者や前の所有者は「第三者」に当たらないので、登記が無くても対抗できる。"}, "daisansha": {"t": "第三者", "m": "当事者以外の人。ただし条文ごとに範囲が違う。民法177条の「第三者」は、登記が無いことを主張する正当な利益のある人に限られ、無権原の占有者や前の所有者は含まない。", "e": "AからBへの売買の後にAから同じ土地を買ったCは177条の第三者（Bは登記がないと負ける）。土地を不法に占有しているDは第三者でない（Bは登記がなくても明渡しを請求できる）。"}, "kyoyu": {"t": "共有", "m": "一つの物を複数の人が持分の割合で所有すること。何をどこまで一人でできるかは、保存行為（一人）・管理（持分の価格の過半数）・変更（全員）で分かれる。", "e": "共有者の一人でも、無権原の占有者に明渡しを請求できる（保存行為）。共有物の賃貸借の解除は過半数で決める（管理）。共有者の一人が単独で占有していても、他の共有者は当然には明渡しを請求できない。不動産登記の分筆・合筆は「管理」、合体による登記等は「保存行為」に当たる。"}, "teitoken": {"t": "抵当権", "m": "借金の担保として不動産に設定する権利。占有は移さず、返済がなければ競売してその代金から優先して回収する。設定しても所有者はそのまま使える。", "e": "共有者は自分の持分だけに抵当権を設定できる（他の共有者の同意は要らない）。抵当権の登記がある建物を共用部分とするには抵当権者の承諾が要る。抵当建物が取り壊されて動産になれば抵当権は消える。借地上の建物の抵当権は借地権にも及ぶ。"}, "chinshakuken": {"t": "賃借権", "m": "賃料を払って他人の物を使用・収益できる債権。登記をすれば、その不動産について物権を取得した者その他の第三者に対抗できる。", "e": "民法の肢では、抵当権に対抗できない賃借権は競売の買受人にも対抗できない、共有物を目的とする賃貸借契約の解除は保存行為ではなく管理行為にあたる（判例）といった形で出る。登記では、賃借権の登記がある土地は合筆できない（存続期間が過ぎていても登記が残っていれば同じ。登記のない賃借権や使用貸借は制限にならない）、合体では同じ賃借権が合体前の両方の建物にあっても存続登記に当たらず申請情報の内容にもしない、区分建物では一棟の建物の敷地について登記された賃借権も敷地利用権になりうる、といった場面で出る。"}, "shurui-kozo": {"t": "建物の種類・構造", "m": "種類は建物の主な用途（居宅・店舗・事務所・共同住宅・倉庫など）、構造は材料・屋根・階数（木造かわらぶき2階建など）。", "e": "店舗を居宅に改装すれば種類変更、屋根をかわらからスレートにふき替えれば構造変更で、いずれも1月以内に表題部の変更の登記を申請する。区分建物の専有部分の構造には屋根を書かない。"}, "bukken": {"t": "物権", "m": "権利の種類の一つ。地上権や不動産質権も物権に当たる。", "e": "物権の設定と移転は、当事者の意思表示だけで効力を生じる。不動産の物権の得喪と変更は登記、動産の物権の譲渡は引渡しがないと、第三者に対抗できない。"}, "torikeshi-muko": {"t": "取消しと無効", "m": "無効は、初めから効力が無いこと（だれでも主張できる）。取消しは、いったん有効だったものを取消権者が取り消すことで初めから無効になること（取り消すまでは有効）。", "e": "通謀虚偽表示は無効（民法94条1項）、詐欺・強迫や制限行為能力者の行為は取り消せる（民法96条1項・5条2項）。取消権は追認できる時から5年、行為の時から20年で消える（民法126条）。"}, "chijoken": {"t": "地上権", "m": "他人の土地に建物や工作物・竹木を持つために、その土地を使う権利（物権）。地代は要素ではなく、定めが無ければ払わなくてよい。", "e": "地上権者は土地所有者の承諾なく地上権を譲渡したり抵当権を設定したりできる。工作物が滅失しても地上権は消えない。地上権者も袋地なら囲繞地通行権を持つ（民法267条）。地代を2年以上滞納すると消滅請求される。"}, "shikakusha-dairinin": {"t": "資格者代理人", "m": "土地家屋調査士や司法書士など、法律で登記の代理を業として認められた専門家。", "e": "表示に関する登記の代理は土地家屋調査士の仕事。登記識別情報を出せないときの本人確認情報を作れる。電子申請では、調査士が原本を確認して報告する方法（調査士報告方式）で書面の原本提示を省ける。"}, "sorin-kankei": {"t": "相隣関係", "m": "隣り合う土地の所有者どうしの関係を調整する民法の定め（隣地の使用、通行、水、境界、竹木、建物の距離など）。地上権者にも準用される。", "e": "境界標の設置費用は等しい割合で負担し、測量費用は土地の広さに応じて分担する（民法224条）。隣の竹木の枝が越えてきたら切除させることができる（民法233条）。境界線から50cmを空けずに建てても、着手から1年または完成後は損害賠償だけになる（民法234条）。"}, "tanpoken": {"t": "担保権", "m": "債権の担保のために目的物から優先弁済を受けられる権利。不動産登記では先取特権・質権・抵当権がこれにあたり、地上権・永小作権・採石権や賃借権は担保権ではない。", "e": "合筆では、所有権の登記以外の権利に関する登記があると原則として合筆できないが、規則が例外に挙げる担保権の登記（登記の目的・受付の年月日と受付番号・登記原因及びその日付がそろって同一のもの）と信託の登記なら合筆できる。合体では、合体後の建物に存続する登記は所有権の登記以外の所有権に関する登記と先取特権・質権・抵当権の登記に限られる。分筆では、分筆前の土地の担保権の登記を分筆後の各筆に転写し、共同担保目録を作る（仮登記には作らない）。敷地権である旨の登記がある土地には、原則として敷地権を目的とする担保権の登記はできない。抵当権の仮登記も担保権についての登記として扱う。"}, "shinzoku-shinto": {"t": "親族・親等", "m": "親族は、六親等内の血族、配偶者、三親等内の姻族。親等は親族間の世代の数で数え、兄弟姉妹やおじ・おばのような傍系は、一方から共通の祖先までさかのぼり、そこから他方まで下る世代の数で数える。", "e": "親と子は一親等、祖父母・孫・兄弟姉妹は二親等、おじ・おば・甥・姪は三親等、いとこは四親等。登記官は、自分の四親等内の親族が申請人である登記をすることができない（登記官の除斥）。"}, "saimusha": {"t": "債務者・債権者", "m": "債務者は、相手に対して物を渡す・お金を払うなどの義務（債務）を負う人。その相手で、それを求めることができる人が債権者。", "e": "贈与の約束なら、物をあげる側が債務者、もらう側が債権者。債務者が約束どおりにしないとき、債権者は損害賠償を請求できる。停止条件付法律行為は、条件が単に債務者の意思のみに係るときは無効になる。"}, "sozoku-sozokunin": {"t": "相続・相続人", "m": "相続は、亡くなった人（被相続人）の地位を相続人が受け継ぐこと。「相続人その他の一般承継人」のように、一般承継の一つに当たる。", "e": "表題部所有者や所有権の登記名義人が亡くなると、相続人は相続の登記をせずに、その人が申請できた表示の登記を申請できる。表題部所有者や所有権の登記名義人の相続人も、地図の区画や地番の誤りの訂正を申し出られる。"}, "fudosan-dosan": {"t": "不動産・動産", "m": "不動産は、民法では土地とその定着物、不動産登記法では土地か建物をいう。動産は不動産と区別される物で、民法の加工の規定は動産についてのもの。", "e": "建物に改装を加えても加工の規定は使えず、改装部分は建物の所有者のものになる。動産の物権の譲渡は、引渡しが無いと第三者に対抗できない。"}, "hyoji-kenri-toki": {"t": "表示に関する登記・権利に関する登記", "m": "表示に関する登記は、不動産がどこにどんな形であるか（所在・地番・地目・地積、種類・構造・床面積）を表題部に記録するもの。権利に関する登記は、所有権（甲区）や抵当権など（乙区）を権利部に記録するもの。", "e": "土地家屋調査士が代理するのは表示に関する登記、司法書士が代理するのは権利に関する登記。表示に関する登記は申請義務があり、登記官が職権でもできる。登録免許税は原則かからない（分筆・合筆など一部を除く）。"}, "hikiwatashi": {"t": "引渡し", "m": "物を相手に渡すこと。動産の対抗要件の引渡しには、手元に置いたまま以後は相手のために保管する形（占有改定）も含まれる。", "e": "動産の物権の譲渡は、引渡しが無いと第三者に対抗できない。先に占有改定で引渡しを受けた譲受人が、所有権を対抗できる。所有者は、権限なく物を占有する人に、所有権に基づいて引渡しを求められる。"}, "hotei-dairinin": {"t": "法定代理人", "m": "本人の意思によらず法律で代理権を持つ人。未成年者の親権者、成年被後見人の成年後見人など。", "e": "未成年者が所有する土地の分筆は親権者が本人に代わって申請でき、家庭裁判所の許可は要らない。申請書には法定代理人が記名押印すれば足り、本人の押印は要らない。代理権限を証する情報は戸籍謄本や後見登記の登記事項証明書。"}, "isan-bunkatsu": {"t": "遺産分割", "m": "共同相続で共有になった遺産を、相続人の間で誰が何を取るか決めて分けること。協議・調停・審判による。分割の効果は相続開始の時にさかのぼる。", "e": "一筆の土地を分筆して各相続人が一筆ずつ取る遺産分割調停が成立したときは、協力しない相続人に代位して分筆の登記を申請できる。協議の後に全員が合意すれば解除してやり直せるが、協議で負担した債務の不履行を理由に一人が解除することはできない（最判平元.2.9）。被相続人は遺言で5年以内の分割禁止ができる。"}, "senyu": {"t": "占有", "m": "物を自分のために事実上支配していること。所有権があるかどうかとは別。占有そのものが法律で守られ、占有の訴えや取得時効の土台になる。", "e": "借りて住んでいる人も占有者。占有者は所有の意思・善意・平穏・公然が推定される（民法186条）。前の占有者の占有を自分の占有に足して主張できるが、その瑕疵（悪意など）も引き継ぐ（民法187条）。"}, "gentei-shonin": {"t": "限定承認・単純承認", "m": "単純承認は相続財産を借金ごと全部引き継ぐこと。限定承認は、相続で得た財産の範囲でだけ借金を払うと留保して承認すること（相続人全員で共同してする）。", "e": "熟慮期間内に限定承認も放棄もしなければ単純承認したものとみなされる（民法921条2号）。相続財産を処分しても単純承認とみなされるが、保存行為と短期の賃貸は除く（同条1号）。限定承認は共同相続人の全員が共同してのみできる（民法923条）。"}, "seigen-koi-noryokusha": {"t": "制限行為能力者", "m": "一人で完全に有効な法律行為をする能力（行為能力）が制限されている人。未成年者・成年被後見人・被保佐人・被補助人の四つ。一人でした行為は取り消せる（範囲は種類による）。", "e": "未成年者が親の同意なくした売買は取り消せる（民法5条2項）。制限行為能力を理由とする取消しは善意の第三者にも対抗できる。制限行為能力者でも代理人にはなれ、その代理行為は行為能力の制限を理由に取り消せない（民法102条）。"}, "k:賃貸借": {"t": "賃貸借", "m": "物を貸して、賃料を受け取る契約。土地や部屋を貸す契約など。"}, "k:私法": {"t": "私法", "m": "個人や会社どうしの関係を定める法律を、まとめて私法と呼びます。"}, "k:一般法": {"t": "一般法", "m": "基本になる法律を一般法、特定の場面を扱う法律を特別法と呼びます。"}, "k:特別法": {"t": "特別法", "m": "基本になる法律を一般法、特定の場面を扱う法律を特別法と呼びます。"}, "k:財産法": {"t": "財産法", "m": "民法のうち、物権と債権の、財産についての決まり。"}, "k:家族法": {"t": "家族法", "m": "民法のうち、親族と相続の、家族についての決まり。"}}, "skip": ["不動産", "一不動産一登記記録", "非課税"]}</script>
+<script>document.querySelectorAll('.q button').forEach(b=>b.addEventListener('click',()=>{const q=b.closest('.q');q.classList.add('done');q.querySelectorAll('button').forEach(x=>x.classList.toggle('ok',x.hasAttribute('data-ok')));if(!b.hasAttribute('data-ok'))b.classList.add('ng');}));
+const bar=document.querySelector('.bar .prog i'),now=document.querySelector('.bar .now'),hs=[...document.querySelectorAll('.sheet h2')];
+function upd(){const d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?100*d.scrollTop/m:0)+'%';let c='';for(const x of hs){if(x.getBoundingClientRect().top<120)c=x.dataset.t||'';}now.textContent=c;}
+addEventListener('scroll',upd,{passive:true});upd();
+// 用語の小窓。本文に出てくる用語集の語（やさしい版と同じ用語集）に点線を引き、押すと意味を下に出す。
+// 同じ語は、場面ごと（場面の無い章は節ごと）に最初の 1 回。見出し・リンク・ボタン・過去問の一覧・図・表の見出しの中は対象にしない。
+// 太字（その場で教えている語）には点線を引かず、その場面ではもう引かない。教科書の章で教えた語は、小窓に「教えた章」へのリンクが出る。
+(function () {
+  if (!window.YG) return;
+  const A = YG.alias, E = YG.ent;
+  const SK = new Set(YG.skip || []);   // 中に用語を含むが別の語（不動産の中の「動産」など）。先に食わせて、小窓にしない
+  const ks = Object.keys(A).concat([...SK]).sort((a, b) => b.length - a.length);
+  if (!ks.length) return;
+  const re = new RegExp(ks.map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|'), 'g');
+  const NG = 'a,button,summary,.meta,.labs,svg,h1,h2,h3,th,.bamen,.yg,.saki,nav,.stat,.kick,script,style';
+  document.querySelectorAll('.hero,.sheet').forEach(sec => {
+    let seen = new Set();
+    const w = document.createTreeWalker(sec, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
+      acceptNode: n => n.nodeType === 1
+        ? (n.classList.contains('bamen') ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP)   // 場面の区切りだけ拾う
+        : ((n.parentElement && n.parentElement.closest(NG)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT)
+    });
+    const ns = []; while (w.nextNode()) ns.push(w.currentNode);
+    ns.forEach(n => {
+      if (n.nodeType === 1) { seen = new Set(); return; }   // 場面が変わったら、もう一度引く
+      const s = n.nodeValue; let last = 0, f = null, m; re.lastIndex = 0;
+      const futo = n.parentElement.tagName === 'B';
+      while ((m = re.exec(s))) {
+        if (SK.has(m[0])) continue;
+        const id = A[m[0]]; if (seen.has(id)) continue; seen.add(id);
+        if (futo) continue;
+        f = f || document.createDocumentFragment();
+        f.append(s.slice(last, m.index));
+        const b = document.createElement('span'); b.className = 'yg'; b.tabIndex = 0; b.setAttribute('role', 'button'); b.dataset.y = id; b.textContent = m[0];
+        f.append(b); last = m.index + m[0].length;
+      }
+      if (f) { f.append(s.slice(last)); n.replaceWith(f); }
+    });
+  });
+  const p = document.createElement('div'); p.id = 'ygp'; p.hidden = true; p.setAttribute('role', 'dialog'); document.body.append(p);
+  function show(el) {
+    const e = E[el.dataset.y]; if (!e) return;
+    p.textContent = '';
+    const t = document.createElement('b'); t.textContent = e.t;
+    const m = document.createElement('p'); m.textContent = e.m; p.append(t, m);
+    if (e.e) { const x = document.createElement('p'); x.className = 'e'; x.textContent = e.e; p.append(x); }
+    if (e.c) { const a = document.createElement('a'); a.className = 'c'; a.href = e.c; a.textContent = e.ct + ' で学んだ語 ›'; p.append(a); }
+    const c = document.createElement('button'); c.type = 'button'; c.textContent = '閉じる'; c.addEventListener('click', () => { p.hidden = true; }); p.append(c);
+    p.hidden = false;
+  }
+  document.addEventListener('click', ev => {
+    const y = ev.target.closest('.yg'); if (y) { show(y); return; }
+    if (!ev.target.closest('#ygp')) p.hidden = true;
+  });
+  document.addEventListener('keydown', ev => {
+    if (ev.key === 'Escape') p.hidden = true;
+    if (ev.key === 'Enter' && document.activeElement && document.activeElement.classList.contains('yg')) show(document.activeElement);
+  });
+})();
+</script>
+</html>

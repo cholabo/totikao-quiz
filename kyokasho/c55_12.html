@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>12 章 心裡留保・虚偽表示｜ちょらぼ教科書（お試し）</title>
+<link rel="canonical" href="../kyokasho/c55_12.html">
+<meta name="description" content="土地家屋調査士試験のための民法の教科書（お試し版）。12 章「心裡留保・虚偽表示」。意思表示の構造／心裡留保／虚偽表示">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ちょらぼ">
+<meta property="og:title" content="12 章 心裡留保・虚偽表示｜ちょらぼ教科書"><meta property="og:url" content="https://cholabo.jp/kyokasho/c55_12.html">
+<meta property="og:image" content="https://cholabo.jp/ogimage.png"><meta property="og:locale" content="ja_JP">
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>/* 教科書の段の見た目（build/kyokasho_kyo.py が各章に埋め込む）。2026-11-20
+   方針: 色は 3 つまで（緑＝決まり、金＝見方、藍＝基本の考え）。枠線と色面を減らし、余白と文字の大きさで区別する。 */
+:root{
+  --paper:#f6f4ef; --sheet:#fff; --ink:#22262b; --sub:#6b7078; --faint:#9a9ea5; --line:#e7e3da;
+  --green:#1d6b57; --green-w:#eef5f1; --gold:#9a6d12; --gold-w:#fbf5e4; --indigo:#434c9c; --indigo-w:#f1f2fa;
+  --maru:#c0392b; --batsu:#2b4bb0;
+  --serif:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
+  --sans:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic UI","Noto Sans JP",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.95;-webkit-font-smoothing:antialiased;font-feature-settings:"palt"}
+a{color:var(--green)}
+main{max-width:700px;margin:0 auto;padding:0 16px 80px}
+
+/* 上の帯: いまの章と、どこまで読んだか */
+.bar{position:sticky;top:0;z-index:10;background:rgba(246,244,239,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:700px;margin:0 auto;padding:10px 16px 9px;display:flex;align-items:baseline;gap:10px;font-size:13px;color:var(--sub)}
+.bar b{font-family:var(--serif);font-size:15px;color:var(--ink);letter-spacing:.04em}
+.bar .now{margin-left:auto;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:55%}
+.bar .prog{height:2px;background:transparent}.bar .prog i{display:block;height:2px;width:0;background:var(--green);transition:width .1s linear}
+
+/* 章の頭 */
+.hero{padding:44px 4px 20px}
+.hero .kick{font-size:12.5px;letter-spacing:.18em;color:var(--green);font-weight:700}
+.hero h1{font-family:var(--serif);font-size:38px;font-weight:700;letter-spacing:.08em;line-height:1.3;margin:6px 0 10px}
+.hero .sub{color:var(--sub);font-size:15px;line-height:1.8;margin:0 0 16px}
+.hero .stat{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--sub);padding-top:14px;border-top:1px solid var(--line)}
+.hero .stat b{font-family:var(--serif);font-size:20px;color:var(--ink);margin-right:3px;font-weight:700}
+.hero .iri{display:block;margin-top:14px;font-size:13px;line-height:1.6;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:12px;padding:8px 14px;background:var(--sheet)}
+.hero .iri:before{content:"先に読む";display:block;font-size:11px;letter-spacing:.12em;color:var(--faint)}
+.hero .iri:after{content:" ›";color:var(--green)}
+
+.sheet{background:var(--sheet);border-radius:18px;padding:26px 24px 24px;margin:18px 0;box-shadow:0 1px 2px rgba(40,35,20,.04),0 8px 24px -12px rgba(40,35,20,.10)}
+.sheet.fig0{padding:18px 24px 14px}
+.figcap{font-size:12.5px;color:var(--sub);text-align:center;line-height:1.7;margin:6px 0 0}
+.fig{display:block;margin:16px auto;max-width:100%;height:auto}
+
+.toc{padding:18px 24px}
+.toc .t{font-size:12px;letter-spacing:.14em;color:var(--faint)}
+.toc ol{list-style:none;margin:6px 0 0;padding:0;counter-reset:t}
+.toc li{counter-increment:t;border-top:1px solid var(--line)}.toc li:first-child{border-top:0}
+.toc a{display:flex;gap:12px;align-items:baseline;padding:9px 0;color:var(--ink);text-decoration:none;font-size:15px}
+.toc a:before{content:counter(t);font-family:var(--serif);font-size:15px;color:var(--green);width:1.2em;text-align:center}
+.toc a .n{margin-left:auto;font-size:12px;color:var(--faint)}
+
+/* 節 */
+.sheet h2{font-family:var(--serif);font-size:23px;font-weight:700;letter-spacing:.05em;line-height:1.5;margin:0 0 14px;display:flex;gap:12px;align-items:center}
+.sheet h2 .num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;font-family:var(--sans);font-size:14px;font-weight:700;display:grid;place-items:center;letter-spacing:0}
+.sheet.yomi h2 .num{background:var(--faint)}
+.sheet.yomi h2:after{content:"読みもの";font-family:var(--sans);font-size:11px;font-weight:400;color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:0 9px;letter-spacing:.08em}
+.sheet h3{font-size:15px;margin:22px 0 4px;color:var(--sub)}
+p{margin:14px 0}
+.koe,.hook{margin:18px 0 10px}
+
+/* 決まりの文 */
+.rule{position:relative;margin:16px 0 8px;padding:14px 16px 9px 20px;background:var(--green-w);border-radius:12px;font-weight:600;font-size:16.5px;line-height:1.85}
+.rule:before{content:"";position:absolute;left:8px;top:16px;bottom:14px;width:3px;border-radius:2px;background:var(--green)}
+.rule .meta{display:block;margin-top:5px;font-size:11.5px;font-weight:400;color:var(--faint);line-height:1.6}
+.rule .meta a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+.rule .meta summary{cursor:pointer;list-style:none}.rule .meta summary::-webkit-details-marker{display:none}
+.rule .meta .kq{color:var(--green);font-weight:600;white-space:nowrap;margin-left:2px}
+.rule .meta .kq:after{content:" ▾"}.rule .meta[open] .kq:after{content:" ▴"}
+.rule .meta ul{list-style:none;margin:8px 0 6px;padding:10px 12px;background:#fff;border-radius:10px;font-size:13px;color:#4a4f57;line-height:1.75}
+.rule .meta li{margin:0 0 10px}.rule .meta li:last-child{margin:0}
+.rule .meta .lab{font-weight:700;color:var(--green);text-decoration:none}
+.rule .meta .ans{font-weight:700;margin-left:4px}.rule .meta .o{color:var(--maru)}.rule .meta .x{color:var(--batsu)}
+.ctx{color:var(--faint)}
+
+/* 理由 */
+.why2{margin:6px 0 12px 20px;font-size:14.5px;color:#4a4f57;line-height:1.85}
+.why2 b,.why2 summary{font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--green);margin-right:8px}
+.why2.tatamu{margin-top:0}.why2.tatamu summary{cursor:pointer;list-style:none;display:inline-block;color:var(--faint);font-weight:400;letter-spacing:.06em}
+.why2.tatamu summary::-webkit-details-marker{display:none}
+.why2.tatamu summary:after{content:" ▾"}.why2.tatamu[open] summary:after{content:" ▴"}
+.why2.tatamu[open] summary{display:block;color:var(--green);font-weight:700;letter-spacing:.12em}
+
+/* 出題・あとでつながる */
+.deru,.ato{margin:12px 0;padding:10px 0 0;border-top:1px dashed var(--line);font-size:13.5px;color:#4a4f57;line-height:1.8}
+.deru b,.ato b{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;margin-right:8px;color:var(--green)}
+.ato b{color:var(--sub)}
+.deru .labs{display:block;font-size:11.5px;color:var(--faint);margin-top:2px}.deru .labs a{color:var(--faint);text-underline-offset:3px}
+
+/* 見方・基本の考え */
+.back,.kangae{margin:16px 0;padding:12px 16px;border-radius:12px;font-size:14.5px;line-height:1.85}
+.back{background:var(--gold-w)}.back a{color:var(--gold);font-weight:700;text-decoration:none;font-size:14.5px}
+.kangae{background:var(--indigo-w)}.kangae b{color:var(--indigo)}.kangae a{font-size:12px;color:var(--indigo);margin-left:6px;text-decoration:none;white-space:nowrap}
+
+/* 確かめ */
+.q{margin:20px 0 6px;padding:16px 18px 14px;border:1.5px solid var(--line);border-radius:16px;background:#fdfcfa}
+.q>b{display:inline-block;font-size:11px;letter-spacing:.14em;color:#fff;background:var(--ink);border-radius:999px;padding:1px 11px;margin-bottom:6px;font-weight:700}
+.q br:first-of-type{display:none}
+.q .btns{display:flex;gap:10px;margin-top:10px}
+.q button{flex:1;height:46px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font-size:20px;font-family:var(--sans);color:var(--ink);cursor:pointer;transition:background .15s,border-color .15s}
+.q button:hover{border-color:#bbb}
+.q.done button.ok{background:#e4f3ea;border-color:#7dbf9c;font-weight:700}
+.q.done button.ng{background:#fbe3e1;border-color:#e3a39c}
+.chu{display:block;color:#9a6d12;font-size:12.5px;line-height:1.7;margin-top:2px}
+.kakomon .q{margin:14px 0 4px}.kakomon .q>b{background:var(--green)}
+.q .kr{display:block;margin:6px 0 4px;padding-left:10px;border-left:3px solid var(--line);color:var(--ink)}.q a.ap{font-size:12.5px;color:var(--green);text-decoration:none;font-weight:700}
+.q .ans{display:none;margin-top:10px;font-size:14px;line-height:1.8;color:#4a4f57}.q.done .ans{display:block}
+
+/* まとめ・表 */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.7;margin:10px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}
+thead th,tr:first-child th{font-size:12px;color:var(--sub);font-weight:700;letter-spacing:.06em;border-bottom:1.5px solid var(--ink)}
+tr:not(:first-child) th:first-child{color:var(--sub);font-weight:600;white-space:nowrap}
+table{table-layout:auto;word-break:break-all;overflow-wrap:anywhere}
+.matome h2 .num{background:var(--ink)}
+.shiten{margin:6px 0 18px;padding:14px 16px 8px;border-radius:12px;background:var(--green-w)}
+.shiten h3{margin:0 0 6px;font-size:12px;color:var(--green);letter-spacing:.08em}
+.shiten ol{margin:0;padding-left:1.3em}.shiten li{margin:0 0 10px;font-size:14.5px;line-height:1.85}
+.shiten li b{display:block}
+/* 過去問に出ていない決まり（11/24 夜）: 最初の畳んだ版の見た目で、畳まない。灰色の小さな札に、決まりの文を箇条で */
+.hoka{margin:22px 0 4px;padding:12px 16px 8px;border-radius:12px;background:var(--paper)}
+.hoka .hoka-t{font-size:14px;font-weight:700;color:var(--sub)}
+.hoka p{font-size:13px;color:var(--sub);line-height:1.8;margin:6px 0 8px}
+.hoka ul{margin:0;padding-left:1.2em}.hoka li{font-size:14px;line-height:1.85;margin:0 0 8px}
+.hoka li .src{font-size:11.5px;color:var(--faint);white-space:nowrap}.hoka li .src a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+
+.foot{display:flex;justify-content:space-between;gap:12px;margin:26px 0 10px;font-size:14px}
+.foot a,.foot span{flex:1;padding:14px 16px;border-radius:14px;background:var(--sheet);text-decoration:none;color:var(--ink);box-shadow:0 1px 2px rgba(40,35,20,.04)}
+.foot small{display:block;font-size:11px;color:var(--faint);letter-spacing:.1em}
+.foot .next{text-align:right}.foot span{color:var(--faint)}
+.note{font-size:12px;color:var(--faint);line-height:1.8;margin:18px 4px}
+small{color:var(--sub)}
+
+@media (max-width:480px){
+  body{font-size:15.5px}.hero{padding-top:30px}.hero h1{font-size:31px}
+  .sheet{padding:22px 18px 20px;border-radius:16px}.sheet h2{font-size:20.5px}
+  .rule{font-size:16px}
+}
+.rule.saikei{background:#f6f5f1}.rule.saikei:before{background:var(--faint)}.rule .meta .sk{color:var(--sub)}
+.kj{display:flex;gap:10px;flex-wrap:wrap}.kj a{font-size:13.5px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 14px;color:var(--green);background:#fff}
+.sheet h3{font-size:13px;letter-spacing:.1em;color:var(--sub);margin:26px 0 2px;padding-top:14px;border-top:1px solid var(--line)}
+.saki{font-size:12px;color:var(--sub);margin:-2px 0 10px 20px}.saki:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-right:6px;vertical-align:1px}
+td.grp{font-size:12.5px;font-weight:700;color:var(--green);letter-spacing:.04em;padding-top:16px;border-bottom:1px solid var(--green)}
+table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:38%}
+/* スマホ幅の表（11/22 管理人「スマホだとやたら縦長になる」）: 行の見出しを折り返し、列の幅を決める。札の余白にはみ出して幅をかせぐ。列の数の class（c2〜c5）は build が付ける */
+@media (max-width:520px){
+  table{table-layout:fixed;font-size:13px;line-height:1.6;width:calc(100% + 20px);margin:10px -10px;word-break:normal;line-break:strict}
+  th,td{padding:8px 5px}
+  thead th,tr:first-child th{font-size:11.5px;letter-spacing:0}
+  tr:not(:first-child) th:first-child,table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:auto}
+  table.c2 tr:first-child>:first-child{width:30%}
+  table.c2.sakai tr:first-child>:first-child{width:38%}
+  table.c3 tr:first-child>:first-child{width:23%}
+  table.c4 tr:first-child>:first-child{width:25%}
+  table.c5 tr:first-child>:first-child{width:22%}
+  table.c3,table.c4,table.c5{font-size:12.5px}
+}
+
+/* 用語の小窓 */
+.yg{border-bottom:1px dotted currentColor;cursor:help}
+.yg:focus-visible{outline:2px solid #6b8e4e;outline-offset:2px;border-radius:3px}
+#ygp{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;width:min(560px,calc(100% - 24px));max-height:60vh;overflow:auto;background:#fffdf6;color:#222;border:1px solid #cfc7b0;border-radius:14px;padding:14px 16px 12px;box-shadow:0 10px 34px rgba(0,0,0,.2);z-index:60;font-size:14px;line-height:1.75}
+#ygp[hidden]{display:none}
+#ygp b{display:block;font-size:15px;margin-bottom:4px}
+#ygp p{margin:0 0 6px}
+#ygp p.e{color:#555;font-size:13px}
+#ygp a.c{display:block;margin:2px 0 0;font-size:13px;color:#1d6b57;text-decoration:none;font-weight:700}
+#ygp button{display:block;margin:6px 0 0 auto;border:1px solid #cfc7b0;background:#fff;border-radius:8px;padding:4px 12px;font:inherit;font-size:13px;cursor:pointer}
+
+/* ことばの箱（まぎらわしい語を並べて説明する） */
+dl.kotoba{margin:18px 0;padding:12px 16px 6px;background:#f7f5ee;border:1px solid #e3ddc9;border-radius:12px}
+dl.kotoba .kt{font-size:12px;letter-spacing:.12em;color:#7a6f52;margin-bottom:6px}
+dl.kotoba dt{font-weight:700;margin-top:8px}
+dl.kotoba dd{margin:2px 0 8px;line-height:1.8}
+
+/* 話の場面 */
+.bamen{margin:34px 0 12px;padding-top:18px;border-top:1px solid #e6e1d2;font-family:"Shippori Mincho",serif;font-weight:700;font-size:19px;line-height:1.5}
+.bamen > span:first-child{display:block;font-family:"Zen Kaku Gothic New",sans-serif;font-size:12px;font-weight:500;letter-spacing:.14em;color:#8a7a4f;margin-bottom:2px}
+h2 + .bamen{border-top:0;padding-top:0;margin-top:14px}
+p.ketsu{margin:14px 0;padding:10px 14px;border-left:4px solid #c9a44a;background:#fbf7ea;border-radius:0 10px 10px 0;font-weight:500}
+.sheet > .bamen:first-child{border-top:0;padding-top:0;margin-top:4px}
+/* 11/26 過去問の無い単元のまとめ: 区切りは場面と同じ、札は欄と同じ見た目（場面の中なので、上の余白だけ詰める） */
+.hoka.fuda{margin:14px 0 4px}
+.bamen.tangen > span:first-child{color:var(--sub)}
+/* 11/27 見本: 2 周目に回す所（過去問に出ていない単元のまとめ・章末の欄）を、題だけ出して折りたたむ */
+details.tatamu{margin:26px 0 10px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper)}
+details.tatamu > summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:10px;padding:12px 14px;font-size:15px;line-height:1.5}
+details.tatamu > summary::-webkit-details-marker{display:none}
+details.tatamu > summary:after{content:"開く";margin-left:auto;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu[open] > summary:after{content:"閉じる"}
+details.tatamu > summary .nishu{flex:none;font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff}
+details.tatamu > summary b{font-family:"Shippori Mincho",serif;font-size:16px}
+details.tatamu > summary em{font-style:normal;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu .tatamu-in{padding:0 14px 12px}
+details.tatamu .tatamu-in > p.koe:first-child{margin-top:4px}
+details.tatamu .hoka.fuda{background:#fff}
+.toc a .n{margin-left:auto}
+details.tatamu.ko{margin:14px 0 4px}
+details.tatamu.ko > summary b{font-family:inherit;font-size:14px;font-weight:700;color:var(--sub)}
+.nishu-note{margin:14px 0 0;padding:10px 14px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper);font-size:14px;line-height:1.8;color:var(--sub)}
+.nishu-note .nishu{font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff;margin-right:8px;white-space:nowrap}
+.sheet.matome > details.tatamu{margin:0}
+</style>
+<div class="bar"><div class="in"><a href="/" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">調査士</a><a href="./" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">目次</a><span>民法</span><b>心裡留保・虚偽表示</b><span class="now"></span></div><div class="prog"><i></i></div></div>
+<main>
+<header class="hero">  <script async src="https://www.googletagmanager.com/gtag/js?id=G-C34PHRSJN4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag("js", new Date());
+    gtag("config", "G-C34PHRSJN4");
+  </script>
+<div class="kick">教科書　民法</div><h1>心裡留保・虚偽表示</h1>
+<p class="sub">口にしたことと本心が食い違っているとき、その意思表示は、口にしたとおりの結果を生むでしょうか。本心でないと知りながらした意思表示を見ます。</p>
+<div class="stat"><span><b>7</b>決まり</span><span><b>4</b>過去問の肢</span><span><b>7</b>確かめ</span></div>
+</header>
+<nav class="sheet toc"><div class="t">この章の流れ</div><ol><li><a href="#b1">意思表示の構造と心裡留保</a></li><li><a href="#b2">心裡留保と第三者</a></li><li><a href="#b3">虚偽表示</a></li><li><a href="#b4">第三者に過失があるとき</a></li><li><a href="#b5">第三者があとで知ったとき</a></li><li><a href="#b6">登記が無い第三者</a></li><li><a href="#b7">仮装譲渡人から買った人</a></li><li><a href="#kakomon">この章の過去問を解く<span class="n">4 肢</span></a></li></ol></nav>
+<section class="sheet" id="s1">
+<div class="bamen" id="b1"><span>場面 1</span>意思表示の構造と心裡留保</div><p class="koe">佐藤さんは、山のふもとに土地を持っています。知り合いの田中さんが、何度も「その土地を売ってほしい」と言ってきます。うんざりした佐藤さんは、売る気は少しも無いのに、「では、300 万円で売りますよ」と言いました。田中さんは、すぐに「買います」と答えました。田中さんは、佐藤さんが本気でないことを分かっていました。佐藤さんは、田中さんに土地を渡さなければならないのでしょうか。</p><p class="ketsu">渡さなくてかまいません。田中さんは、佐藤さんが本気でないと知っていたので、この意思表示は無効です。</p><p class="koe">意思表示をした人を、<b>表意者</b>と呼びます。ここでは、佐藤さんです。意思表示は、表意者が心の中で決めたことを、言葉や書面で外に表すものです。外に表したことを、ここでは「表示」と呼びます。</p><p class="koe">表意者の本心、つまり、表示したとおりの結果（売る・買うなど）を本当に生じさせようという気持ちを、<b>真意</b>と呼びます。佐藤さんは「売ります」と表示しましたが、真意は「売らない」です。多くの場合、表示と真意は一致しています。この章では、表示と真意が食い違っていて、しかも表意者がそれを知っている場面を見ます。表意者が食い違いに気づいていない場面や、だまされて意思表示をした場面は、あとの章で見ます。</p><p class="koe">表意者が、自分の表示が真意でないと知りながらする意思表示を、<b>心裡留保</b>と呼びます。「心の裡（うち）に留めておく」という意味です。冗談や、その場しのぎの返事が、これに当たります。</p><div class="rule" id="minpo-sosoku-shinri-ryuho-93-1">心裡留保による意思表示は有効だが、相手方が表意者の真意でないことを知り、又は知ることができたときは無効である。<details class="meta"><summary><a href="../jobun/minpo93.html" target="_blank" rel="noopener" title="民法93条1項">民法93条1項</a>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="../quiz.html?start=H17-2-1&mode=year" target="_blank" rel="noopener">H17-2-1</a>　AB間でAがBに土地を売り渡す契約を締結したが、Aが真意では売り渡すつもりがなかった場合において、BがAの真意を知っていたときは、当該契約は、無効である。 <span class="ans o">◯</span></li></ul></details></div><p class="koe">真意でないと知りながら表示したのは、佐藤さん自身です。だから、表示したとおりの効力を持つのが原則です。相手方が真意でないと知っていたか、知ることができたときに限って、無効になります。田中さんが知らず、知ることもできなかったなら、意思表示は有効で、売買は成り立っていました。</p><div class="q"><b>確かめ</b><div>表意者が真意でないことを知ってした意思表示は、相手方がそのことを知っていたときは、無効である。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。心裡留保による意思表示は、相手方が真意でないと知り、又は知ることができたときは、無効です。</div></div><div class="bamen" id="b2"><span>場面 2</span>心裡留保と第三者</div><svg class="fig" viewBox="0 0 320 220" width="320" role="img" aria-label="佐藤さんが本気でないのに田中さんに売ると言って登記を移し、田中さんが事情を知らない不動産業者に売った" data-ketsu="佐藤さん→不動産業者｜✕｜取り戻せない" data-obi="佐藤さんは、土地を業者から取り戻せない"><path d="M52.0,119.0 Q160.0,169.2 261.7,122.0" fill="none" stroke="#22262b" stroke-width="3"/><path d="M268.0,119.0 L260.3,128.6 L255.7,118.7 z" fill="#22262b"/><circle cx="160.0" cy="144.1" r="10" fill="#c0392b"/><path d="M155.8,139.9 l8.4,8.4 M164.2,139.9 l-8.4,8.4" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><text x="160.0" y="167.1" font-size="11.5" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">取り戻せない</text><line x1="73.0" y1="42.0" x2="131.0" y2="42.0" stroke="#c0392b" stroke-width="2" stroke-dasharray="5 4"/><path d="M138.0,42.0 L128.0,47.0 L128.0,37.0 z" fill="#c0392b"/><circle cx="105.5" cy="42.0" r="8" fill="#fff"/><path d="M101.0,37.5 l9,9 M110.0,37.5 l-9,9" stroke="#c0392b" stroke-width="2.6" stroke-linecap="round"/><line x1="181.0" y1="42.0" x2="239.0" y2="42.0" stroke="#22262b" stroke-width="2"/><path d="M246.0,42.0 L236.0,47.0 L236.0,37.0 z" fill="#22262b"/><g fill="#f1ead8" stroke="#333" stroke-width="1.3"><circle cx="52.0" cy="29" r="8.5"/><path d="M37.0,56 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="52.0" y="74.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">佐藤さん</text><text x="52.0" y="89.0" font-size="10.5" text-anchor="middle" fill="#6b7078">売る気は無かった</text><g fill="#e6efd8" stroke="#333" stroke-width="1.3"><circle cx="160.0" cy="29" r="8.5"/><path d="M145.0,56 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="160.0" y="74.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">田中さん</text><rect x="126.8" y="96" width="66.5" height="19" rx="9.5" fill="#eef5f1" stroke="#1d6b57" stroke-width="1.2"/><text x="160.0" y="109.5" font-size="10.5" text-anchor="middle" font-weight="700" fill="#1d6b57">知っていた</text><g fill="#f6dcc8" stroke="#333" stroke-width="1.3"><circle cx="268.0" cy="29" r="8.5"/><path d="M253.0,56 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="268.0" y="74.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">不動産業者</text><rect x="230.5" y="96" width="87.5" height="19" rx="9.5" fill="#eef5f1" stroke="#1d6b57" stroke-width="1.2"/><text x="274.2" y="109.5" font-size="10.5" text-anchor="middle" font-weight="700" fill="#1d6b57">知らずに買った</text><text x="105.5" y="15.0" font-size="11" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#c0392b">① 本気でない「売ります」</text><text x="105.5" y="63.0" font-size="10.5" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#c0392b">無効</text><text x="213.5" y="15.0" font-size="11" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">② 売る</text><rect x="6" y="184" width="308" height="30" rx="8" fill="#f6f4ef"/><text x="16.0" y="203.6" font-size="10.5" font-weight="700" fill="#6b7078">結論</text><text x="179.0" y="204.1" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">佐藤さんは、土地を業者から取り戻せない</text></svg><p class="koe">佐藤さんは、売る気は少しも無いのに、知り合いの田中さんに「土地を 300 万円で売りますよ」と言いました。田中さんは、佐藤さんが本気でないと分かっていながら、「買います」と答えました。ここまでは、場面 1 と同じです。そのあと佐藤さんは、話を合わせたまま、登記の書類にも判を押してしまいました。土地の登記は、田中さんの名前になりました。田中さんは、事情を知らない不動産業者に、その土地を売りました。業者は、佐藤さんに一度確かめれば分かったのに、確かめませんでした。佐藤さんは、土地を業者から取り戻せるでしょうか。</p><p class="ketsu">取り戻せません。佐藤さんと田中さんの間では、意思表示は無効です。しかし、佐藤さんは、その無効を、事情を知らない（善意の）業者に対抗することができません。業者に過失があっても、同じです。</p><p class="koe">2 つの間柄を分けて考えます。1 つ目は、意思表示の相手方の田中さんとの間です。田中さんは、佐藤さんの真意を知っていました。知っていた、または知ることができた相手方との間では、意思表示は無効です。無効なので、田中さんは、土地の所有者になっていません。所有者でない人から買った人は、登記を信じていても、所有者になれないのでした（法律行為の章）。これだけなら、佐藤さんは土地を取り戻せます。</p><p class="koe">2 つ目は、あとから取引に入ってきた業者（第三者）との間です。こちらは、業者が善意かどうかだけで決まります。業者が善意なら、佐藤さんは無効を業者に対抗できません。相手方なら「知ることができた」だけで無効になりましたが、第三者には、過失が無いことまでは求められません。真意でないと知りながら意思表示をしたのは、佐藤さん自身だからです。</p><div class="rule" id="minpo-sosoku-shinri-daisansha-93-2">心裡留保による意思表示の無効は、善意の第三者に対抗することができない。<details class="meta"><summary><a href="../jobun/minpo93.html" target="_blank" rel="noopener" title="民法93条2項">民法93条2項</a>・<a href="../jobun/minpo96.html" target="_blank" rel="noopener" title="民法96条3項">民法96条3項</a>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="../quiz.html?start=R7-1-オ&mode=year" target="_blank" rel="noopener">R7-1-オ</a>　表意者がその真意ではないことを知って意思表示をした場合において、当該意思表示の相手方がその旨を知っていたときは、当該意思表示の無効は、善意有過失の第三者に対抗することができる。 <span class="ans x">✕</span></li></ul></details></div><div class="back"><b>どちらの責任が大きいか</b>：本心でない「売ります」を口にして、話のきっかけを作ったのは佐藤さんです。確かめなかった業者にも落ち度はありますが、佐藤さんの落ち度のほうが大きいと見て、民法は善意であれば業者を守ります。</div><div class="q"><b>確かめ</b><div>心裡留保による意思表示の無効は、善意であっても過失のある第三者には、対抗することができる。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。心裡留保による無効は、善意の第三者に対抗できません。第三者の過失は問いません。</div></div><div class="bamen" id="b3"><span>場面 3</span>虚偽表示</div><svg class="fig" viewBox="0 0 320 204" width="320" role="img" aria-label="高橋さんが鈴木さんにうその売買で宅地を譲ったことにし、鈴木さんがうそと知らない田中さんに売った" data-ketsu="高橋さん→田中さん｜✕｜取り戻せない" data-obi="高橋さんは、宅地を田中さんから取り戻せない"><path d="M52.0,58.1 Q160.0,7.9 261.7,55.2" fill="none" stroke="#22262b" stroke-width="3"/><path d="M268.0,58.1 L255.7,58.5 L260.3,48.5 z" fill="#22262b"/><circle cx="160.0" cy="33.0" r="10" fill="#c0392b"/><path d="M155.8,28.8 l8.4,8.4 M164.2,28.8 l-8.4,8.4" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><text x="160.0" y="16.0" font-size="11.5" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">取り戻せない</text><line x1="73.0" y1="83.1" x2="131.0" y2="83.1" stroke="#c0392b" stroke-width="2" stroke-dasharray="5 4"/><path d="M138.0,83.1 L128.0,88.1 L128.0,78.1 z" fill="#c0392b"/><circle cx="105.5" cy="83.1" r="8" fill="#fff"/><path d="M101.0,78.6 l9,9 M110.0,78.6 l-9,9" stroke="#c0392b" stroke-width="2.6" stroke-linecap="round"/><line x1="181.0" y1="83.1" x2="239.0" y2="83.1" stroke="#22262b" stroke-width="2"/><path d="M246.0,83.1 L236.0,88.1 L236.0,78.1 z" fill="#22262b"/><g fill="#f1ead8" stroke="#333" stroke-width="1.3"><circle cx="52.0" cy="70.12" r="8.5"/><path d="M37.0,97.12 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="52.0" y="115.1" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">高橋さん</text><text x="52.0" y="130.1" font-size="10.5" text-anchor="middle" fill="#6b7078">売ったことにした</text><g fill="#f6dcc8" stroke="#333" stroke-width="1.3"><circle cx="160.0" cy="70.12" r="8.5"/><path d="M145.0,97.12 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="160.0" y="115.1" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">鈴木さん</text><text x="160.0" y="130.1" font-size="10.5" text-anchor="middle" fill="#6b7078">買ったことにした</text><g fill="#e6efd8" stroke="#333" stroke-width="1.3"><circle cx="268.0" cy="70.12" r="8.5"/><path d="M253.0,97.12 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="268.0" y="115.1" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">田中さん</text><rect x="199.0" y="137.12" width="119.0" height="19" rx="9.5" fill="#eef5f1" stroke="#1d6b57" stroke-width="1.2"/><text x="258.5" y="150.6" font-size="10.5" text-anchor="middle" font-weight="700" fill="#1d6b57">うそと知らずに買った</text><text x="105.5" y="70.1" font-size="11" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#c0392b">① うその売買</text><text x="105.5" y="104.1" font-size="10.5" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#c0392b">無効</text><text x="213.5" y="70.1" font-size="11" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">② 売る</text><rect x="6" y="168" width="308" height="30" rx="8" fill="#f6f4ef"/><text x="16.0" y="187.6" font-size="10.5" font-weight="700" fill="#6b7078">結論</text><text x="179.0" y="188.1" font-size="11.5" text-anchor="middle" font-weight="700" fill="#22262b">高橋さんは、宅地を田中さんから取り戻せない</text></svg><p class="koe">高橋さんは、お金を借りた相手（債権者）から、返済を強く求められています。返済しないと、債権者は、裁判所の手続で、高橋さんの財産を勝手に処分できないようにし（差押え）、それを売ったお金から返してもらうことができます。</p><p class="koe">高橋さんは、自分の宅地（家を建てるための土地）を差し押さえられないよう、友人の鈴木さんと示し合わせ、宅地を鈴木さんに売ったことにしました。代金のやりとりはありません。登記だけを、鈴木さんの名前に移しました。登記が鈴木さんの名前なら、宅地は高橋さんの財産ではないように見えるので、差し押さえられずに済む、と考えたのです。</p><p class="koe">ところが鈴木さんは、自分の名前になった宅地を、田中さんに売ってしまいました。田中さんは、高橋さんと鈴木さんの売買がうそだとは知りませんでした。高橋さんは、宅地を取り戻せるでしょうか。</p><p class="ketsu">取り戻せません。高橋さんと鈴木さんの間では、うその売買は無効です。しかし、高橋さんは、その無効を、うそを知らない（善意の）田中さんに対抗することができません。</p><p class="koe">相手方と示し合わせてする、うその意思表示を、<b>虚偽表示</b>と呼びます。示し合わせることを「通謀」というので、<b>通謀虚偽表示</b>とも呼びます。高橋さんと鈴木さんの売買のように、本当は譲るつもりが無いのに、財産を譲ったことにすることを、<b>仮装譲渡</b>と呼びます。譲ったことにした高橋さんを仮装譲渡人、譲り受けたことにした鈴木さんを仮装譲受人と呼びます。</p><div class="rule" id="minpo-sosoku-kyogi-hyoji-94">相手方と通じてした虚偽の意思表示は無効であるが、その無効は善意の第三者に対抗することができない。<details class="meta"><summary><a href="../jobun/minpo94.html" target="_blank" rel="noopener" title="民法94条1項">民法94条1項</a>・<a href="../jobun/minpo94.html" target="_blank" rel="noopener" title="民法94条2項">民法94条2項</a>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="../quiz.html?start=H17-2-2&mode=year" target="_blank" rel="noopener">H17-2-2</a>　AB間でAがBに土地を売り渡す契約を締結したが、当該契約がAとBとが通謀して行った虚偽のものであった場合において、Cが当該契約の有効性を過失なく信じてBから当該土地を買い受けたときは、Aは、Cに対し、当該契約が無効であることを主張することができない。 <span class="ans o">◯</span></li></ul></details></div><div class="back"><b>どちらの責任が大きいか</b>：うその登記という見せかけを、自分から作ったのは高橋さんです。その見せかけを信じて買った田中さんより、高橋さんの責任のほうが、ずっと大きいといえます。</div><div class="q"><b>確かめ</b><div>伊藤さんが友人と示し合わせて、自分の家を友人に売ったことにした。うそを知らずに友人からその家を買った人に、伊藤さんは、売買が無効だと主張できない。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。うその売買は、当事者の間では無効です。しかし、その無効を、うそを知らない（善意の）第三者に対抗することはできません。</div></div><div class="bamen" id="b4"><span>場面 4</span>第三者に過失があるとき</div><svg class="fig" viewBox="0 0 320 204" width="320" role="img" aria-label="高橋さんが鈴木さんにうその売買で宅地を譲ったことにし、鈴木さんが、うそと知らないが調べれば気づけた田中さんに売った" data-ketsu="高橋さん→田中さん｜✕｜「無効だ」と言えない" data-obi="田中さんは、過失があっても守られる"><path d="M52.0,58.1 Q160.0,7.9 261.7,55.2" fill="none" stroke="#22262b" stroke-width="3"/><path d="M268.0,58.1 L255.7,58.5 L260.3,48.5 z" fill="#22262b"/><circle cx="160.0" cy="33.0" r="10" fill="#c0392b"/><path d="M155.8,28.8 l8.4,8.4 M164.2,28.8 l-8.4,8.4" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><text x="160.0" y="16.0" font-size="11.5" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">「無効だ」と言えない</text><line x1="73.0" y1="83.1" x2="131.0" y2="83.1" stroke="#c0392b" stroke-width="2" stroke-dasharray="5 4"/><path d="M138.0,83.1 L128.0,88.1 L128.0,78.1 z" fill="#c0392b"/><circle cx="105.5" cy="83.1" r="8" fill="#fff"/><path d="M101.0,78.6 l9,9 M110.0,78.6 l-9,9" stroke="#c0392b" stroke-width="2.6" stroke-linecap="round"/><line x1="181.0" y1="83.1" x2="239.0" y2="83.1" stroke="#22262b" stroke-width="2"/><path d="M246.0,83.1 L236.0,88.1 L236.0,78.1 z" fill="#22262b"/><g fill="#f1ead8" stroke="#333" stroke-width="1.3"><circle cx="52.0" cy="70.12" r="8.5"/><path d="M37.0,97.12 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="52.0" y="115.1" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">高橋さん</text><text x="52.0" y="130.1" font-size="10.5" text-anchor="middle" fill="#6b7078">売ったことにした</text><g fill="#f6dcc8" stroke="#333" stroke-width="1.3"><circle cx="160.0" cy="70.12" r="8.5"/><path d="M145.0,97.12 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="160.0" y="115.1" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">鈴木さん</text><text x="160.0" y="130.1" font-size="10.5" text-anchor="middle" fill="#6b7078">買ったことにした</text><g fill="#e6efd8" stroke="#333" stroke-width="1.3"><circle cx="268.0" cy="70.12" r="8.5"/><path d="M253.0,97.12 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="268.0" y="115.1" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">田中さん</text><rect x="220.0" y="137.12" width="98.0" height="19" rx="9.5" fill="#eef5f1" stroke="#1d6b57" stroke-width="1.2"/><text x="269.0" y="150.6" font-size="10.5" text-anchor="middle" font-weight="700" fill="#1d6b57">調べれば気づけた</text><text x="105.5" y="70.1" font-size="11" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#c0392b">① うその売買</text><text x="105.5" y="104.1" font-size="10.5" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#c0392b">無効</text><text x="213.5" y="70.1" font-size="11" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">② 売る</text><rect x="6" y="168" width="308" height="30" rx="8" fill="#f6f4ef"/><text x="16.0" y="187.6" font-size="10.5" font-weight="700" fill="#6b7078">結論</text><text x="179.0" y="188.1" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">田中さんは、過失があっても守られる</text></svg><p class="koe">高橋さんは、宅地を差し押さえられないよう、友人の鈴木さんと示し合わせ、宅地を鈴木さんに売ったことにして、登記を鈴木さんの名前に移しました。鈴木さんは、その宅地を田中さんに売りました。田中さんは、高橋さんと鈴木さんの売買がうそだとは知りませんでした。ここまでは、場面 3 と同じです。ただ、田中さんは、少し調べれば、うそだと気づけました。田中さんには、過失があります。それでも、田中さんは守られるでしょうか。</p><p class="ketsu">守られます。高橋さんは、過失のある田中さんにも、無効を対抗できません。</p><p class="koe">虚偽表示で守られる第三者は、善意であればよく、過失が無いこと（無過失）までは求められません。うその見せかけを、自分から作ったのは高橋さんだからです。</p><div class="rule" id="mh-sosoku-kyogi-mukashitsu-fuyo">通謀虚偽表示の無効を対抗されない第三者は善意であれば足り、無過失であることを要しない。<div class="meta"><a href="../jobun/minpo94.html" target="_blank" rel="noopener" title="民法94条2項">民法94条2項</a>・<span title="大判昭12.8.10">大判昭12.8.10</span></div></div><div class="q"><b>確かめ</b><div>通謀虚偽表示の無効は、善意の第三者であっても、過失があるときは、対抗することができる。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。虚偽表示で守られる第三者は、善意であれば足ります。過失が無いことまでは求められません。</div></div><div class="bamen" id="b5"><span>場面 5</span>第三者があとで知ったとき</div><svg class="fig" viewBox="0 0 320 204" width="320" role="img" aria-label="高橋さんが鈴木さんにうその売買で宅地を譲ったことにし、鈴木さんが田中さんに売り、田中さんは買ったあとでうそと知った" data-ketsu="高橋さん→田中さん｜✕｜「無効だ」と言えない" data-obi="田中さんは、あとで知っても守られる"><path d="M52.0,58.1 Q160.0,7.9 261.7,55.2" fill="none" stroke="#22262b" stroke-width="3"/><path d="M268.0,58.1 L255.7,58.5 L260.3,48.5 z" fill="#22262b"/><circle cx="160.0" cy="33.0" r="10" fill="#c0392b"/><path d="M155.8,28.8 l8.4,8.4 M164.2,28.8 l-8.4,8.4" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><text x="160.0" y="16.0" font-size="11.5" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">「無効だ」と言えない</text><line x1="73.0" y1="83.1" x2="131.0" y2="83.1" stroke="#c0392b" stroke-width="2" stroke-dasharray="5 4"/><path d="M138.0,83.1 L128.0,88.1 L128.0,78.1 z" fill="#c0392b"/><circle cx="105.5" cy="83.1" r="8" fill="#fff"/><path d="M101.0,78.6 l9,9 M110.0,78.6 l-9,9" stroke="#c0392b" stroke-width="2.6" stroke-linecap="round"/><line x1="181.0" y1="83.1" x2="239.0" y2="83.1" stroke="#22262b" stroke-width="2"/><path d="M246.0,83.1 L236.0,88.1 L236.0,78.1 z" fill="#22262b"/><g fill="#f1ead8" stroke="#333" stroke-width="1.3"><circle cx="52.0" cy="70.12" r="8.5"/><path d="M37.0,97.12 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="52.0" y="115.1" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">高橋さん</text><text x="52.0" y="130.1" font-size="10.5" text-anchor="middle" fill="#6b7078">売ったことにした</text><g fill="#f6dcc8" stroke="#333" stroke-width="1.3"><circle cx="160.0" cy="70.12" r="8.5"/><path d="M145.0,97.12 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="160.0" y="115.1" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">鈴木さん</text><text x="160.0" y="130.1" font-size="10.5" text-anchor="middle" fill="#6b7078">買ったことにした</text><g fill="#e6efd8" stroke="#333" stroke-width="1.3"><circle cx="268.0" cy="70.12" r="8.5"/><path d="M253.0,97.12 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="268.0" y="115.1" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">田中さん</text><rect x="209.5" y="137.12" width="108.5" height="19" rx="9.5" fill="#eef5f1" stroke="#1d6b57" stroke-width="1.2"/><text x="263.8" y="150.6" font-size="10.5" text-anchor="middle" font-weight="700" fill="#1d6b57">買ったあとで知った</text><text x="105.5" y="70.1" font-size="11" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#c0392b">① うその売買</text><text x="105.5" y="104.1" font-size="10.5" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#c0392b">無効</text><text x="213.5" y="70.1" font-size="11" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">② 売る</text><rect x="6" y="168" width="308" height="30" rx="8" fill="#f6f4ef"/><text x="16.0" y="187.6" font-size="10.5" font-weight="700" fill="#6b7078">結論</text><text x="179.0" y="188.1" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">田中さんは、あとで知っても守られる</text></svg><p class="koe">高橋さんは、宅地を差し押さえられないよう、友人の鈴木さんと示し合わせ、宅地を鈴木さんに売ったことにして、登記を鈴木さんの名前に移しました。鈴木さんは、その宅地を田中さんに売りました。田中さんは、買った時には、うその売買だとは知りませんでした。ここまでは、場面 3 と同じです。ところが、田中さんは、買ったあとで、うその売買だったと知りました。田中さんは、守られなくなるでしょうか。</p><p class="ketsu">守られます。善意かどうかは、田中さんが宅地を買った時で決めます。</p><p class="koe">善意かどうかは、田中さんが宅地を買った時のように、第三者がその土地について権利を得るなどの関わりを持った時（利害関係を持つようになった時）で決めます。そのあとで知っても、結論は変わりません。</p><div class="rule" id="mh-sosoku-kyogi-zeni-kijunji">通謀虚偽表示の第三者が善意か悪意かは、その第三者が、その法律関係について利害関係を持つようになった時を基準にして決める。<div class="meta"><a href="../jobun/minpo94.html" target="_blank" rel="noopener" title="民法94条2項">民法94条2項</a>・<span title="最判昭55.9.11">最判昭55.9.11</span></div></div><div class="q"><b>確かめ</b><div>仮装譲受人から、うその売買だと知らずに家を買った人が、そのあとで、うその売買だったと知った。この買主は、それでも、仮装譲渡人に無効を対抗されない。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。善意かどうかは、買主が家を買った時（利害関係を持つようになった時）で決めます。あとで知っても、守られます。</div></div><div class="bamen" id="b6"><span>場面 6</span>登記が無い第三者</div><svg class="fig" viewBox="0 0 320 268" width="320" role="img" aria-label="高橋さんが鈴木さんにうその売買で宅地を譲ったことにし、鈴木さんが田中さんに売ったが、田中さんはまだ登記をしていない" data-ketsu="田中さん→高橋さん｜○｜「自分のものだ」と言える" data-obi="田中さんは、登記が無くても高橋さんに主張できる"><path d="M268.0,58.1 Q160.0,7.9 58.3,55.2" fill="none" stroke="#22262b" stroke-width="3"/><path d="M52.0,58.1 L59.7,48.5 L64.3,58.5 z" fill="#22262b"/><circle cx="160.0" cy="33.0" r="10" fill="#1d6b57"/><circle cx="160.0" cy="33.0" r="4.6" fill="none" stroke="#fff" stroke-width="2.2"/><text x="160.0" y="16.0" font-size="11.5" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">「自分のものだ」と言える</text><line x1="73.0" y1="83.1" x2="131.0" y2="83.1" stroke="#c0392b" stroke-width="2" stroke-dasharray="5 4"/><path d="M138.0,83.1 L128.0,88.1 L128.0,78.1 z" fill="#c0392b"/><circle cx="105.5" cy="83.1" r="8" fill="#fff"/><path d="M101.0,78.6 l9,9 M110.0,78.6 l-9,9" stroke="#c0392b" stroke-width="2.6" stroke-linecap="round"/><line x1="181.0" y1="83.1" x2="239.0" y2="83.1" stroke="#22262b" stroke-width="2"/><path d="M246.0,83.1 L236.0,88.1 L236.0,78.1 z" fill="#22262b"/><g fill="#f1ead8" stroke="#333" stroke-width="1.3"><circle cx="52.0" cy="70.12" r="8.5"/><path d="M37.0,97.12 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="52.0" y="115.1" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">高橋さん</text><text x="52.0" y="130.1" font-size="10.5" text-anchor="middle" fill="#6b7078">見せかけを作った</text><g fill="#f6dcc8" stroke="#333" stroke-width="1.3"><circle cx="160.0" cy="70.12" r="8.5"/><path d="M145.0,97.12 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="160.0" y="115.1" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">鈴木さん</text><text x="160.0" y="130.1" font-size="10.5" text-anchor="middle" fill="#6b7078">登記の名前</text><g fill="#e6efd8" stroke="#333" stroke-width="1.3"><circle cx="268.0" cy="70.12" r="8.5"/><path d="M253.0,97.12 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="268.0" y="115.1" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">田中さん</text><rect x="238.0" y="137.12" width="66.5" height="19" rx="9.5" fill="#eef5f1" stroke="#1d6b57" stroke-width="1.2"/><text x="271.2" y="150.6" font-size="10.5" text-anchor="middle" font-weight="700" fill="#1d6b57">登記はまだ</text><line x1="160.0" y1="134.12" x2="160.0" y2="164.12" stroke="#9a9ea5" stroke-width="1.2"/><rect x="99.5" y="164.12" width="121.0" height="38" rx="6" fill="#fff" stroke="#333" stroke-width="1.2"/><text x="160.0" y="180.1" font-size="12" text-anchor="middle" font-weight="700" fill="#22262b">宅地</text><text x="160.0" y="195.1" font-size="10.5" text-anchor="middle" fill="#6b7078">登記は鈴木さんの名前</text><text x="105.5" y="70.1" font-size="11" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#c0392b">① うその売買</text><text x="105.5" y="104.1" font-size="10.5" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#c0392b">無効</text><text x="213.5" y="70.1" font-size="11" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">② 売る</text><rect x="6" y="214" width="308" height="48" rx="8" fill="#f6f4ef"/><text x="16.0" y="233.6" font-size="10.5" font-weight="700" fill="#6b7078">結論</text><text x="179.0" y="234.1" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">田中さんは、登記が無くても</text><text x="179.0" y="252.1" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">高橋さんに主張できる</text></svg><p class="koe">高橋さんは、宅地を差し押さえられないよう、友人の鈴木さんと示し合わせ、宅地を鈴木さんに売ったことにして、登記を鈴木さんの名前に移しました。鈴木さんは、その宅地を、うその売買だと知らない田中さんに売りました。ここまでは、場面 3 と同じです。ただ、田中さんは、まだ自分への登記をしていません。登記の名前は、鈴木さんのままです。高橋さんは、「登記が無い田中さんに、宅地は渡さない」と言えるでしょうか。</p><p class="ketsu">言えません。田中さんは、登記が無くても、高橋さんに「この宅地は自分のものだ」と主張できます。</p><p class="koe">不動産を買った人は、登記をしないと、買ったことを第三者に対抗することができないのでした（法律行為の章）。ただ、高橋さんは、うその登記という見せかけを、自分で作った当事者です。その見せかけを信じて買った田中さんに、「登記が無い」と言い立てる立場にはありません。</p><div class="rule" id="minpo-sosoku-kyogi-daisansha-toki-fuyo">通謀虚偽表示で保護される善意の第三者は、登記がなくても仮装譲渡人に対して権利の取得を対抗することができる。<details class="meta"><summary><a href="../jobun/minpo94.html" target="_blank" rel="noopener" title="民法94条2項">民法94条2項</a>・<span title="最判昭44.5.27">最判昭44.5.27</span>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="../quiz.html?start=R4-2-ア&mode=year" target="_blank" rel="noopener">R4-2-ア</a>　AがBと通謀してAの所有する甲土地をBに売却したように仮装し、AからBへの所有権の移転の登記がされた。その後、Bから甲土地を買い受けたCが、AB間の売却が仮装のものであることについて善意であった場合には、Cは、BからCへの甲土地の所有権の移転の登記がされていなくても、Aに対して甲土地の所有権の取得を対抗することができる。 <span class="ans o">◯</span></li></ul></details></div><div class="q"><b>確かめ</b><div>通謀虚偽表示の当事者から目的物を買い受けた善意の第三者は、自分への所有権の移転の登記をしていなければ、仮装譲渡人に所有権の取得を対抗することができない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。登記が無くても、仮装譲渡人に対抗できます。仮装譲渡人は、自分で見せかけを作った当事者で、登記の先後を争う立場にありません。</div></div><div class="bamen" id="b7"><span>場面 7</span>仮装譲渡人から買った人</div><svg class="fig" viewBox="0 0 320 320" width="320" role="img" aria-label="高橋さんが鈴木さんに仮装譲渡し、鈴木さんが田中さんに売り、高橋さんが会社にも売って、会社が先に登記をした" data-ketsu="田中さん→会社｜✕｜対抗できない" data-obi="田中さんは、宅地の取得を会社に対抗できない"><line x1="237.0" y1="168" x2="83.0" y2="168" stroke="#22262b" stroke-width="3"/><path d="M244.0,168.0 L233.0,173.5 L233.0,162.5 z" fill="#22262b"/><path d="M76.0,168.0 L87.0,162.5 L87.0,173.5 z" fill="#22262b"/><circle cx="160.0" cy="168.0" r="10" fill="#c0392b"/><path d="M155.8,163.8 l8.4,8.4 M164.2,163.8 l-8.4,8.4" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><text x="160.0" y="144.0" font-size="11.5" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">対抗できない</text><line x1="73.0" y1="28.0" x2="239.0" y2="28.0" stroke="#c0392b" stroke-width="2" stroke-dasharray="5 4"/><path d="M246.0,28.0 L236.0,33.0 L236.0,23.0 z" fill="#c0392b"/><circle cx="159.5" cy="28.0" r="8" fill="#fff"/><path d="M155.0,23.5 l9,9 M164.0,23.5 l-9,9" stroke="#c0392b" stroke-width="2.6" stroke-linecap="round"/><line x1="268.0" y1="81.0" x2="268.0" y2="142.0" stroke="#22262b" stroke-width="2"/><path d="M268.0,149.0 L263.0,139.0 L273.0,139.0 z" fill="#22262b"/><line x1="52.0" y1="81.0" x2="52.0" y2="142.0" stroke="#22262b" stroke-width="2"/><path d="M52.0,149.0 L47.0,139.0 L57.0,139.0 z" fill="#22262b"/><g fill="#f1ead8" stroke="#333" stroke-width="1.3"><circle cx="52.0" cy="15" r="8.5"/><path d="M37.0,42 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="52.0" y="60.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">高橋さん</text><text x="52.0" y="75.0" font-size="10.5" text-anchor="middle" fill="#6b7078">仮装譲渡人</text><g fill="#f6dcc8" stroke="#333" stroke-width="1.3"><circle cx="268.0" cy="15" r="8.5"/><path d="M253.0,42 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="268.0" y="60.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">鈴木さん</text><text x="268.0" y="75.0" font-size="10.5" text-anchor="middle" fill="#6b7078">登記の名前</text><g fill="#e6efd8" stroke="#333" stroke-width="1.3"><circle cx="268.0" cy="161" r="8.5"/><path d="M253.0,188 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="268.0" y="206.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">田中さん</text><rect x="238.0" y="214" width="66.5" height="19" rx="9.5" fill="#eef5f1" stroke="#1d6b57" stroke-width="1.2"/><text x="271.2" y="227.5" font-size="10.5" text-anchor="middle" font-weight="700" fill="#1d6b57">登記はまだ</text><g fill="#f6dcc8" stroke="#333" stroke-width="1.3" stroke-linejoin="round"><path d="M35.0,167 L52.0,153 L69.0,167 z"/><rect x="38.0" y="167" width="28" height="17"/><path d="M45.0,167 v17 M52.0,167 v17 M59.0,167 v17" fill="none"/><rect x="35.0" y="184" width="34" height="4"/></g><text x="52.0" y="206.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">会社</text><rect x="24.0" y="214" width="56.0" height="19" rx="9.5" fill="#eef5f1" stroke="#1d6b57" stroke-width="1.2"/><text x="52.0" y="227.5" font-size="10.5" text-anchor="middle" font-weight="700" fill="#1d6b57">先に登記</text><text x="159.5" y="15.0" font-size="11" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#c0392b">① うその売買</text><text x="159.5" y="49.0" font-size="10.5" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#c0392b">無効</text><text x="279.0" y="119.0" font-size="11.5" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">② 売る</text><text x="63.0" y="119.0" font-size="11.5" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">③ 売る</text><text x="160.0" y="258.0" font-size="11" text-anchor="middle" fill="#22262b">会社が、先に処分禁止の仮処分の登記をした</text><rect x="6" y="266" width="308" height="48" rx="8" fill="#f6f4ef"/><text x="16.0" y="285.5" font-size="10.5" font-weight="700" fill="#6b7078">結論</text><text x="179.0" y="286.0" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">田中さんは、宅地の取得を</text><text x="179.0" y="304.0" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">会社に対抗できない</text></svg><p class="koe">高橋さんは、宅地を差し押さえられないよう、友人の鈴木さんと示し合わせ、宅地を鈴木さんに売ったことにして、登記を鈴木さんの名前に移しました。鈴木さんは、その宅地を、うその売買だと知らない田中さんに売りました。田中さんは、まだ自分への登記をしていません。ここまでは、場面 6 と同じです。</p><p class="koe">一方で、高橋さんは、同じ宅地を、ある会社にも売りました。会社も、宅地を自分の名前に登記したいと考えています。ところが、登記の名前は、鈴木さんのままです。</p><p class="koe">こういうときに使える手続があります。自分の権利を守るため、相手方がその不動産をほかへ処分しないよう、裁判所に命じてもらう手続を、<b>処分禁止の仮処分</b>と呼びます。処分禁止の仮処分の登記をしておくと、その人が、あとで自分の名前への登記をしたときに、処分禁止の仮処分の登記より後にされたほかの人の登記は、その人に対抗することができなくなります。</p><p class="koe">会社は、登記の名前が鈴木さんなので、鈴木さんを相手に、処分禁止の仮処分をしてもらいました。そして、その登記をしました。田中さんが自分への登記をする前のことです。田中さんは、会社に「この宅地は自分のものだ」と主張できるでしょうか。</p><p class="ketsu">主張できません。田中さんは、宅地の取得を会社に対抗できません。会社のほうが、先に登記（処分禁止の仮処分の登記）をしているからです。</p><p class="koe">会社は、見せかけを作った高橋さんではありません。高橋さんから宅地を別に買った人です。田中さんと会社は、同じ宅地を、別々の道筋で手に入れようとしている者どうしです。二重譲渡の二人の買主と同じ間柄です。こうした者どうしの間は、法律行為の章で見たとおり、登記の早い遅いで決まります。高橋さんが相手なら、登記は要りません。会社が相手なら、登記の先後で決まります。相手が違うから、結論が違うのです。</p><p class="koe">会社がしたのは、処分禁止の仮処分の登記で、宅地を会社の名前にする登記ではありません。それでも、会社があとで自分の名前への登記をすれば、処分禁止の仮処分の登記より後にされた田中さんの登記は、会社に対抗できなくなります。会社は、処分禁止の仮処分の登記によって、登記の順番を先に押さえたことになります。</p><p class="koe">次の決まりの人を、この事例に当てはめると、甲が高橋さん、乙が鈴木さん、丙が田中さん、丁が会社です。「乙を債務者とする」は、鈴木さんを相手にした、という意味です。「登記を経た」は、登記をした、という意味です。</p><div class="rule" id="mh-sosoku-kyogi-zeni-daisansha-taiko">甲が乙に不動産を仮装譲渡し、丙が善意で乙から譲り受けても、丙が所有権取得の登記をする前に、甲から譲り受けた丁が乙を債務者とする処分禁止の仮処分の登記を経たときは、丙はその不動産の取得を丁に対抗することができない。<div class="meta"><a href="../jobun/minpo94.html" target="_blank" rel="noopener" title="民法94条2項">民法94条2項</a>・<a href="../jobun/minpo177.html" target="_blank" rel="noopener" title="民法177条">民法177条</a>・<span title="最判昭42.10.31">最判昭42.10.31</span></div></div><div class="q"><b>確かめ</b><div>仮装譲受人から善意で土地を買った田中さんが登記をする前に、仮装譲渡人から同じ土地を買った会社が、処分禁止の仮処分の登記をした。田中さんは、土地の取得を会社に対抗できない。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。田中さんと会社は、別々の道筋で同じ土地を手に入れようとする者どうしなので、登記の先後で決まります。先に登記をした会社が勝ちます。</div></div></section>
+<section class="sheet matome"><h2 data-t="まとめ"><span class="num">✓</span>この章のまとめ</h2><div class="shiten"><h3>この章を通して</h3><ol><li><b>当事者の間では無効。</b>心裡留保（相手方が知り、又は知ることができたとき）も、虚偽表示も、当事者の間では無効です。結論が変わるのは、あとから出てきた第三者との間だけです。</li><li><b>守られる第三者は、善意であればよい。</b>過失があっても守られます。善意かどうかは、利害関係を持った時で決めます。心裡留保の第三者も、虚偽表示の第三者も同じです。</li><li><b>登記が要るかは、相手で決まる。</b>見せかけを作った仮装譲渡人が相手なら、善意の第三者に登記は要りません。仮装譲渡人から別に買った人が相手なら、二重譲渡と同じ扱いになり、登記の先後で決まります。</li></ol></div><table class="c2"><tr><th>場面</th><th>結論</th></tr><tr><th>心裡留保</th><td>有効。相手方が真意でないと知り、又は知ることができたときは無効</td></tr><tr><th>心裡留保と第三者</th><td>無効を善意の第三者に対抗できない（過失は問わない）</td></tr><tr><th>虚偽表示</th><td>当事者の間では無効。無効を善意の第三者に対抗できない</td></tr><tr><th>虚偽表示の第三者の善意</th><td>過失があってもよい。利害関係を持った時で決める</td></tr><tr><th>第三者と登記</th><td>善意の第三者は、登記が無くても仮装譲渡人に対抗できる。仮装譲渡人から買って先に処分禁止の仮処分の登記をした人には、対抗できない</td></tr></table><p>心裡留保と虚偽表示を、並べておきます。</p><table class="c3"><tr><th></th><th>心裡留保</th><th>虚偽表示</th></tr><tr><th>だれが知っているか</th><td>表意者だけ（相手方が知ることもある）</td><td>表意者と相手方の両方</td></tr><tr><th>当事者の間</th><td>有効。相手方が知り、又は知り得たときは無効</td><td>無効</td></tr><tr><th>第三者</th><td>無効を善意の第三者に対抗できない</td><td>無効を善意の第三者に対抗できない</td></tr><tr><th>第三者の過失</th><td>問わない</td><td>問わない</td></tr></table></section>
+<section class="sheet kakomon" id="kakomon"><h2 data-t="過去問"><span class="num">問</span>この章の過去問を解く</h2><p class="koe">この章の決まりから出た過去問は 4 肢です（H17〜R7）。◯か✕かを選ぶと、答えと、元になる決まりが出ます。</p><div class="q"><b>H17-2-1</b><div>AB間でAがBに土地を売り渡す契約を締結したが、Aが真意では売り渡すつもりがなかった場合において、BがAの真意を知っていたときは、当該契約は、無効である。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">心裡留保による意思表示は有効だが、相手方が表意者の真意でないことを知り、又は知ることができたときは無効である。</span><a class="ap" href="../quiz.html?start=H17-2-1&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>R7-1-オ</b><div>表意者がその真意ではないことを知って意思表示をした場合において、当該意思表示の相手方がその旨を知っていたときは、当該意思表示の無効は、善意有過失の第三者に対抗することができる。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">心裡留保による意思表示の無効は、善意の第三者に対抗することができない。</span><a class="ap" href="../quiz.html?start=R7-1-オ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H17-2-2</b><div>AB間でAがBに土地を売り渡す契約を締結したが、当該契約がAとBとが通謀して行った虚偽のものであった場合において、Cが当該契約の有効性を過失なく信じてBから当該土地を買い受けたときは、Aは、Cに対し、当該契約が無効であることを主張することができない。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">相手方と通じてした虚偽の意思表示は無効であるが、その無効は善意の第三者に対抗することができない。</span><a class="ap" href="../quiz.html?start=H17-2-2&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>R4-2-ア</b><div>AがBと通謀してAの所有する甲土地をBに売却したように仮装し、AからBへの所有権の移転の登記がされた。その後、Bから甲土地を買い受けたCが、AB間の売却が仮装のものであることについて善意であった場合には、Cは、BからCへの甲土地の所有権の移転の登記がされていなくても、Aに対して甲土地の所有権の取得を対抗することができる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">通謀虚偽表示で保護される善意の第三者は、登記がなくても仮装譲渡人に対して権利の取得を対抗することができる。</span><a class="ap" href="../quiz.html?start=R4-2-ア&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div></section>
+<div class="foot"><a class="prev" href="c55_11.html"><small>前</small>法律行為</a><a class="next" href="c55_13.html"><small>次の章</small>虚偽表示と第三者</a></div>
+
+<section class="sheet koe-box" id="koe">
+<style>
+.koe-box{margin-top:28px}
+.koe-box h2{font-family:var(--serif);font-size:18px;margin:0 0 6px}
+.koe-box p{font-size:14px;color:var(--sub);margin:0 0 10px}
+.koe-box textarea{width:100%;min-height:96px;font:inherit;font-size:15px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);resize:vertical}
+.koe-box button{margin-top:8px;font:inherit;font-weight:700;font-size:14px;padding:8px 18px;border-radius:999px;border:1px solid var(--green);background:var(--green);color:#fff;cursor:pointer}
+.koe-box button:disabled{opacity:.5}
+.koe-box .st{font-size:13px;color:var(--sub);margin-top:6px;min-height:1.4em}
+a[data-mada]{pointer-events:none;opacity:.55}
+a[data-mada] small:after{content:"（準備中）"}
+</style>
+<h2>分かりにくい所を教えてください</h2>
+<p>お試し版です。分かりにくかった所、言葉が引っかかった所があれば、場面の番号を添えて送ってください（名前は要りません）。</p>
+<form id="koe-form"><textarea id="koe-t" maxlength="500" placeholder="例）場面 2 の「〜」が分かりにくい"></textarea><br><button id="koe-b" type="submit">送る</button><div class="st" id="koe-s" aria-live="polite"></div></form>
+<script>
+(function(){
+  var f=document.getElementById('koe-form'),t=document.getElementById('koe-t'),b=document.getElementById('koe-b'),s=document.getElementById('koe-s');
+  f.addEventListener('submit',function(e){e.preventDefault();var v=t.value.trim();if(!v){s.textContent='書いてから送ってください。';return;}
+    b.disabled=true;s.textContent='送信中…';
+    fetch('https://script.google.com/macros/s/AKfycbykTsPoM-VFHtSWZUmS-TTqZyi7gtJd637B94mw5i_rDgeNtd6_XCRLLTQQ7Z6Fj_x9/exec',{method:'POST',mode:'no-cors',body:new URLSearchParams({questionId:'教科書-c55_12',comment:v.slice(0,500)})})
+      .then(function(){t.value='';s.textContent='送りました。ありがとうございます。';if(window.gtag)gtag('event','kyokasho_koe',{chapter:'c55_12'});})
+      .catch(function(){s.textContent='送れませんでした。通信状態を確かめて、もう一度お試しください。';b.disabled=false;});});
+  document.querySelectorAll('.q button').forEach(function(x){x.addEventListener('click',function(){var q=x.closest('.q');if(q.dataset.sent)return;q.dataset.sent='1';
+    if(window.gtag)gtag('event','kyokasho_kakunin',{chapter:'c55_12',seikai:x.hasAttribute('data-ok')?'1':'0'});});});
+})();
+</script>
+</section>
+</main>
+<script>window.YG={"alias": {"意思表示": "ishi-hyoji", "無効": "torikeshi-muko", "通謀": "kyogi-hyoji", "善意": "zeni-akui", "第三者": "daisansha", "対抗": "taiko", "過失": "kashitsu", "動産": "fudosan-dosan", "法律行為": "horitsu-koi", "債務者": "saimusha", "所有権の移転の登記": "hozon-vs-iten", "悪意": "zeni-akui", "善意有過失": "zeni-akui", "表意者": "hyoisha", "仮装": "kyogi-hyoji", "債権": "saimusha", "債権者": "saimusha", "無過失": "zeni-akui", "二重譲渡": "nijuu-joto", "宅地": "takuchi", "構造": "shurui-kozo", "移転の登記": "hozon-vs-iten", "対抗する": "k:対抗する", "契約": "k:契約", "目的": "k:目的", "目的物": "k:目的物", "真意": "k:真意", "差押え": "k:差押え", "通謀虚偽表示": "k:通謀虚偽表示", "仮装譲渡": "k:仮装譲渡", "仮装譲受人": "k:仮装譲受人", "処分禁止の仮処分": "k:処分禁止の仮処分", "虚偽表示の第三者": "k:虚偽表示の第三者"}, "ent": {"ishi-hyoji": {"t": "意思表示", "m": "ある法律上の効果を望む意思を外に表すこと。契約の申込みと承諾、取消し、追認、遺言などはすべて意思表示。", "e": "AがBに「この土地を売る」と言うのが意思表示。詐欺・強迫によってされた意思表示は取り消せる（民法96条1項）。相手方が正当な理由なく到達を妨げたときは、通常到達すべきだった時に到達したものとみなす（民法97条2項）。", "c": "c55_02.html", "ct": "2 章「権利能力・意思能力」"}, "zeni-akui": {"t": "善意・悪意", "m": "善意は「その事実を知らないこと」、悪意は「知っていること」。良い悪いの意味ではない。善意無過失は、知らなかったことに落ち度もないこと。", "e": "詐欺による取消しは、取消し前に現れた善意でかつ過失がない第三者には対抗できない（民法96条3項）。強迫の取消しは善意の第三者にも対抗できる。代理人が契約したときの善意・悪意は代理人について判断する（民法101条1項）。", "c": "c55_06.html", "ct": "6 章「制限行為能力者の相手方の保護」"}, "torikeshi-muko": {"t": "取消しと無効", "m": "無効は、初めから効力が無いこと（だれでも主張できる）。取消しは、いったん有効だったものを取消権者が取り消すことで初めから無効になること（取り消すまでは有効）。", "e": "通謀虚偽表示は無効（民法94条1項）、詐欺・強迫や制限行為能力者の行為は取り消せる（民法96条1項・5条2項）。取消権は追認できる時から5年、行為の時から20年で消える（民法126条）。", "c": "c55_02.html", "ct": "2 章「権利能力・意思能力」"}, "kashitsu": {"t": "過失", "m": "落ち度のこと。条文には「知り、又は過失によって知らなかった」のように、知らなかったことの落ち度を問う形で出てくる。", "e": "詐欺による取消しは、善意でかつ過失がない第三者に対抗できない。重大な過失による錯誤は原則取り消せないが、相手方が錯誤を知り、又は重大な過失で知らなかったときは取り消せる。代理人がした意思表示で過失が問題になるときは、代理人について決める。", "c": "c55_01.html", "ct": "1 章「民法の基本原則」"}, "nijuu-joto": {"t": "二重譲渡", "m": "同じ不動産を、一人が起点となって二人に譲渡すること。譲り受けた者どうしでは、登記が対抗要件になる。", "e": "時効完成後に元の所有者から譲り受けた人と時効取得者は、二重譲渡と同じ対抗関係に立つ。時効取得者は、時効完成後の第三者には、登記がなければ時効取得を対抗できない。", "c": "c55_11.html", "ct": "11 章「法律行為」"}, "hyoisha": {"t": "表意者", "m": "意思表示をした人。", "e": "表意者が本心でないと知ってした意思表示も有効。ただし、相手方がそれを知り、又は知ることができたときは無効。錯誤による取消しを主張できるのは、表意者の側に限られる。"}, "taiko": {"t": "対抗", "m": "自分の権利を相手に対して主張して通すこと。「登記がなければ第三者に対抗できない」は、登記を備えていないと、その権利を第三者に向かって主張できないという意味。", "e": "AがBに土地を売り、その後Cにも売って C が先に登記したときは、BはCに所有権を対抗できない（民法177条）。無権原の占有者や前の所有者は「第三者」に当たらないので、登記が無くても対抗できる。", "c": "c55_06.html", "ct": "6 章「制限行為能力者の相手方の保護」"}, "kyogi-hyoji": {"t": "虚偽表示", "m": "相手方と示し合わせて、本当はする気のない意思表示をすること（差押えを逃れるために売ったことにする、など）。当事者間では無効だが、その無効は善意の第三者に対抗できない。", "e": "AとBが通謀してAの土地をB名義にし、事情を知らないCがBから買ったときは、AはCに無効を主張できない（民法94条2項）。通謀が無くても、他人名義の登記を知りながら放置した者は同じ扱いを受ける。"}, "horitsu-koi": {"t": "法律行為", "m": "意思表示によって権利や義務を発生・変更・消滅させる行為。売買契約・贈与・遺言・取消しなど。「取り消すことができる法律行為」のように、条文の主語としてよく出る。", "e": "成年被後見人の法律行為は取り消せるが、日用品の購入その他日常生活に関する行為は取り消せない（民法9条）。不法な条件を付した法律行為は無効（民法132条）。", "c": "c55_02.html", "ct": "2 章「権利能力・意思能力」"}, "daisansha": {"t": "第三者", "m": "当事者以外の人。ただし条文ごとに範囲が違う。民法177条の「第三者」は、登記が無いことを主張する正当な利益のある人に限られ、無権原の占有者や前の所有者は含まない。", "e": "AからBへの売買の後にAから同じ土地を買ったCは177条の第三者（Bは登記がないと負ける）。土地を不法に占有しているDは第三者でない（Bは登記がなくても明渡しを請求できる）。", "c": "c55_06.html", "ct": "6 章「制限行為能力者の相手方の保護」"}, "saimusha": {"t": "債務者・債権者", "m": "債務者は、相手に対して物を渡す・お金を払うなどの義務（債務）を負う人。その相手で、それを求めることができる人が債権者。", "e": "贈与の約束なら、物をあげる側が債務者、もらう側が債権者。債務者が約束どおりにしないとき、債権者は損害賠償を請求できる。停止条件付法律行為は、条件が単に債務者の意思のみに係るときは無効になる。"}, "shurui-kozo": {"t": "建物の種類・構造", "m": "種類は建物の主な用途（居宅・店舗・事務所・共同住宅・倉庫など）、構造は材料・屋根・階数（木造かわらぶき2階建など）。", "e": "店舗を居宅に改装すれば種類変更、屋根をかわらからスレートにふき替えれば構造変更で、いずれも1月以内に表題部の変更の登記を申請する。区分建物の専有部分の構造には屋根を書かない。"}, "hozon-vs-iten": {"t": "所有権の保存の登記と移転の登記", "m": "所有権の保存の登記は、まだ所有権の登記がない不動産に初めて所有権の登記をするもので、表題部所有者やその相続人その他の一般承継人、所有権を有することが確定判決で確認された者、収用で所有権を取得した者しか申請できない（区分建物では表題部所有者から所有権を取得した者も申請でき、敷地権付き区分建物なら敷地権の登記名義人の承諾が要る）。所有権の移転の登記は、すでに所有権の登記がある不動産について、売買や相続などで移った所有権を登記名義人から次の者へ移すもの。", "e": "表題部所有者が変わった（所有権が他人に移った）場合は、表題部の登記として直すことはできず、まず所有権の保存の登記をしたうえで移転の登記の手続による。順次の売買や、共有者の一方が死亡して他方が相続した場合の持分の変更も同じ。相続人は、建物の合併などの表示に関する登記なら、相続による所有権の移転の登記を経ずに被相続人名義のまま申請できる。表題部所有者名義でされた所有権の保存の登記が錯誤で抹消されたときは、表題部の記録も信を置けないので登記記録は全部閉鎖され、あらためて表題登記をする。民法では、所有権の移転の登記をしていない者は第三者に所有権の取得を対抗できない、という形で出る。", "c": "c55_11.html", "ct": "11 章「法律行為」"}, "takuchi": {"t": "宅地", "m": "地目の一つ。日常の「住宅地」より広く、ガスタンクや石油タンクの敷地も宅地とする。", "e": "耕作地の中の農具小屋などの敷地は、その建物が永久的設備と認められるものに限り宅地とする。宅地の地積は、広さにかかわらず 1 平方メートルの 100 分の 1 未満を切り捨てる。"}, "fudosan-dosan": {"t": "不動産・動産", "m": "不動産は、民法では土地とその定着物、不動産登記法では土地か建物をいう。動産は不動産と区別される物で、民法の加工の規定は動産についてのもの。", "e": "建物に改装を加えても加工の規定は使えず、改装部分は建物の所有者のものになる。動産の物権の譲渡は、引渡しが無いと第三者に対抗できない。", "c": "c55_10.html", "ct": "10 章「物」"}, "k:対抗する": {"t": "対抗する", "m": "自分の権利を、相手に主張して認めさせることです。高橋さんは、鈴木さんに「この土地は私のものです」と言えます。", "c": "c55_06.html", "ct": "6 章「制限行為能力者の相手方の保護」"}, "k:契約": {"t": "契約", "m": "契約は、申込みと承諾という、向かい合う二つの意思表示が合うことで成り立つ法律行為です。", "c": "c55_11.html", "ct": "11 章「法律行為」"}, "k:目的": {"t": "目的", "m": "法律で「目的」と言うときは、「ねらい」の意味ではなく、契約や権利の対象を指すことがあります。対象になっている物を、目的物と呼びます。この売買の目的物は、畑です。", "c": "c55_11.html", "ct": "11 章「法律行為」"}, "k:目的物": {"t": "目的物", "m": "法律で「目的」と言うときは、「ねらい」の意味ではなく、契約や権利の対象を指すことがあります。対象になっている物を、目的物と呼びます。この売買の目的物は、畑です。", "c": "c55_11.html", "ct": "11 章「法律行為」"}, "k:真意": {"t": "真意", "m": "表意者の本心。表示したとおりの結果（売る・買うなど）を、本当に生じさせようという気持ち。"}, "k:差押え": {"t": "差押え", "m": "返済しないと、債権者は、裁判所の手続で、高橋さんの財産を勝手に処分できないようにし（差押え）、それを売ったお金から返してもらうことができます。"}, "k:通謀虚偽表示": {"t": "通謀虚偽表示", "m": "示し合わせることを「通謀」というので、通謀虚偽表示とも呼びます。"}, "k:仮装譲渡": {"t": "仮装譲渡", "m": "本当は譲るつもりがないのに、売買などで財産を譲ったことにすること。"}, "k:仮装譲受人": {"t": "仮装譲受人", "m": "譲ったことにした高橋さんを仮装譲渡人、譲り受けたことにした鈴木さんを仮装譲受人と呼びます。"}, "k:処分禁止の仮処分": {"t": "処分禁止の仮処分", "m": "自分の権利を守るため、相手方がその不動産をほかへ処分しないよう、裁判所に命じてもらう手続。"}, "k:虚偽表示の第三者": {"t": "虚偽表示の第三者", "m": "うその売買を前提に、新たに法律上の利害関係を持った人。"}}, "skip": ["不動産", "一不動産一登記記録", "非課税"]}</script>
+<script>document.querySelectorAll('.q button').forEach(b=>b.addEventListener('click',()=>{const q=b.closest('.q');q.classList.add('done');q.querySelectorAll('button').forEach(x=>x.classList.toggle('ok',x.hasAttribute('data-ok')));if(!b.hasAttribute('data-ok'))b.classList.add('ng');}));
+const bar=document.querySelector('.bar .prog i'),now=document.querySelector('.bar .now'),hs=[...document.querySelectorAll('.sheet h2')];
+function upd(){const d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?100*d.scrollTop/m:0)+'%';let c='';for(const x of hs){if(x.getBoundingClientRect().top<120)c=x.dataset.t||'';}now.textContent=c;}
+addEventListener('scroll',upd,{passive:true});upd();
+// 用語の小窓。本文に出てくる用語集の語（やさしい版と同じ用語集）に点線を引き、押すと意味を下に出す。
+// 同じ語は、場面ごと（場面の無い章は節ごと）に最初の 1 回。見出し・リンク・ボタン・過去問の一覧・図・表の見出しの中は対象にしない。
+// 太字（その場で教えている語）には点線を引かず、その場面ではもう引かない。教科書の章で教えた語は、小窓に「教えた章」へのリンクが出る。
+(function () {
+  if (!window.YG) return;
+  const A = YG.alias, E = YG.ent;
+  const SK = new Set(YG.skip || []);   // 中に用語を含むが別の語（不動産の中の「動産」など）。先に食わせて、小窓にしない
+  const ks = Object.keys(A).concat([...SK]).sort((a, b) => b.length - a.length);
+  if (!ks.length) return;
+  const re = new RegExp(ks.map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|'), 'g');
+  const NG = 'a,button,summary,.meta,.labs,svg,h1,h2,h3,th,.bamen,.yg,.saki,nav,.stat,.kick,script,style';
+  document.querySelectorAll('.hero,.sheet').forEach(sec => {
+    let seen = new Set();
+    const w = document.createTreeWalker(sec, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
+      acceptNode: n => n.nodeType === 1
+        ? (n.classList.contains('bamen') ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP)   // 場面の区切りだけ拾う
+        : ((n.parentElement && n.parentElement.closest(NG)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT)
+    });
+    const ns = []; while (w.nextNode()) ns.push(w.currentNode);
+    ns.forEach(n => {
+      if (n.nodeType === 1) { seen = new Set(); return; }   // 場面が変わったら、もう一度引く
+      const s = n.nodeValue; let last = 0, f = null, m; re.lastIndex = 0;
+      const futo = n.parentElement.tagName === 'B';
+      while ((m = re.exec(s))) {
+        if (SK.has(m[0])) continue;
+        const id = A[m[0]]; if (seen.has(id)) continue; seen.add(id);
+        if (futo) continue;
+        f = f || document.createDocumentFragment();
+        f.append(s.slice(last, m.index));
+        const b = document.createElement('span'); b.className = 'yg'; b.tabIndex = 0; b.setAttribute('role', 'button'); b.dataset.y = id; b.textContent = m[0];
+        f.append(b); last = m.index + m[0].length;
+      }
+      if (f) { f.append(s.slice(last)); n.replaceWith(f); }
+    });
+  });
+  const p = document.createElement('div'); p.id = 'ygp'; p.hidden = true; p.setAttribute('role', 'dialog'); document.body.append(p);
+  function show(el) {
+    const e = E[el.dataset.y]; if (!e) return;
+    p.textContent = '';
+    const t = document.createElement('b'); t.textContent = e.t;
+    const m = document.createElement('p'); m.textContent = e.m; p.append(t, m);
+    if (e.e) { const x = document.createElement('p'); x.className = 'e'; x.textContent = e.e; p.append(x); }
+    if (e.c) { const a = document.createElement('a'); a.className = 'c'; a.href = e.c; a.textContent = e.ct + ' で学んだ語 ›'; p.append(a); }
+    const c = document.createElement('button'); c.type = 'button'; c.textContent = '閉じる'; c.addEventListener('click', () => { p.hidden = true; }); p.append(c);
+    p.hidden = false;
+  }
+  document.addEventListener('click', ev => {
+    const y = ev.target.closest('.yg'); if (y) { show(y); return; }
+    if (!ev.target.closest('#ygp')) p.hidden = true;
+  });
+  document.addEventListener('keydown', ev => {
+    if (ev.key === 'Escape') p.hidden = true;
+    if (ev.key === 'Enter' && document.activeElement && document.activeElement.classList.contains('yg')) show(document.activeElement);
+  });
+})();
+</script>
+</html>

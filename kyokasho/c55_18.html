@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>23 章 無権代理と相続｜ちょらぼ教科書（お試し）</title>
+<link rel="canonical" href="../kyokasho/c55_18.html">
+<meta name="description" content="土地家屋調査士試験のための民法の教科書（お試し版）。23 章「無権代理と相続」。無権代理人が本人を相続／本人が無権代理人を相続 など">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ちょらぼ">
+<meta property="og:title" content="23 章 無権代理と相続｜ちょらぼ教科書"><meta property="og:url" content="https://cholabo.jp/kyokasho/c55_18.html">
+<meta property="og:image" content="https://cholabo.jp/ogimage.png"><meta property="og:locale" content="ja_JP">
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>/* 教科書の段の見た目（build/kyokasho_kyo.py が各章に埋め込む）。2026-11-20
+   方針: 色は 3 つまで（緑＝決まり、金＝見方、藍＝基本の考え）。枠線と色面を減らし、余白と文字の大きさで区別する。 */
+:root{
+  --paper:#f6f4ef; --sheet:#fff; --ink:#22262b; --sub:#6b7078; --faint:#9a9ea5; --line:#e7e3da;
+  --green:#1d6b57; --green-w:#eef5f1; --gold:#9a6d12; --gold-w:#fbf5e4; --indigo:#434c9c; --indigo-w:#f1f2fa;
+  --maru:#c0392b; --batsu:#2b4bb0;
+  --serif:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
+  --sans:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic UI","Noto Sans JP",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.95;-webkit-font-smoothing:antialiased;font-feature-settings:"palt"}
+a{color:var(--green)}
+main{max-width:700px;margin:0 auto;padding:0 16px 80px}
+
+/* 上の帯: いまの章と、どこまで読んだか */
+.bar{position:sticky;top:0;z-index:10;background:rgba(246,244,239,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:700px;margin:0 auto;padding:10px 16px 9px;display:flex;align-items:baseline;gap:10px;font-size:13px;color:var(--sub)}
+.bar b{font-family:var(--serif);font-size:15px;color:var(--ink);letter-spacing:.04em}
+.bar .now{margin-left:auto;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:55%}
+.bar .prog{height:2px;background:transparent}.bar .prog i{display:block;height:2px;width:0;background:var(--green);transition:width .1s linear}
+
+/* 章の頭 */
+.hero{padding:44px 4px 20px}
+.hero .kick{font-size:12.5px;letter-spacing:.18em;color:var(--green);font-weight:700}
+.hero h1{font-family:var(--serif);font-size:38px;font-weight:700;letter-spacing:.08em;line-height:1.3;margin:6px 0 10px}
+.hero .sub{color:var(--sub);font-size:15px;line-height:1.8;margin:0 0 16px}
+.hero .stat{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--sub);padding-top:14px;border-top:1px solid var(--line)}
+.hero .stat b{font-family:var(--serif);font-size:20px;color:var(--ink);margin-right:3px;font-weight:700}
+.hero .iri{display:block;margin-top:14px;font-size:13px;line-height:1.6;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:12px;padding:8px 14px;background:var(--sheet)}
+.hero .iri:before{content:"先に読む";display:block;font-size:11px;letter-spacing:.12em;color:var(--faint)}
+.hero .iri:after{content:" ›";color:var(--green)}
+
+.sheet{background:var(--sheet);border-radius:18px;padding:26px 24px 24px;margin:18px 0;box-shadow:0 1px 2px rgba(40,35,20,.04),0 8px 24px -12px rgba(40,35,20,.10)}
+.sheet.fig0{padding:18px 24px 14px}
+.figcap{font-size:12.5px;color:var(--sub);text-align:center;line-height:1.7;margin:6px 0 0}
+.fig{display:block;margin:16px auto;max-width:100%;height:auto}
+
+.toc{padding:18px 24px}
+.toc .t{font-size:12px;letter-spacing:.14em;color:var(--faint)}
+.toc ol{list-style:none;margin:6px 0 0;padding:0;counter-reset:t}
+.toc li{counter-increment:t;border-top:1px solid var(--line)}.toc li:first-child{border-top:0}
+.toc a{display:flex;gap:12px;align-items:baseline;padding:9px 0;color:var(--ink);text-decoration:none;font-size:15px}
+.toc a:before{content:counter(t);font-family:var(--serif);font-size:15px;color:var(--green);width:1.2em;text-align:center}
+.toc a .n{margin-left:auto;font-size:12px;color:var(--faint)}
+
+/* 節 */
+.sheet h2{font-family:var(--serif);font-size:23px;font-weight:700;letter-spacing:.05em;line-height:1.5;margin:0 0 14px;display:flex;gap:12px;align-items:center}
+.sheet h2 .num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;font-family:var(--sans);font-size:14px;font-weight:700;display:grid;place-items:center;letter-spacing:0}
+.sheet.yomi h2 .num{background:var(--faint)}
+.sheet.yomi h2:after{content:"読みもの";font-family:var(--sans);font-size:11px;font-weight:400;color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:0 9px;letter-spacing:.08em}
+.sheet h3{font-size:15px;margin:22px 0 4px;color:var(--sub)}
+p{margin:14px 0}
+.koe,.hook{margin:18px 0 10px}
+
+/* 決まりの文 */
+.rule{position:relative;margin:16px 0 8px;padding:14px 16px 9px 20px;background:var(--green-w);border-radius:12px;font-weight:600;font-size:16.5px;line-height:1.85}
+.rule:before{content:"";position:absolute;left:8px;top:16px;bottom:14px;width:3px;border-radius:2px;background:var(--green)}
+.rule .meta{display:block;margin-top:5px;font-size:11.5px;font-weight:400;color:var(--faint);line-height:1.6}
+.rule .meta a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+.rule .meta summary{cursor:pointer;list-style:none}.rule .meta summary::-webkit-details-marker{display:none}
+.rule .meta .kq{color:var(--green);font-weight:600;white-space:nowrap;margin-left:2px}
+.rule .meta .kq:after{content:" ▾"}.rule .meta[open] .kq:after{content:" ▴"}
+.rule .meta ul{list-style:none;margin:8px 0 6px;padding:10px 12px;background:#fff;border-radius:10px;font-size:13px;color:#4a4f57;line-height:1.75}
+.rule .meta li{margin:0 0 10px}.rule .meta li:last-child{margin:0}
+.rule .meta .lab{font-weight:700;color:var(--green);text-decoration:none}
+.rule .meta .ans{font-weight:700;margin-left:4px}.rule .meta .o{color:var(--maru)}.rule .meta .x{color:var(--batsu)}
+.ctx{color:var(--faint)}
+
+/* 理由 */
+.why2{margin:6px 0 12px 20px;font-size:14.5px;color:#4a4f57;line-height:1.85}
+.why2 b,.why2 summary{font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--green);margin-right:8px}
+.why2.tatamu{margin-top:0}.why2.tatamu summary{cursor:pointer;list-style:none;display:inline-block;color:var(--faint);font-weight:400;letter-spacing:.06em}
+.why2.tatamu summary::-webkit-details-marker{display:none}
+.why2.tatamu summary:after{content:" ▾"}.why2.tatamu[open] summary:after{content:" ▴"}
+.why2.tatamu[open] summary{display:block;color:var(--green);font-weight:700;letter-spacing:.12em}
+
+/* 出題・あとでつながる */
+.deru,.ato{margin:12px 0;padding:10px 0 0;border-top:1px dashed var(--line);font-size:13.5px;color:#4a4f57;line-height:1.8}
+.deru b,.ato b{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;margin-right:8px;color:var(--green)}
+.ato b{color:var(--sub)}
+.deru .labs{display:block;font-size:11.5px;color:var(--faint);margin-top:2px}.deru .labs a{color:var(--faint);text-underline-offset:3px}
+
+/* 見方・基本の考え */
+.back,.kangae{margin:16px 0;padding:12px 16px;border-radius:12px;font-size:14.5px;line-height:1.85}
+.back{background:var(--gold-w)}.back a{color:var(--gold);font-weight:700;text-decoration:none;font-size:14.5px}
+.kangae{background:var(--indigo-w)}.kangae b{color:var(--indigo)}.kangae a{font-size:12px;color:var(--indigo);margin-left:6px;text-decoration:none;white-space:nowrap}
+
+/* 確かめ */
+.q{margin:20px 0 6px;padding:16px 18px 14px;border:1.5px solid var(--line);border-radius:16px;background:#fdfcfa}
+.q>b{display:inline-block;font-size:11px;letter-spacing:.14em;color:#fff;background:var(--ink);border-radius:999px;padding:1px 11px;margin-bottom:6px;font-weight:700}
+.q br:first-of-type{display:none}
+.q .btns{display:flex;gap:10px;margin-top:10px}
+.q button{flex:1;height:46px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font-size:20px;font-family:var(--sans);color:var(--ink);cursor:pointer;transition:background .15s,border-color .15s}
+.q button:hover{border-color:#bbb}
+.q.done button.ok{background:#e4f3ea;border-color:#7dbf9c;font-weight:700}
+.q.done button.ng{background:#fbe3e1;border-color:#e3a39c}
+.chu{display:block;color:#9a6d12;font-size:12.5px;line-height:1.7;margin-top:2px}
+.kakomon .q{margin:14px 0 4px}.kakomon .q>b{background:var(--green)}
+.q .kr{display:block;margin:6px 0 4px;padding-left:10px;border-left:3px solid var(--line);color:var(--ink)}.q a.ap{font-size:12.5px;color:var(--green);text-decoration:none;font-weight:700}
+.q .ans{display:none;margin-top:10px;font-size:14px;line-height:1.8;color:#4a4f57}.q.done .ans{display:block}
+
+/* まとめ・表 */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.7;margin:10px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}
+thead th,tr:first-child th{font-size:12px;color:var(--sub);font-weight:700;letter-spacing:.06em;border-bottom:1.5px solid var(--ink)}
+tr:not(:first-child) th:first-child{color:var(--sub);font-weight:600;white-space:nowrap}
+table{table-layout:auto;word-break:break-all;overflow-wrap:anywhere}
+.matome h2 .num{background:var(--ink)}
+.shiten{margin:6px 0 18px;padding:14px 16px 8px;border-radius:12px;background:var(--green-w)}
+.shiten h3{margin:0 0 6px;font-size:12px;color:var(--green);letter-spacing:.08em}
+.shiten ol{margin:0;padding-left:1.3em}.shiten li{margin:0 0 10px;font-size:14.5px;line-height:1.85}
+.shiten li b{display:block}
+/* 過去問に出ていない決まり（11/24 夜）: 最初の畳んだ版の見た目で、畳まない。灰色の小さな札に、決まりの文を箇条で */
+.hoka{margin:22px 0 4px;padding:12px 16px 8px;border-radius:12px;background:var(--paper)}
+.hoka .hoka-t{font-size:14px;font-weight:700;color:var(--sub)}
+.hoka p{font-size:13px;color:var(--sub);line-height:1.8;margin:6px 0 8px}
+.hoka ul{margin:0;padding-left:1.2em}.hoka li{font-size:14px;line-height:1.85;margin:0 0 8px}
+.hoka li .src{font-size:11.5px;color:var(--faint);white-space:nowrap}.hoka li .src a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+
+.foot{display:flex;justify-content:space-between;gap:12px;margin:26px 0 10px;font-size:14px}
+.foot a,.foot span{flex:1;padding:14px 16px;border-radius:14px;background:var(--sheet);text-decoration:none;color:var(--ink);box-shadow:0 1px 2px rgba(40,35,20,.04)}
+.foot small{display:block;font-size:11px;color:var(--faint);letter-spacing:.1em}
+.foot .next{text-align:right}.foot span{color:var(--faint)}
+.note{font-size:12px;color:var(--faint);line-height:1.8;margin:18px 4px}
+small{color:var(--sub)}
+
+@media (max-width:480px){
+  body{font-size:15.5px}.hero{padding-top:30px}.hero h1{font-size:31px}
+  .sheet{padding:22px 18px 20px;border-radius:16px}.sheet h2{font-size:20.5px}
+  .rule{font-size:16px}
+}
+.rule.saikei{background:#f6f5f1}.rule.saikei:before{background:var(--faint)}.rule .meta .sk{color:var(--sub)}
+.kj{display:flex;gap:10px;flex-wrap:wrap}.kj a{font-size:13.5px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 14px;color:var(--green);background:#fff}
+.sheet h3{font-size:13px;letter-spacing:.1em;color:var(--sub);margin:26px 0 2px;padding-top:14px;border-top:1px solid var(--line)}
+.saki{font-size:12px;color:var(--sub);margin:-2px 0 10px 20px}.saki:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-right:6px;vertical-align:1px}
+td.grp{font-size:12.5px;font-weight:700;color:var(--green);letter-spacing:.04em;padding-top:16px;border-bottom:1px solid var(--green)}
+table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:38%}
+/* スマホ幅の表（11/22 管理人「スマホだとやたら縦長になる」）: 行の見出しを折り返し、列の幅を決める。札の余白にはみ出して幅をかせぐ。列の数の class（c2〜c5）は build が付ける */
+@media (max-width:520px){
+  table{table-layout:fixed;font-size:13px;line-height:1.6;width:calc(100% + 20px);margin:10px -10px;word-break:normal;line-break:strict}
+  th,td{padding:8px 5px}
+  thead th,tr:first-child th{font-size:11.5px;letter-spacing:0}
+  tr:not(:first-child) th:first-child,table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:auto}
+  table.c2 tr:first-child>:first-child{width:30%}
+  table.c2.sakai tr:first-child>:first-child{width:38%}
+  table.c3 tr:first-child>:first-child{width:23%}
+  table.c4 tr:first-child>:first-child{width:25%}
+  table.c5 tr:first-child>:first-child{width:22%}
+  table.c3,table.c4,table.c5{font-size:12.5px}
+}
+
+/* 用語の小窓 */
+.yg{border-bottom:1px dotted currentColor;cursor:help}
+.yg:focus-visible{outline:2px solid #6b8e4e;outline-offset:2px;border-radius:3px}
+#ygp{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;width:min(560px,calc(100% - 24px));max-height:60vh;overflow:auto;background:#fffdf6;color:#222;border:1px solid #cfc7b0;border-radius:14px;padding:14px 16px 12px;box-shadow:0 10px 34px rgba(0,0,0,.2);z-index:60;font-size:14px;line-height:1.75}
+#ygp[hidden]{display:none}
+#ygp b{display:block;font-size:15px;margin-bottom:4px}
+#ygp p{margin:0 0 6px}
+#ygp p.e{color:#555;font-size:13px}
+#ygp a.c{display:block;margin:2px 0 0;font-size:13px;color:#1d6b57;text-decoration:none;font-weight:700}
+#ygp button{display:block;margin:6px 0 0 auto;border:1px solid #cfc7b0;background:#fff;border-radius:8px;padding:4px 12px;font:inherit;font-size:13px;cursor:pointer}
+
+/* ことばの箱（まぎらわしい語を並べて説明する） */
+dl.kotoba{margin:18px 0;padding:12px 16px 6px;background:#f7f5ee;border:1px solid #e3ddc9;border-radius:12px}
+dl.kotoba .kt{font-size:12px;letter-spacing:.12em;color:#7a6f52;margin-bottom:6px}
+dl.kotoba dt{font-weight:700;margin-top:8px}
+dl.kotoba dd{margin:2px 0 8px;line-height:1.8}
+
+/* 話の場面 */
+.bamen{margin:34px 0 12px;padding-top:18px;border-top:1px solid #e6e1d2;font-family:"Shippori Mincho",serif;font-weight:700;font-size:19px;line-height:1.5}
+.bamen > span:first-child{display:block;font-family:"Zen Kaku Gothic New",sans-serif;font-size:12px;font-weight:500;letter-spacing:.14em;color:#8a7a4f;margin-bottom:2px}
+h2 + .bamen{border-top:0;padding-top:0;margin-top:14px}
+p.ketsu{margin:14px 0;padding:10px 14px;border-left:4px solid #c9a44a;background:#fbf7ea;border-radius:0 10px 10px 0;font-weight:500}
+.sheet > .bamen:first-child{border-top:0;padding-top:0;margin-top:4px}
+/* 11/26 過去問の無い単元のまとめ: 区切りは場面と同じ、札は欄と同じ見た目（場面の中なので、上の余白だけ詰める） */
+.hoka.fuda{margin:14px 0 4px}
+.bamen.tangen > span:first-child{color:var(--sub)}
+/* 11/27 見本: 2 周目に回す所（過去問に出ていない単元のまとめ・章末の欄）を、題だけ出して折りたたむ */
+details.tatamu{margin:26px 0 10px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper)}
+details.tatamu > summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:10px;padding:12px 14px;font-size:15px;line-height:1.5}
+details.tatamu > summary::-webkit-details-marker{display:none}
+details.tatamu > summary:after{content:"開く";margin-left:auto;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu[open] > summary:after{content:"閉じる"}
+details.tatamu > summary .nishu{flex:none;font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff}
+details.tatamu > summary b{font-family:"Shippori Mincho",serif;font-size:16px}
+details.tatamu > summary em{font-style:normal;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu .tatamu-in{padding:0 14px 12px}
+details.tatamu .tatamu-in > p.koe:first-child{margin-top:4px}
+details.tatamu .hoka.fuda{background:#fff}
+.toc a .n{margin-left:auto}
+details.tatamu.ko{margin:14px 0 4px}
+details.tatamu.ko > summary b{font-family:inherit;font-size:14px;font-weight:700;color:var(--sub)}
+.nishu-note{margin:14px 0 0;padding:10px 14px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper);font-size:14px;line-height:1.8;color:var(--sub)}
+.nishu-note .nishu{font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff;margin-right:8px;white-space:nowrap}
+.sheet.matome > details.tatamu{margin:0}
+</style>
+<div class="bar"><div class="in"><a href="/" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">調査士</a><a href="./" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">目次</a><span>民法</span><b>無権代理と相続</b><span class="now"></span></div><div class="prog"><i></i></div></div>
+<main>
+<header class="hero">  <script async src="https://www.googletagmanager.com/gtag/js?id=G-C34PHRSJN4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag("js", new Date());
+    gtag("config", "G-C34PHRSJN4");
+  </script>
+<div class="kick">教科書　民法</div><h1>無権代理と相続</h1>
+<p class="sub">無権代理人と本人の一方が亡くなり、もう一方が相続すると、追認するかどうかを決める人と、契約をした人が同じになります。だれがだれを相続したかで、結論が分かれます。</p>
+<div class="stat"><span><b>6</b>決まり</span><span><b>5</b>過去問の肢</span><span><b>6</b>確かめ</span></div>
+</header>
+<nav class="sheet toc"><div class="t">この章の流れ</div><ol><li><a href="#b1">無権代理人が本人を単独で相続</a></li><li><a href="#b2">無権代理人が本人を共同相続</a></li><li><a href="#b3">本人の追認拒絶の後の相続</a></li><li><a href="#b4">本人が無権代理人を相続</a></li><li><a href="#b5">本人が相続した損害賠償の責任</a></li><li><a href="#b6">無権代理人を相続した後に本人を相続</a></li><li><a href="#kakomon">この章の過去問を解く<span class="n">5 肢</span></a></li></ol></nav>
+<section class="sheet" id="s1">
+<div class="bamen" id="b1"><span>場面 1</span>無権代理人が本人を単独で相続</div><svg class="fig" viewBox="0 0 320 311" width="320" role="img" aria-label="無権代理人の次郎さんが太郎さんの土地を無断で売り、そのあと本人の太郎さんを一人で相続した" data-ketsu="次郎さん→鈴木さん｜✕｜追認を拒絶できない" data-obi="次郎さんは、追認を拒絶できない"><path d="M52.0,210.0 Q160.0,260.2 261.7,213.0" fill="none" stroke="#22262b" stroke-width="3"/><path d="M268.0,210.0 L260.3,219.6 L255.7,209.7 z" fill="#22262b"/><circle cx="160.0" cy="235.1" r="10" fill="#c0392b"/><path d="M155.8,230.9 l8.4,8.4 M164.2,230.9 l-8.4,8.4" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><text x="160.0" y="258.1" font-size="11.5" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">追認を拒絶できない</text><line x1="73.0" y1="156.0" x2="239.0" y2="156.0" stroke="#c0392b" stroke-width="2" stroke-dasharray="5 4"/><path d="M246.0,156.0 L236.0,161.0 L236.0,151.0 z" fill="#c0392b"/><line x1="52.0" y1="81.0" x2="52.0" y2="124.0" stroke="#22262b" stroke-width="5.5"/><line x1="52.0" y1="81.0" x2="52.0" y2="124.0" stroke="#fff" stroke-width="2.3"/><path d="M52.0,131.0 L46.5,120.0 L57.5,120.0 z" fill="#22262b"/><g fill="#f1ead8" stroke="#333" stroke-width="1.3"><circle cx="52.0" cy="15" r="8.5"/><path d="M37.0,42 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="52.0" y="60.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">太郎さん</text><text x="52.0" y="75.0" font-size="10.5" text-anchor="middle" fill="#6b7078">本人</text><g fill="#f6dcc8" stroke="#333" stroke-width="1.3"><circle cx="52.0" cy="143" r="8.5"/><path d="M37.0,170 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="52.0" y="188.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">次郎さん</text><text x="52.0" y="203.0" font-size="10.5" text-anchor="middle" fill="#6b7078">無権代理人</text><g fill="#e6efd8" stroke="#333" stroke-width="1.3"><circle cx="268.0" cy="143" r="8.5"/><path d="M253.0,170 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="268.0" y="188.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">鈴木さん</text><text x="268.0" y="203.0" font-size="10.5" text-anchor="middle" fill="#6b7078">相手方</text><text x="159.5" y="143.0" font-size="11" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#c0392b">① 無断で売る</text><text x="63.0" y="110.0" font-size="11.5" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">② 一人で相続</text><rect x="6" y="275" width="308" height="30" rx="8" fill="#f6f4ef"/><text x="16.0" y="294.6" font-size="10.5" font-weight="700" fill="#6b7078">結論</text><text x="179.0" y="295.1" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">次郎さんは、追認を拒絶できない</text></svg><p class="koe">太郎さんには、長男の次郎さんと、次男の三郎さんがいます。妻は、すでに亡くなっています。次郎さんは、太郎さんから何も頼まれていないのに、太郎さんの代理人だと言って、太郎さんの土地を鈴木さんに 1,000 万円で売り、代金を受け取りました。鈴木さんは、次郎さんに代理権が無いことを知らず、知らないことに過失もありませんでした。</p><p class="koe">鈴木さんが太郎さんに土地を引き渡すよう求めているうちに、太郎さんが亡くなりました。相続人が、はじめから相続人にならなかったことにすると選ぶことを、<b>相続放棄</b>と呼びます。三郎さんは相続放棄をし、次郎さんが一人で太郎さんを相続しました。</p><p class="koe">次郎さんは、太郎さんの立場も引き継いだので、本人として追認を拒絶して、引渡しを断れるでしょうか。</p><p class="ketsu">断れません。無権代理人が本人を一人で相続したときは、本人が自分で契約をしたのと同じ立場に立ちます。次郎さんは、追認を拒絶できません。</p><p class="koe">次の決まりの「地位」や、確かめの「資格」は、立場のことです。</p><div class="rule" id="minpo-sozoku-mukendairi-tandoku">無権代理人が本人を単独で相続したときは、本人が自ら法律行為をしたのと同様の地位に立ち、追認を拒絶することができない。<details class="meta"><summary><a href="../jobun/minpo113.html" target="_blank" rel="noopener" title="民法113条1項">民法113条1項</a>・<span title="最判昭40.6.18">最判昭40.6.18</span>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="../quiz.html?start=H22-1-エ&mode=year" target="_blank" rel="noopener">H22-1-エ</a>　<span class="ctx">Aは、BからB所有の甲不動産を売却する代理権を与えられていないにもかかわらず、その事情について善意無過失のCとの間で、Bの代理人として甲不動産を1,000万円で売却する旨の売買契約を締結し、Cから売却代金1,000万円を受け取った事例に関する。</span> CがBに対し甲不動産の引渡しを求めたところ、Bが死亡してその地位をAが単独で相続した場合には、AはCから当該売買契約に基づく甲不動産の引渡請求をされたときは、無権代理行為の追認を拒絶してCの請求を拒むことができない。 <span class="ans o">◯</span></li></ul></details></div><div class="back"><b>どちらの責任が大きいか</b>：土地を売ると言って代金を受け取ったのは、次郎さん自身です。相続したとたんに「本人としては認めない」と言えるとすると、自分で売った次郎さんの都合で、何も落ち度の無い鈴木さんが、土地を受け取れなくなります。</div><div class="q"><b>確かめ</b><div>無権代理人が本人を単独で相続した場合には、無権代理人は、本人の資格で追認を拒絶して、相手方からの引渡しの請求を拒むことができる。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。無権代理人が本人を一人で相続すると、本人が自分で法律行為をしたのと同じ立場に立ちます。追認を拒絶することはできません。</div></div><div class="bamen" id="b2"><span>場面 2</span>無権代理人が本人を共同相続</div><svg class="fig" viewBox="0 0 320 322" width="320" role="img" aria-label="無権代理人の次郎さんが、三郎さんと一緒に本人の太郎さんを相続した" data-ketsu="次郎さん→鈴木さん｜○｜追認を拒絶できる" data-obi="三郎さんが追認しない限り、次郎さんも追認を拒絶できる"><path d="M160.0,210.0 Q214.0,245.1 262.1,213.8" fill="none" stroke="#22262b" stroke-width="3"/><path d="M268.0,210.0 L261.8,220.6 L255.8,211.4 z" fill="#22262b"/><circle cx="214.0" cy="227.6" r="10" fill="#1d6b57"/><circle cx="214.0" cy="227.6" r="4.6" fill="none" stroke="#fff" stroke-width="2.2"/><text x="214.0" y="250.6" font-size="11.5" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">追認を拒絶できる</text><line x1="181.0" y1="156.0" x2="239.0" y2="156.0" stroke="#c0392b" stroke-width="2" stroke-dasharray="5 4"/><path d="M246.0,156.0 L236.0,161.0 L236.0,151.0 z" fill="#c0392b"/><line x1="78.0" y1="84.0" x2="74.5" y2="131.0" stroke="#22262b" stroke-width="5.5"/><line x1="78.0" y1="84.0" x2="74.5" y2="131.0" stroke="#fff" stroke-width="2.3"/><path d="M74.0,138.0 L69.3,126.6 L80.3,127.4 z" fill="#22262b"/><line x1="134.0" y1="84.0" x2="137.5" y2="131.0" stroke="#22262b" stroke-width="5.5"/><line x1="134.0" y1="84.0" x2="137.5" y2="131.0" stroke="#fff" stroke-width="2.3"/><path d="M138.0,138.0 L131.7,127.4 L142.7,126.6 z" fill="#22262b"/><g fill="#f1ead8" stroke="#333" stroke-width="1.3"><circle cx="106.0" cy="15" r="8.5"/><path d="M91.0,42 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="106.0" y="60.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">太郎さん</text><text x="106.0" y="75.0" font-size="10.5" text-anchor="middle" fill="#6b7078">本人</text><g fill="#e6efd8" stroke="#333" stroke-width="1.3"><circle cx="52.0" cy="143" r="8.5"/><path d="M37.0,170 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="52.0" y="188.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">三郎さん</text><text x="52.0" y="203.0" font-size="10.5" text-anchor="middle" fill="#6b7078">相続人</text><g fill="#f6dcc8" stroke="#333" stroke-width="1.3"><circle cx="160.0" cy="143" r="8.5"/><path d="M145.0,170 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="160.0" y="188.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">次郎さん</text><text x="160.0" y="203.0" font-size="10.5" text-anchor="middle" fill="#6b7078">無権代理人</text><g fill="#e6efd8" stroke="#333" stroke-width="1.3"><circle cx="268.0" cy="143" r="8.5"/><path d="M253.0,170 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="268.0" y="188.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">鈴木さん</text><text x="268.0" y="203.0" font-size="10.5" text-anchor="middle" fill="#6b7078">相手方</text><text x="213.5" y="143.0" font-size="11" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#c0392b">① 無断で売る</text><text x="65.0" y="115.0" font-size="11.5" text-anchor="end" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">② 相続</text><text x="125.0" y="115.0" font-size="11.5" text-anchor="end" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">② 相続</text><rect x="6" y="268" width="308" height="48" rx="8" fill="#f6f4ef"/><text x="16.0" y="287.1" font-size="10.5" font-weight="700" fill="#6b7078">結論</text><text x="179.0" y="287.6" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">三郎さんが追認しない限り、</text><text x="179.0" y="305.6" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">次郎さんも追認を拒絶できる</text></svg><p class="koe">太郎さんの長男の次郎さんは、代理権が無いのに、太郎さんの代理人だと言って、太郎さんの土地を鈴木さんに 1,000 万円で売り、代金を受け取りました。鈴木さんは、代理権が無いことを、過失なく知りませんでした。ここまでは、場面 1 と同じです。</p><p class="koe">鈴木さんが太郎さんに土地を引き渡すよう求めているうちに、太郎さんが亡くなりました。太郎さんの妻はすでに亡くなっていて、長男の次郎さんと次男の三郎さんの二人が、太郎さんを相続しました。三郎さんは、次郎さんのした契約を追認していません。</p><p class="koe">次郎さんは、三郎さんと一緒に追認を拒絶して、引渡しを断れるでしょうか。</p><p class="ketsu">断れます。追認は、次郎さんと三郎さんの全員でしなければ、効力を生じません。三郎さんが追認しない限り、次郎さんも、三郎さんと一緒に追認を拒絶して、引渡しを断ることができます。</p><p class="koe">相続人が二人以上いて、一緒に相続することを<b>共同相続</b>と呼びます。共同相続では、相続人は、それぞれの取り分（相続分）の割合で、亡くなった人の権利と義務を引き継ぎます。</p><p class="koe">追認をする権利は、相続人の一人ひとりに分けられるものではなく、相続人全員にまとめて属します。だから、次郎さんの取り分（相続分）だけが有効になる、ということもありません。</p><div class="rule" id="minpo-sozoku-mukendairi-kyodo">無権代理人が他の相続人と共同相続した場合、追認は全員でしなければ効力を生じない。<details class="meta"><summary><a href="../jobun/minpo113.html" target="_blank" rel="noopener" title="民法113条1項">民法113条1項</a>・<span title="最判平5.1.21">最判平5.1.21</span>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="../quiz.html?start=H22-1-ウ&mode=year" target="_blank" rel="noopener">H22-1-ウ</a>　<span class="ctx">Aは、BからB所有の甲不動産を売却する代理権を与えられていないにもかかわらず、その事情について善意無過失のCとの間で、Bの代理人として甲不動産を1,000万円で売却する旨の売買契約を締結し、Cから売却代金1,000万円を受け取った事例に関する。</span> CがBに対し甲不動産の引渡しを求めたところ、Bが死亡してその地位をAが他の相続人とともに共同で相続した場合には、Aは、Cから当該売買契約に基づく甲不動産の引渡請求をされたときは、他の相続人とともに無権代理行為の追認を拒絶してCの請求を拒むことができる。 <span class="ans o">◯</span></li></ul></details></div><div class="q"><b>確かめ</b><div>母の代理人だと偽って母の土地を売った長女が、弟と二人で母を相続した。弟が追認しない限り、長女も、買主への土地の引渡しを断ることができる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。追認は、相続人全員でしなければ効力を生じません。弟が追認しない限り、長女も、弟と一緒に追認を拒絶して、引渡しを断れます。</div></div><div class="bamen" id="b3"><span>場面 3</span>本人の追認拒絶の後の相続</div><svg class="fig" viewBox="0 0 320 350" width="320" role="img" aria-label="本人の太郎さんが追認を拒絶したあとで、次郎さんが太郎さんを一人で相続した" data-ketsu="次郎さん→鈴木さん｜○｜追認拒絶の効果を主張できる" data-obi="次郎さんは、太郎さんの追認拒絶の効果を主張できる"><path d="M52.0,210.0 Q160.0,260.2 261.7,213.0" fill="none" stroke="#22262b" stroke-width="3"/><path d="M268.0,210.0 L260.3,219.6 L255.7,209.7 z" fill="#22262b"/><circle cx="160.0" cy="235.1" r="10" fill="#1d6b57"/><circle cx="160.0" cy="235.1" r="4.6" fill="none" stroke="#fff" stroke-width="2.2"/><text x="160.0" y="258.1" font-size="11.5" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">追認拒絶の効果を主張できる</text><line x1="73.0" y1="156.0" x2="239.0" y2="156.0" stroke="#c0392b" stroke-width="2" stroke-dasharray="5 4"/><path d="M246.0,156.0 L236.0,161.0 L236.0,151.0 z" fill="#c0392b"/><line x1="52.0" y1="81.0" x2="52.0" y2="124.0" stroke="#22262b" stroke-width="5.5"/><line x1="52.0" y1="81.0" x2="52.0" y2="124.0" stroke="#fff" stroke-width="2.3"/><path d="M52.0,131.0 L46.5,120.0 L57.5,120.0 z" fill="#22262b"/><g fill="#f1ead8" stroke="#333" stroke-width="1.3"><circle cx="52.0" cy="15" r="8.5"/><path d="M37.0,42 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="52.0" y="60.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">太郎さん</text><text x="52.0" y="75.0" font-size="10.5" text-anchor="middle" fill="#6b7078">本人</text><g fill="#f6dcc8" stroke="#333" stroke-width="1.3"><circle cx="52.0" cy="143" r="8.5"/><path d="M37.0,170 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="52.0" y="188.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">次郎さん</text><text x="52.0" y="203.0" font-size="10.5" text-anchor="middle" fill="#6b7078">無権代理人</text><g fill="#e6efd8" stroke="#333" stroke-width="1.3"><circle cx="268.0" cy="143" r="8.5"/><path d="M253.0,170 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="268.0" y="188.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">鈴木さん</text><text x="268.0" y="203.0" font-size="10.5" text-anchor="middle" fill="#6b7078">相手方</text><text x="159.5" y="143.0" font-size="11" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#c0392b">① 無断で売る</text><text x="63.0" y="110.0" font-size="11.5" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">② 一人で相続</text><text x="160.0" y="288.1" font-size="11" text-anchor="middle" font-weight="700" fill="#c0392b">相続の前に、太郎さんが鈴木さんに追認を拒絶していた</text><rect x="6" y="296" width="308" height="48" rx="8" fill="#f6f4ef"/><text x="16.0" y="315.6" font-size="10.5" font-weight="700" fill="#6b7078">結論</text><text x="179.0" y="316.1" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">次郎さんは、太郎さんの</text><text x="179.0" y="334.1" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">追認拒絶の効果を主張できる</text></svg><p class="koe">太郎さんの長男の次郎さんは、代理権が無いのに、太郎さんの代理人だと言って、太郎さんの土地を鈴木さんに 1,000 万円で売り、代金を受け取りました。鈴木さんは、代理権が無いことを、過失なく知りませんでした。ここまでは、場面 1 と同じです。</p><p class="koe">鈴木さんが土地を引き渡すよう求めたところ、太郎さんは、鈴木さんに「次郎のした契約は認めません」と、追認を拒絶しました。そのあとで太郎さんが亡くなり、次男の三郎さんは相続放棄をして、次郎さんが一人で太郎さんを相続しました。次郎さんは、太郎さんがした追認拒絶を持ち出して、引渡しを断れるでしょうか。</p><p class="ketsu">断れます。次郎さんは、太郎さんがした追認拒絶の効果を主張して、引渡しを断ることができます。契約が太郎さんに効力を生じないことは、追認拒絶の時に確定しているからです。</p><p class="koe">ここが、場面 1 との分かれ目です。場面 1 では、太郎さんは、追認するかどうかを決めないまま亡くなりました。契約がどうなるかはまだ決まっておらず、自分で売った次郎さんが、本人として「認めない」と選ぶことはできませんでした。</p><p class="koe">この場面では、太郎さんが生きているうちに追認を拒絶したので、契約の効果が太郎さんに及ばないことが、その時に決まりました。あとで次郎さんが相続しても、決まったことは、ひっくり返りません。</p><p class="koe">次郎さんが太郎さんの追認拒絶を持ち出すことは、それだけで信義則に反するとはいえない、とされています。信義則は、相手の信頼を裏切らないように行動しなさい、という決まりです。次郎さんは、太郎さんの追認拒絶で決まったことを持ち出しているだけなので、それだけでは信義則に反しない、ということです。</p><div class="rule" id="minpo-sosoku-tsuinin-kyozetsu-113-1">本人が無権代理行為の追認を拒絶した後に無権代理人が本人を相続しても、無権代理行為は有効にならず、無権代理人は本人がした追認拒絶の効果を主張することができる。<details class="meta"><summary><a href="../jobun/minpo113.html" target="_blank" rel="noopener" title="民法113条1項">民法113条1項</a>・<span title="最判平10.7.17">最判平10.7.17</span>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="../quiz.html?start=H22-1-イ&mode=year" target="_blank" rel="noopener">H22-1-イ</a>　<span class="ctx">Aは、BからB所有の甲不動産を売却する代理権を与えられていないにもかかわらず、その事情について善意無過失のCとの間で、Bの代理人として甲不動産を1,000万円で売却する旨の売買契約を締結し、Cから売却代金1,000万円を受け取った事例に関する。</span> CがBに対し甲不動産の引渡しを求めたところ、BがAの無権代理行為の追認を拒絶した後Bが死亡してその地位をAが単独で相続した場合には、Aは、Cから当該売買契約に基づく甲不動産の引渡請求をされても、Bの上記追認拒絶の効果を主張してCの請求を拒むことができない。 <span class="ans x">✕</span></li></ul></details></div><div class="q"><b>確かめ</b><div>父が、長男の無権代理行為の追認を拒絶してから亡くなり、長男が一人で父を相続した。長男は、父の追認拒絶を持ち出して、土地の引渡しを断ることができる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。契約が父に効力を生じないことは、追認拒絶の時に確定しています。長男があとで相続しても、ひっくり返りません。</div></div><div class="bamen" id="b4"><span>場面 4</span>本人が無権代理人を相続</div><svg class="fig" viewBox="0 0 320 254" width="320" role="img" aria-label="無権代理人の次郎さんが先に亡くなり、本人の太郎さんが次郎さんを相続した" data-ketsu="太郎さん→鈴木さん｜○｜追認を拒絶できる" data-obi="太郎さんは、追認を拒絶できる"><line x1="80.0" y1="84.0" x2="239.3" y2="135.8" stroke="#22262b" stroke-width="3"/><path d="M246.0,138.0 L233.8,139.8 L237.2,129.4 z" fill="#22262b"/><circle cx="163.0" cy="111.0" r="10" fill="#1d6b57"/><circle cx="163.0" cy="111.0" r="4.6" fill="none" stroke="#fff" stroke-width="2.2"/><text x="178.0" y="115.0" font-size="11.5" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">追認を拒絶できる</text><line x1="73.0" y1="156.0" x2="239.0" y2="156.0" stroke="#c0392b" stroke-width="2" stroke-dasharray="5 4"/><path d="M246.0,156.0 L236.0,161.0 L236.0,151.0 z" fill="#c0392b"/><line x1="52.0" y1="131.0" x2="52.0" y2="88.0" stroke="#22262b" stroke-width="5.5"/><line x1="52.0" y1="131.0" x2="52.0" y2="88.0" stroke="#fff" stroke-width="2.3"/><path d="M52.0,81.0 L57.5,92.0 L46.5,92.0 z" fill="#22262b"/><g fill="#f1ead8" stroke="#333" stroke-width="1.3"><circle cx="52.0" cy="15" r="8.5"/><path d="M37.0,42 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="52.0" y="60.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">太郎さん</text><text x="52.0" y="75.0" font-size="10.5" text-anchor="middle" fill="#6b7078">本人</text><g fill="#f6dcc8" stroke="#333" stroke-width="1.3"><circle cx="52.0" cy="143" r="8.5"/><path d="M37.0,170 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="52.0" y="188.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">次郎さん</text><text x="52.0" y="203.0" font-size="10.5" text-anchor="middle" fill="#6b7078">無権代理人</text><g fill="#e6efd8" stroke="#333" stroke-width="1.3"><circle cx="268.0" cy="143" r="8.5"/><path d="M253.0,170 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="268.0" y="188.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">鈴木さん</text><text x="268.0" y="203.0" font-size="10.5" text-anchor="middle" fill="#6b7078">相手方</text><text x="159.5" y="143.0" font-size="11" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#c0392b">① 無断で売る</text><text x="63.0" y="110.0" font-size="11.5" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">② 相続</text><rect x="6" y="218" width="308" height="30" rx="8" fill="#f6f4ef"/><text x="16.0" y="237.5" font-size="10.5" font-weight="700" fill="#6b7078">結論</text><text x="179.0" y="238.0" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">太郎さんは、追認を拒絶できる</text></svg><p class="koe">太郎さんの長男の次郎さんは、代理権が無いのに、太郎さんの代理人だと言って、太郎さんの土地を鈴木さんに 1,000 万円で売り、代金を受け取りました。鈴木さんは、代理権が無いことを、過失なく知りませんでした。ここまでは、場面 1 と同じです。</p><p class="koe">そのあとで、無権代理人の次郎さんが先に亡くなりました。次郎さんには妻も子もなく、母も亡くなっていたので、相続人は、父の太郎さん一人でした。太郎さんは、本人として、次郎さんのした契約の追認を拒絶できるでしょうか。</p><p class="ketsu">拒絶できます。契約は、太郎さんが次郎さんを相続したことによって、当然に有効になるわけではありません。</p><p class="koe">太郎さんは、何も知らないうちに、自分の土地を売られた立場です。息子を相続したからといって、土地を手放させられるのでは、太郎さんにとって厳しすぎます。本人が追認を拒絶しても、信義に反しません。</p><div class="rule" id="mh-sosoku-honnin-ga-mukendairinin-sozoku">本人が無権代理人を相続した場合は、本人が被相続人の無権代理行為の追認を拒絶しても信義に反しないから、無権代理行為は相続によって当然に有効となるものではない。<div class="meta"><a href="../jobun/minpo113.html" target="_blank" rel="noopener" title="民法113条1項">民法113条1項</a>・<span title="最判昭37.4.20">最判昭37.4.20</span></div></div><div class="q"><b>確かめ</b><div>息子が、父の代理人だと偽って父の土地を売った。そのあと息子が亡くなり、父が一人で息子を相続した。この相続によって、土地の売買は当然に有効になる。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。本人が無権代理人を相続しても、本人が追認を拒絶することは信義に反しません。売買は、当然には有効になりません。</div></div><div class="bamen" id="b5"><span>場面 5</span>本人が相続した損害賠償の責任</div><svg class="fig" viewBox="0 0 320 272" width="320" role="img" aria-label="鈴木さんが次郎さんに損害賠償を求めたあとで、本人の太郎さんが次郎さんを相続した" data-ketsu="鈴木さん→太郎さん｜○｜賠償を求められる" data-obi="太郎さんは、追認を拒絶しても、賠償の責任を免れない"><line x1="246.0" y1="138.0" x2="86.7" y2="86.2" stroke="#22262b" stroke-width="3"/><path d="M80.0,84.0 L92.2,82.2 L88.8,92.6 z" fill="#22262b"/><circle cx="163.0" cy="111.0" r="10" fill="#1d6b57"/><circle cx="163.0" cy="111.0" r="4.6" fill="none" stroke="#fff" stroke-width="2.2"/><text x="178.0" y="115.0" font-size="11.5" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">賠償を求められる</text><line x1="73.0" y1="149.0" x2="239.0" y2="149.0" stroke="#c0392b" stroke-width="2" stroke-dasharray="5 4"/><path d="M246.0,149.0 L236.0,154.0 L236.0,144.0 z" fill="#c0392b"/><line x1="247.0" y1="163.0" x2="81.0" y2="163.0" stroke="#22262b" stroke-width="2"/><path d="M74.0,163.0 L84.0,158.0 L84.0,168.0 z" fill="#22262b"/><line x1="52.0" y1="131.0" x2="52.0" y2="88.0" stroke="#22262b" stroke-width="5.5"/><line x1="52.0" y1="131.0" x2="52.0" y2="88.0" stroke="#fff" stroke-width="2.3"/><path d="M52.0,81.0 L57.5,92.0 L46.5,92.0 z" fill="#22262b"/><g fill="#f1ead8" stroke="#333" stroke-width="1.3"><circle cx="52.0" cy="15" r="8.5"/><path d="M37.0,42 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="52.0" y="60.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">太郎さん</text><text x="52.0" y="75.0" font-size="10.5" text-anchor="middle" fill="#6b7078">本人</text><g fill="#f6dcc8" stroke="#333" stroke-width="1.3"><circle cx="52.0" cy="143" r="8.5"/><path d="M37.0,170 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="52.0" y="188.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">次郎さん</text><text x="52.0" y="203.0" font-size="10.5" text-anchor="middle" fill="#6b7078">無権代理人</text><g fill="#e6efd8" stroke="#333" stroke-width="1.3"><circle cx="268.0" cy="143" r="8.5"/><path d="M253.0,170 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="268.0" y="188.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">鈴木さん</text><text x="268.0" y="203.0" font-size="10.5" text-anchor="middle" fill="#6b7078">相手方</text><text x="159.5" y="138.0" font-size="11" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#c0392b">① 無断で売る</text><text x="160.5" y="177.0" font-size="11" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">② 賠償を求める</text><text x="63.0" y="110.0" font-size="11.5" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">③ 相続</text><rect x="6" y="218" width="308" height="48" rx="8" fill="#f6f4ef"/><text x="16.0" y="237.5" font-size="10.5" font-weight="700" fill="#6b7078">結論</text><text x="179.0" y="238.0" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">太郎さんは、追認を拒絶しても、</text><text x="179.0" y="256.0" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">賠償の責任を免れない</text></svg><p class="koe">太郎さんの長男の次郎さんは、代理権が無いのに、太郎さんの代理人だと言って、太郎さんの土地を鈴木さんに 1,000 万円で売り、代金を受け取りました。鈴木さんは、代理権が無いことを、過失なく知りませんでした。ここまでは、場面 1 と同じです。</p><p class="koe">鈴木さんは、次郎さんに、無権代理人の責任として、1,000 万円の損害賠償を求めました。そのあとで次郎さんが亡くなり、次郎さんには妻も子もなく、母も亡くなっていたので、父の太郎さんが一人で次郎さんを相続しました。太郎さんは、本人として追認を拒絶すれば、この損害賠償の責任を免れるでしょうか。</p><p class="ketsu">免れません。太郎さんは、本人として追認を拒絶することはできます。しかし、次郎さんが鈴木さんに負っていた損害賠償の責任は、相続によって太郎さんが受け継いでいます。</p><p class="koe">本人が無権代理人を相続しても、追認を拒絶できます。</p><div class="rule saikei">本人が無権代理人を相続した場合は、本人が被相続人の無権代理行為の追認を拒絶しても信義に反しないから、無権代理行為は相続によって当然に有効となるものではない。<div class="meta"><a href="../jobun/minpo113.html" target="_blank" rel="noopener" title="民法113条1項">民法113条1項</a>・<span title="最判昭37.4.20">最判昭37.4.20</span>　<span class="sk">くわしくは この章の場面 4</span></div></div><div class="rule" id="minpo-sosoku-mukendairi-baisho-sozoku-117">無権代理人の損害賠償責任は相続され、本人が追認を拒絶しても、相続した賠償責任を免れることはできない。<details class="meta"><summary><a href="../jobun/minpo117.html" target="_blank" rel="noopener" title="民法117条1項">民法117条1項</a>・<span title="最判昭48.7.3">最判昭48.7.3</span>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="../quiz.html?start=H22-1-ア&mode=year" target="_blank" rel="noopener">H22-1-ア</a>　<span class="ctx">Aは、BからB所有の甲不動産を売却する代理権を与えられていないにもかかわらず、その事情について善意無過失のCとの間で、Bの代理人として甲不動産を1,000万円で売却する旨の売買契約を締結し、Cから売却代金1,000万円を受け取った事例に関する。</span> CがAに対して無権代理行為による損害賠償として1,000万円を請求したところ、Aが死亡してその地位をBが単独で相続した場合には、Bは、無権代理行為の追認を拒絶することにより、無権代理行為による損害賠償責任を免れることができる。 <span class="ans x">✕</span></li></ul></details></div><div class="q"><b>確かめ</b><div>本人が無権代理人を単独で相続した場合には、本人は、無権代理行為の追認を拒絶することができるが、無権代理人が相手方に負っていた損害賠償の責任は免れない。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。本人として追認を拒絶することはできますが、相続した損害賠償の責任は、それとは別に負います。</div></div><div class="bamen" id="b6"><span>場面 6</span>無権代理人を相続した後に本人を相続</div><svg class="fig" viewBox="0 0 320 261" width="320" role="img" aria-label="夫が妻の土地を無断で売り、夫、妻の順に亡くなって、息子が二人を相続した" data-ketsu="息子→鈴木さん｜✕｜拒絶できない" data-obi="息子は、追認を拒絶できない"><line x1="182.0" y1="138.0" x2="234.9" y2="88.8" stroke="#22262b" stroke-width="3"/><path d="M240.0,84.0 L235.7,95.5 L228.2,87.5 z" fill="#22262b"/><circle cx="211.0" cy="111.0" r="10" fill="#c0392b"/><path d="M206.8,106.8 l8.4,8.4 M215.2,106.8 l-8.4,8.4" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><text x="226.0" y="115.0" font-size="11.5" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">拒絶できない</text><line x1="181.0" y1="28.0" x2="239.0" y2="28.0" stroke="#c0392b" stroke-width="2" stroke-dasharray="5 4"/><path d="M246.0,28.0 L236.0,33.0 L236.0,23.0 z" fill="#c0392b"/><line x1="139.0" y1="28.0" x2="81.0" y2="28.0" stroke="#22262b" stroke-width="5.5"/><line x1="139.0" y1="28.0" x2="81.0" y2="28.0" stroke="#fff" stroke-width="2.3"/><path d="M74.0,28.0 L85.0,22.5 L85.0,33.5 z" fill="#22262b"/><line x1="160.0" y1="81.0" x2="160.0" y2="124.0" stroke="#22262b" stroke-width="5.5"/><line x1="160.0" y1="81.0" x2="160.0" y2="124.0" stroke="#fff" stroke-width="2.3"/><path d="M160.0,131.0 L154.5,120.0 L165.5,120.0 z" fill="#22262b"/><line x1="80.0" y1="84.0" x2="132.9" y2="133.2" stroke="#22262b" stroke-width="5.5"/><line x1="80.0" y1="84.0" x2="132.9" y2="133.2" stroke="#fff" stroke-width="2.3"/><path d="M138.0,138.0 L126.2,134.5 L133.7,126.5 z" fill="#22262b"/><g fill="#f1ead8" stroke="#333" stroke-width="1.3"><circle cx="52.0" cy="15" r="8.5"/><path d="M37.0,42 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="52.0" y="60.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">妻</text><text x="52.0" y="75.0" font-size="10.5" text-anchor="middle" fill="#6b7078">本人</text><g fill="#e6efd8" stroke="#333" stroke-width="1.3"><circle cx="160.0" cy="143" r="8.5"/><path d="M145.0,170 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="160.0" y="188.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">息子</text><g fill="#f6dcc8" stroke="#333" stroke-width="1.3"><circle cx="160.0" cy="15" r="8.5"/><path d="M145.0,42 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="160.0" y="60.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">夫</text><text x="160.0" y="75.0" font-size="10.5" text-anchor="middle" fill="#6b7078">無権代理人</text><g fill="#e6efd8" stroke="#333" stroke-width="1.3"><circle cx="268.0" cy="15" r="8.5"/><path d="M253.0,42 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="268.0" y="60.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">鈴木さん</text><text x="268.0" y="75.0" font-size="10.5" text-anchor="middle" fill="#6b7078">相手方</text><text x="213.5" y="15.0" font-size="11" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#c0392b">① 無断で売る</text><text x="106.5" y="15.0" font-size="11" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">② 夫を相続</text><text x="149.0" y="110.0" font-size="11.5" text-anchor="end" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">② 相続</text><text x="98.0" y="115.0" font-size="11.5" text-anchor="end" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">③ 妻を相続</text><text x="160.0" y="217.0" font-size="11" text-anchor="middle" fill="#22262b">夫を相続したのは、妻と息子の二人</text><rect x="6" y="225" width="308" height="30" rx="8" fill="#f6f4ef"/><text x="16.0" y="244.5" font-size="10.5" font-weight="700" fill="#6b7078">結論</text><text x="179.0" y="245.0" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">息子は、追認を拒絶できない</text></svg><p class="koe">夫が、代理権が無いのに、妻の代理人だと言って、妻の土地を鈴木さんに売りました。鈴木さんは、夫に代理権が無いことを知らず、知らないことに過失もありませんでした。そのあとで夫が亡くなり、妻と一人息子が夫を共同相続しました。さらにそのあとで妻が亡くなり、一人息子が一人で妻を相続しました。一人息子は、妻（本人）の立場で、追認を拒絶できるでしょうか。</p><p class="ketsu">拒絶できません。無権代理人の地位を受け継いだ人が、そのあとで本人を相続したときは、無権代理人が本人を相続したのと同じに扱われます。</p><p class="koe">妻は、生きていれば、本人として追認を拒絶できました。しかし、息子は、先に夫（無権代理人）の立場を受け継いでいます。そのあとで妻（本人）の立場も受け継いだので、本人の立場と無権代理人の立場が、一人に集まります。次の決まりの「承継」は、受け継ぐことです。</p><div class="rule" id="minpo-sozoku-mukendairi-nin-sozoku-go">無権代理人を相続してその地位を承継した者が、その後に本人を相続したときは、追認を拒絶することができない。<details class="meta"><summary><a href="../jobun/minpo113.html" target="_blank" rel="noopener" title="民法113条1項">民法113条1項</a>・<span title="最判昭63.3.1">最判昭63.3.1</span>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="../quiz.html?start=H22-1-オ&mode=year" target="_blank" rel="noopener">H22-1-オ</a>　<span class="ctx">Aは、BからB所有の甲不動産を売却する代理権を与えられていないにもかかわらず、その事情について善意無過失のCとの間で、Bの代理人として甲不動産を1,000万円で売却する旨の売買契約を締結し、Cから売却代金1,000万円を受け取った事例に関する。</span> CがBに対し甲不動産の引渡しを求めたところ、Aが死亡してその地位をB及びAB間の子Dが共同で相続した後Bが死亡してその地位をDが単独で相続した場合には、Dは、Cから当該売買契約に基づく甲不動産の引渡請求をされたときは、無権代理行為の追認を拒絶してCの請求を拒むことができない。 <span class="ans o">◯</span></li></ul></details></div><div class="q"><b>確かめ</b><div>無権代理人を本人とともに共同で相続した子が、その後に本人を単独で相続した場合には、子は、本人の資格で無権代理行為の追認を拒絶することができる。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。無権代理人の地位を受け継いだ人が、あとで本人を相続したときは、無権代理人が本人を相続したのと同じに扱われます。追認を拒絶できません。</div></div></section>
+<section class="sheet matome"><h2 data-t="まとめ"><span class="num">✓</span>この章のまとめ</h2><div class="shiten"><h3>この章を通して</h3><ol><li><b>無権代理人の立場の人が本人を相続すると、追認を拒絶できない。</b>無権代理人が本人を一人で相続したときも、無権代理人の立場を受け継いだ人が、あとで本人を相続したときも、本人が自分で契約をしたのと同じ立場に立ちます。</li><li><b>追認する権利は、相続人全員にまとめて属する。</b>無権代理人がほかの相続人と一緒に相続したときは、追認は全員でしなければ効力を生じません。無権代理人の相続分だけが有効になることもありません。</li><li><b>相続の前に決まったことは、相続で覆らない。</b>本人が追認を拒絶した時に、契約が本人に効力を生じないことは確定しています。そのあとで無権代理人が相続しても、変わりません。</li><li><b>本人が相続したときは、追認を拒絶できるが、賠償の責任は別。</b>本人は、無権代理人を相続しても、追認を拒絶できます。ただ、無権代理人が負っていた損害賠償の責任は相続していて、免れません。</li></ol></div><table class="c2"><tr><th>場面</th><th>結論</th></tr><tr><th>無権代理人が単独相続</th><td>本人が自ら法律行為をしたのと同じ立場。追認を拒絶できない</td></tr><tr><th>無権代理人が共同相続</th><td>追認は全員でしなければ効力を生じない。ほかの相続人とともに追認を拒絶できる</td></tr><tr><th>追認拒絶の後に相続</th><td>本人に効力を生じないことが確定している。無権代理人は追認拒絶の効果を主張できる</td></tr><tr><th>本人が相続</th><td>追認を拒絶できる。相続で当然に有効にはならない</td></tr><tr><th>本人が相続した賠償の責任</th><td>追認を拒絶しても、相続した損害賠償の責任は免れない</td></tr><tr><th>二度の相続</th><td>無権代理人の地位を受け継いだ人が後に本人を相続したら、追認を拒絶できない</td></tr></table><details class="tatamu"><summary><span class="nishu">2 周目</span><b>出ていない決まり</b><em>決まり 1</em></summary><div class="tatamu-in"><div class="hoka fuda"><p>次の決まりは、これまでの過去問には出ていません。</p><ul><li id="mt-sosoku-mukendairi-kyodo-shingisoku">無権代理人が本人を他の相続人と共同相続した場合に、他の共同相続人全員が無権代理行為を追認しているときは、無権代理人が追認を拒絶することは信義則上許されない。 <span class="src"><a href="../jobun/minpo113.html" target="_blank" rel="noopener" title="民法113条1項">民法113条1項</a>・<span title="最判平5.1.21">最判平5.1.21</span></span></li></ul></div></div></details></section>
+<section class="sheet kakomon" id="kakomon"><h2 data-t="過去問"><span class="num">問</span>この章の過去問を解く</h2><p class="koe">この章の決まりから出た過去問は 5 肢です（H22〜H22）。◯か✕かを選ぶと、答えと、元になる決まりが出ます。</p><div class="q"><b>H22-1-エ</b><div><span class="ctx">Aは、BからB所有の甲不動産を売却する代理権を与えられていないにもかかわらず、その事情について善意無過失のCとの間で、Bの代理人として甲不動産を1,000万円で売却する旨の売買契約を締結し、Cから売却代金1,000万円を受け取った事例に関する。</span> CがBに対し甲不動産の引渡しを求めたところ、Bが死亡してその地位をAが単独で相続した場合には、AはCから当該売買契約に基づく甲不動産の引渡請求をされたときは、無権代理行為の追認を拒絶してCの請求を拒むことができない。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">無権代理人が本人を単独で相続したときは、本人が自ら法律行為をしたのと同様の地位に立ち、追認を拒絶することができない。</span><a class="ap" href="../quiz.html?start=H22-1-エ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H22-1-ウ</b><div><span class="ctx">Aは、BからB所有の甲不動産を売却する代理権を与えられていないにもかかわらず、その事情について善意無過失のCとの間で、Bの代理人として甲不動産を1,000万円で売却する旨の売買契約を締結し、Cから売却代金1,000万円を受け取った事例に関する。</span> CがBに対し甲不動産の引渡しを求めたところ、Bが死亡してその地位をAが他の相続人とともに共同で相続した場合には、Aは、Cから当該売買契約に基づく甲不動産の引渡請求をされたときは、他の相続人とともに無権代理行為の追認を拒絶してCの請求を拒むことができる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">無権代理人が他の相続人と共同相続した場合、追認は全員でしなければ効力を生じない。</span><a class="ap" href="../quiz.html?start=H22-1-ウ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H22-1-イ</b><div><span class="ctx">Aは、BからB所有の甲不動産を売却する代理権を与えられていないにもかかわらず、その事情について善意無過失のCとの間で、Bの代理人として甲不動産を1,000万円で売却する旨の売買契約を締結し、Cから売却代金1,000万円を受け取った事例に関する。</span> CがBに対し甲不動産の引渡しを求めたところ、BがAの無権代理行為の追認を拒絶した後Bが死亡してその地位をAが単独で相続した場合には、Aは、Cから当該売買契約に基づく甲不動産の引渡請求をされても、Bの上記追認拒絶の効果を主張してCの請求を拒むことができない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">本人が無権代理行為の追認を拒絶した後に無権代理人が本人を相続しても、無権代理行為は有効にならず、無権代理人は本人がした追認拒絶の効果を主張することができる。</span><a class="ap" href="../quiz.html?start=H22-1-イ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H22-1-ア</b><div><span class="ctx">Aは、BからB所有の甲不動産を売却する代理権を与えられていないにもかかわらず、その事情について善意無過失のCとの間で、Bの代理人として甲不動産を1,000万円で売却する旨の売買契約を締結し、Cから売却代金1,000万円を受け取った事例に関する。</span> CがAに対して無権代理行為による損害賠償として1,000万円を請求したところ、Aが死亡してその地位をBが単独で相続した場合には、Bは、無権代理行為の追認を拒絶することにより、無権代理行為による損害賠償責任を免れることができる。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">無権代理人の損害賠償責任は相続され、本人が追認を拒絶しても、相続した賠償責任を免れることはできない。</span><a class="ap" href="../quiz.html?start=H22-1-ア&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H22-1-オ</b><div><span class="ctx">Aは、BからB所有の甲不動産を売却する代理権を与えられていないにもかかわらず、その事情について善意無過失のCとの間で、Bの代理人として甲不動産を1,000万円で売却する旨の売買契約を締結し、Cから売却代金1,000万円を受け取った事例に関する。</span> CがBに対し甲不動産の引渡しを求めたところ、Aが死亡してその地位をB及びAB間の子Dが共同で相続した後Bが死亡してその地位をDが単独で相続した場合には、Dは、Cから当該売買契約に基づく甲不動産の引渡請求をされたときは、無権代理行為の追認を拒絶してCの請求を拒むことができない。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">無権代理人を相続してその地位を承継した者が、その後に本人を相続したときは、追認を拒絶することができない。</span><a class="ap" href="../quiz.html?start=H22-1-オ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div></section>
+<div class="foot"><a class="prev" href="c55_17.html"><small>前</small>表見代理</a><a class="next" href="c55_19.html"><small>次の章</small>無効と取消し</a></div>
+
+<section class="sheet koe-box" id="koe">
+<style>
+.koe-box{margin-top:28px}
+.koe-box h2{font-family:var(--serif);font-size:18px;margin:0 0 6px}
+.koe-box p{font-size:14px;color:var(--sub);margin:0 0 10px}
+.koe-box textarea{width:100%;min-height:96px;font:inherit;font-size:15px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);resize:vertical}
+.koe-box button{margin-top:8px;font:inherit;font-weight:700;font-size:14px;padding:8px 18px;border-radius:999px;border:1px solid var(--green);background:var(--green);color:#fff;cursor:pointer}
+.koe-box button:disabled{opacity:.5}
+.koe-box .st{font-size:13px;color:var(--sub);margin-top:6px;min-height:1.4em}
+a[data-mada]{pointer-events:none;opacity:.55}
+a[data-mada] small:after{content:"（準備中）"}
+</style>
+<h2>分かりにくい所を教えてください</h2>
+<p>お試し版です。分かりにくかった所、言葉が引っかかった所があれば、場面の番号を添えて送ってください（名前は要りません）。</p>
+<form id="koe-form"><textarea id="koe-t" maxlength="500" placeholder="例）場面 2 の「〜」が分かりにくい"></textarea><br><button id="koe-b" type="submit">送る</button><div class="st" id="koe-s" aria-live="polite"></div></form>
+<script>
+(function(){
+  var f=document.getElementById('koe-form'),t=document.getElementById('koe-t'),b=document.getElementById('koe-b'),s=document.getElementById('koe-s');
+  f.addEventListener('submit',function(e){e.preventDefault();var v=t.value.trim();if(!v){s.textContent='書いてから送ってください。';return;}
+    b.disabled=true;s.textContent='送信中…';
+    fetch('https://script.google.com/macros/s/AKfycbykTsPoM-VFHtSWZUmS-TTqZyi7gtJd637B94mw5i_rDgeNtd6_XCRLLTQQ7Z6Fj_x9/exec',{method:'POST',mode:'no-cors',body:new URLSearchParams({questionId:'教科書-c55_18',comment:v.slice(0,500)})})
+      .then(function(){t.value='';s.textContent='送りました。ありがとうございます。';if(window.gtag)gtag('event','kyokasho_koe',{chapter:'c55_18'});})
+      .catch(function(){s.textContent='送れませんでした。通信状態を確かめて、もう一度お試しください。';b.disabled=false;});});
+  document.querySelectorAll('.q button').forEach(function(x){x.addEventListener('click',function(){var q=x.closest('.q');if(q.dataset.sent)return;q.dataset.sent='1';
+    if(window.gtag)gtag('event','kyokasho_kakunin',{chapter:'c55_18',seikai:x.hasAttribute('data-ok')?'1':'0'});});});
+})();
+</script>
+</section>
+</main>
+<script>window.YG={"alias": {"無効": "torikeshi-muko", "善意": "zeni-akui", "取消し": "torikeshi-muko", "代理権": "dairinin-dairiken", "代理人": "dairinin-dairiken", "過失": "kashitsu", "動産": "fudosan-dosan", "法律行為": "horitsu-koi", "無権代理人": "mukendairi", "無権代理行為": "mukendairi", "追認": "tsuinin", "善意無過失": "zeni-akui", "引渡し": "hikiwatashi", "相続人": "sozoku-sozokunin", "承継": "hokatsu-shokei", "表見代理": "hyoken-dairi", "代理行為": "dairinin-dairiken", "無過失": "zeni-akui", "被相続人": "hisouzokunin", "共同相続": "kyoudou-souzoku", "共同相続人": "kyoudou-souzoku", "相続分": "hotei-sozokubun", "相続放棄": "sozoku-hoki", "損害賠償": "k:損害賠償", "信義則": "k:信義則", "代理": "dairinin-dairiken", "放棄": "k:放棄", "契約": "k:契約", "本人": "k:本人", "無権代理": "mukendairi", "追認拒絶": "k:追認拒絶"}, "ent": {"zeni-akui": {"t": "善意・悪意", "m": "善意は「その事実を知らないこと」、悪意は「知っていること」。良い悪いの意味ではない。善意無過失は、知らなかったことに落ち度もないこと。", "e": "詐欺による取消しは、取消し前に現れた善意でかつ過失がない第三者には対抗できない（民法96条3項）。強迫の取消しは善意の第三者にも対抗できる。代理人が契約したときの善意・悪意は代理人について判断する（民法101条1項）。", "c": "c55_12.html", "ct": "12 章「心裡留保・虚偽表示」"}, "torikeshi-muko": {"t": "取消しと無効", "m": "無効は、初めから効力が無いこと（だれでも主張できる）。取消しは、いったん有効だったものを取消権者が取り消すことで初めから無効になること（取り消すまでは有効）。", "e": "通謀虚偽表示は無効（民法94条1項）、詐欺・強迫や制限行為能力者の行為は取り消せる（民法96条1項・5条2項）。取消権は追認できる時から5年、行為の時から20年で消える（民法126条）。", "c": "c55_03.html", "ct": "3 章「未成年者」"}, "tsuinin": {"t": "追認", "m": "取り消せる行為や無権代理を、後から「それでよい」と認めて確定させること。追認すると以後は取り消せない。", "e": "制限行為能力者の行為を法定代理人が追認する。無権代理を本人が追認する（民法113条）。追認できる時以後に履行を請求したり給付を受けたりすると追認したものとみなされる（民法125条）。無効な行為の追認は新たな行為をしたものとみなされ、初めから有効にはならない（民法119条）。", "c": "c55_03.html", "ct": "3 章「未成年者」"}, "hyoken-dairi": {"t": "表見代理", "m": "本当は代理権が無いのに、あるように見える事情を本人が作った場合に、それを信じた相手方を守るため本人に効力を及ぼす仕組み。代理権授与の表示、権限外の行為、代理権消滅後の三つの型がある。", "e": "代理権が消えた後に元代理人が契約し、相手方が消滅を過失なく知らなかったときは本人は責任を免れない（民法112条1項）。何の代理権も無い者の行為には権限外の表見代理は成立しない。", "c": "c55_17.html", "ct": "22 章「表見代理」"}, "kashitsu": {"t": "過失", "m": "落ち度のこと。条文には「知り、又は過失によって知らなかった」のように、知らなかったことの落ち度を問う形で出てくる。", "e": "詐欺による取消しは、善意でかつ過失がない第三者に対抗できない。重大な過失による錯誤は原則取り消せないが、相手方が錯誤を知り、又は重大な過失で知らなかったときは取り消せる。代理人がした意思表示で過失が問題になるときは、代理人について決める。", "c": "c55_01.html", "ct": "1 章「民法の基本原則」"}, "sozoku-hoki": {"t": "相続放棄", "m": "相続人が家庭裁判所に申述して、相続をしないと決めること。放棄した人は初めから相続人でなかったものとみなされ、その子は代襲しない。", "e": "熟慮期間（知った時から3か月）内に家庭裁判所に申述する（民法915条・938条）。各相続人が単独ででき、他の相続人の承諾は要らない。一度した放棄は期間内でも撤回できない（民法919条1項）。放棄の効果は登記なしで第三者にも及ぶ（最判昭42.1.20）。"}, "hikiwatashi": {"t": "引渡し", "m": "物を相手に渡すこと。動産の対抗要件の引渡しには、手元に置いたまま以後は相手のために保管する形（占有改定）も含まれる。", "e": "動産の物権の譲渡は、引渡しが無いと第三者に対抗できない。先に占有改定で引渡しを受けた譲受人が、所有権を対抗できる。所有者は、権限なく物を占有する人に、所有権に基づいて引渡しを求められる。", "c": "c55_11.html", "ct": "11 章「法律行為」"}, "hokatsu-shokei": {"t": "包括承継", "m": "相続や合併のように、権利義務を丸ごと引き継ぐこと。引き継ぐ人が包括承継人（一般承継人）。売買のように個別の権利だけを引き継ぐ特定承継と区別する。", "e": "相続人は被相続人の地位をそのまま引き継ぐので、被相続人から土地を買った人に対して相続人は「第三者」ではなく、買主は登記なしで対抗できる。仮装名義人の相続人も第三者に当たらない。不動産登記では、相続人は被相続人名義のまま表示に関する登記を申請できる（法30条）。"}, "dairinin-dairiken": {"t": "代理人・代理権", "m": "代理人は、本人に代わって行為をする人で、その権限を代理権という。代理人が代理権の範囲内でした行為（代理行為）は、本人について効果を生じる。", "e": "民法では、本人の死亡や、代理人の死亡・後見開始の審判で代理権が消える。本人が後見開始の審判を受けても、代理権は消えない。代理人が自分や第三者の利益のために代理権を使い、相手方がそれを知り又は知り得たときは、無権代理とみなす。", "c": "c55_14b.html", "ct": "16 章「詐欺・強迫」"}, "hisouzokunin": {"t": "被相続人", "m": "相続で、財産を受け継がれる側の人。被相続人の子や配偶者などが相続人になる。", "e": "被相続人は、遺言で遺産の分割の方法を定めたり、相続開始から5年を超えない期間で分割を禁じたりできる。被相続人の占有で取得時効が完成していても、共同相続人の1人が援用できるのは自分の相続分の限度まで。", "c": "c55_02.html", "ct": "2 章「権利能力・意思能力」"}, "horitsu-koi": {"t": "法律行為", "m": "意思表示によって権利や義務を発生・変更・消滅させる行為。売買契約・贈与・遺言・取消しなど。「取り消すことができる法律行為」のように、条文の主語としてよく出る。", "e": "成年被後見人の法律行為は取り消せるが、日用品の購入その他日常生活に関する行為は取り消せない（民法9条）。不法な条件を付した法律行為は無効（民法132条）。", "c": "c55_02.html", "ct": "2 章「権利能力・意思能力」"}, "mukendairi": {"t": "無権代理", "m": "代理権が無いのに代理人として契約をすること。本人が追認しなければ本人に効力は生じない。追認されるまでは宙ぶらりんで、相手方は取り消せる。", "e": "Bが代理権も無いのにAの代理人としてAの土地をCに売った場合、Aが追認すれば有効、拒絶すれば無効。Bが後にAを単独で相続すると追認を拒絶できない。無権代理人は相手方に履行または損害賠償の責任を負う（民法117条）。", "c": "c55_16.html", "ct": "21 章「無権代理」"}, "hotei-sozokubun": {"t": "法定相続分", "m": "遺言で相続分の指定が無いときに、民法が定める相続分。配偶者と子なら2分の1ずつ、配偶者と直系尊属なら3分の2と3分の1、配偶者と兄弟姉妹なら4分の3と4分の1。", "e": "相続人が妻と兄のとき、妻4分の3・兄4分の1（民法900条3号）。遺言で一部の相続人の相続分だけ定めてもよく、残りは法定相続分による（民法902条）。法定相続分を超える部分は登記がなければ第三者に対抗できない（民法899条の2）。"}, "kyoudou-souzoku": {"t": "共同相続", "m": "相続人が二人以上いて、一緒に相続すること。その相続人を共同相続人という。", "e": "共同相続人の一人が単独名義の登記をして第三者に譲渡しても、他の共同相続人は自分の持分を登記なしで対抗できる。建物の滅失の登記に、他の共同相続人の同意を証する情報を付ける規定はない。"}, "sozoku-sozokunin": {"t": "相続・相続人", "m": "相続は、亡くなった人（被相続人）の地位を相続人が受け継ぐこと。「相続人その他の一般承継人」のように、一般承継の一つに当たる。", "e": "表題部所有者や所有権の登記名義人が亡くなると、相続人は相続の登記をせずに、その人が申請できた表示の登記を申請できる。表題部所有者や所有権の登記名義人の相続人も、地図の区画や地番の誤りの訂正を申し出られる。", "c": "c55_00.html", "ct": "0 章「民法の全体像」"}, "fudosan-dosan": {"t": "不動産・動産", "m": "不動産は、民法では土地とその定着物、不動産登記法では土地か建物をいう。動産は不動産と区別される物で、民法の加工の規定は動産についてのもの。", "e": "建物に改装を加えても加工の規定は使えず、改装部分は建物の所有者のものになる。動産の物権の譲渡は、引渡しが無いと第三者に対抗できない。", "c": "c55_10.html", "ct": "10 章「物」"}, "k:損害賠償": {"t": "損害賠償", "m": "鈴木さんは、不動産業者に、契約どおりにすること（履行）か、損害を償うこと（損害賠償）を求めることができます。", "c": "c55_16.html", "ct": "21 章「無権代理」"}, "k:信義則": {"t": "信義則", "m": "権利を使うときも、義務を果たすときも、相手の信頼を裏切らないよう、信義に従って誠実にしなければなりません。これを信義誠実の原則、縮めて信義則と呼びます。", "c": "c55_01.html", "ct": "1 章「民法の基本原則」"}, "k:放棄": {"t": "放棄", "m": "権利や利益を手放すこと。", "c": "c55_05.html", "ct": "5 章「保佐・補助」"}, "k:契約": {"t": "契約", "m": "契約は、申込みと承諾という、向かい合う二つの意思表示が合うことで成り立つ法律行為です。", "c": "c55_11.html", "ct": "11 章「法律行為」"}, "k:本人": {"t": "本人", "m": "代わりに法律行為をしてもらう人を本人、本人に代わって法律行為をする人を代理人と呼びます。", "c": "c55_14b.html", "ct": "16 章「詐欺・強迫」"}, "k:追認拒絶": {"t": "追認拒絶", "m": "本人が、無権代理の契約を追認しないと、はっきり示すことを追認拒絶と呼びます。", "c": "c55_16.html", "ct": "21 章「無権代理」"}}, "skip": ["不動産", "一不動産一登記記録", "非課税"]}</script>
+<script>document.querySelectorAll('.q button').forEach(b=>b.addEventListener('click',()=>{const q=b.closest('.q');q.classList.add('done');q.querySelectorAll('button').forEach(x=>x.classList.toggle('ok',x.hasAttribute('data-ok')));if(!b.hasAttribute('data-ok'))b.classList.add('ng');}));
+const bar=document.querySelector('.bar .prog i'),now=document.querySelector('.bar .now'),hs=[...document.querySelectorAll('.sheet h2')];
+function upd(){const d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?100*d.scrollTop/m:0)+'%';let c='';for(const x of hs){if(x.getBoundingClientRect().top<120)c=x.dataset.t||'';}now.textContent=c;}
+addEventListener('scroll',upd,{passive:true});upd();
+// 用語の小窓。本文に出てくる用語集の語（やさしい版と同じ用語集）に点線を引き、押すと意味を下に出す。
+// 同じ語は、場面ごと（場面の無い章は節ごと）に最初の 1 回。見出し・リンク・ボタン・過去問の一覧・図・表の見出しの中は対象にしない。
+// 太字（その場で教えている語）には点線を引かず、その場面ではもう引かない。教科書の章で教えた語は、小窓に「教えた章」へのリンクが出る。
+(function () {
+  if (!window.YG) return;
+  const A = YG.alias, E = YG.ent;
+  const SK = new Set(YG.skip || []);   // 中に用語を含むが別の語（不動産の中の「動産」など）。先に食わせて、小窓にしない
+  const ks = Object.keys(A).concat([...SK]).sort((a, b) => b.length - a.length);
+  if (!ks.length) return;
+  const re = new RegExp(ks.map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|'), 'g');
+  const NG = 'a,button,summary,.meta,.labs,svg,h1,h2,h3,th,.bamen,.yg,.saki,nav,.stat,.kick,script,style';
+  document.querySelectorAll('.hero,.sheet').forEach(sec => {
+    let seen = new Set();
+    const w = document.createTreeWalker(sec, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
+      acceptNode: n => n.nodeType === 1
+        ? (n.classList.contains('bamen') ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP)   // 場面の区切りだけ拾う
+        : ((n.parentElement && n.parentElement.closest(NG)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT)
+    });
+    const ns = []; while (w.nextNode()) ns.push(w.currentNode);
+    ns.forEach(n => {
+      if (n.nodeType === 1) { seen = new Set(); return; }   // 場面が変わったら、もう一度引く
+      const s = n.nodeValue; let last = 0, f = null, m; re.lastIndex = 0;
+      const futo = n.parentElement.tagName === 'B';
+      while ((m = re.exec(s))) {
+        if (SK.has(m[0])) continue;
+        const id = A[m[0]]; if (seen.has(id)) continue; seen.add(id);
+        if (futo) continue;
+        f = f || document.createDocumentFragment();
+        f.append(s.slice(last, m.index));
+        const b = document.createElement('span'); b.className = 'yg'; b.tabIndex = 0; b.setAttribute('role', 'button'); b.dataset.y = id; b.textContent = m[0];
+        f.append(b); last = m.index + m[0].length;
+      }
+      if (f) { f.append(s.slice(last)); n.replaceWith(f); }
+    });
+  });
+  const p = document.createElement('div'); p.id = 'ygp'; p.hidden = true; p.setAttribute('role', 'dialog'); document.body.append(p);
+  function show(el) {
+    const e = E[el.dataset.y]; if (!e) return;
+    p.textContent = '';
+    const t = document.createElement('b'); t.textContent = e.t;
+    const m = document.createElement('p'); m.textContent = e.m; p.append(t, m);
+    if (e.e) { const x = document.createElement('p'); x.className = 'e'; x.textContent = e.e; p.append(x); }
+    if (e.c) { const a = document.createElement('a'); a.className = 'c'; a.href = e.c; a.textContent = e.ct + ' で学んだ語 ›'; p.append(a); }
+    const c = document.createElement('button'); c.type = 'button'; c.textContent = '閉じる'; c.addEventListener('click', () => { p.hidden = true; }); p.append(c);
+    p.hidden = false;
+  }
+  document.addEventListener('click', ev => {
+    const y = ev.target.closest('.yg'); if (y) { show(y); return; }
+    if (!ev.target.closest('#ygp')) p.hidden = true;
+  });
+  document.addEventListener('keydown', ev => {
+    if (ev.key === 'Escape') p.hidden = true;
+    if (ev.key === 'Enter' && document.activeElement && document.activeElement.classList.contains('yg')) show(document.activeElement);
+  });
+})();
+</script>
+</html>

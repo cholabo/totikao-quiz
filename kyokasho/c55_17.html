@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>22 章 表見代理｜ちょらぼ教科書（お試し）</title>
+<link rel="canonical" href="../kyokasho/c55_17.html">
+<meta name="description" content="土地家屋調査士試験のための民法の教科書（お試し版）。22 章「表見代理」。代理権授与の表示／権限外の行為／代理権の消滅後">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ちょらぼ">
+<meta property="og:title" content="22 章 表見代理｜ちょらぼ教科書"><meta property="og:url" content="https://cholabo.jp/kyokasho/c55_17.html">
+<meta property="og:image" content="https://cholabo.jp/ogimage.png"><meta property="og:locale" content="ja_JP">
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>/* 教科書の段の見た目（build/kyokasho_kyo.py が各章に埋め込む）。2026-11-20
+   方針: 色は 3 つまで（緑＝決まり、金＝見方、藍＝基本の考え）。枠線と色面を減らし、余白と文字の大きさで区別する。 */
+:root{
+  --paper:#f6f4ef; --sheet:#fff; --ink:#22262b; --sub:#6b7078; --faint:#9a9ea5; --line:#e7e3da;
+  --green:#1d6b57; --green-w:#eef5f1; --gold:#9a6d12; --gold-w:#fbf5e4; --indigo:#434c9c; --indigo-w:#f1f2fa;
+  --maru:#c0392b; --batsu:#2b4bb0;
+  --serif:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
+  --sans:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic UI","Noto Sans JP",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.95;-webkit-font-smoothing:antialiased;font-feature-settings:"palt"}
+a{color:var(--green)}
+main{max-width:700px;margin:0 auto;padding:0 16px 80px}
+
+/* 上の帯: いまの章と、どこまで読んだか */
+.bar{position:sticky;top:0;z-index:10;background:rgba(246,244,239,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:700px;margin:0 auto;padding:10px 16px 9px;display:flex;align-items:baseline;gap:10px;font-size:13px;color:var(--sub)}
+.bar b{font-family:var(--serif);font-size:15px;color:var(--ink);letter-spacing:.04em}
+.bar .now{margin-left:auto;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:55%}
+.bar .prog{height:2px;background:transparent}.bar .prog i{display:block;height:2px;width:0;background:var(--green);transition:width .1s linear}
+
+/* 章の頭 */
+.hero{padding:44px 4px 20px}
+.hero .kick{font-size:12.5px;letter-spacing:.18em;color:var(--green);font-weight:700}
+.hero h1{font-family:var(--serif);font-size:38px;font-weight:700;letter-spacing:.08em;line-height:1.3;margin:6px 0 10px}
+.hero .sub{color:var(--sub);font-size:15px;line-height:1.8;margin:0 0 16px}
+.hero .stat{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--sub);padding-top:14px;border-top:1px solid var(--line)}
+.hero .stat b{font-family:var(--serif);font-size:20px;color:var(--ink);margin-right:3px;font-weight:700}
+.hero .iri{display:block;margin-top:14px;font-size:13px;line-height:1.6;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:12px;padding:8px 14px;background:var(--sheet)}
+.hero .iri:before{content:"先に読む";display:block;font-size:11px;letter-spacing:.12em;color:var(--faint)}
+.hero .iri:after{content:" ›";color:var(--green)}
+
+.sheet{background:var(--sheet);border-radius:18px;padding:26px 24px 24px;margin:18px 0;box-shadow:0 1px 2px rgba(40,35,20,.04),0 8px 24px -12px rgba(40,35,20,.10)}
+.sheet.fig0{padding:18px 24px 14px}
+.figcap{font-size:12.5px;color:var(--sub);text-align:center;line-height:1.7;margin:6px 0 0}
+.fig{display:block;margin:16px auto;max-width:100%;height:auto}
+
+.toc{padding:18px 24px}
+.toc .t{font-size:12px;letter-spacing:.14em;color:var(--faint)}
+.toc ol{list-style:none;margin:6px 0 0;padding:0;counter-reset:t}
+.toc li{counter-increment:t;border-top:1px solid var(--line)}.toc li:first-child{border-top:0}
+.toc a{display:flex;gap:12px;align-items:baseline;padding:9px 0;color:var(--ink);text-decoration:none;font-size:15px}
+.toc a:before{content:counter(t);font-family:var(--serif);font-size:15px;color:var(--green);width:1.2em;text-align:center}
+.toc a .n{margin-left:auto;font-size:12px;color:var(--faint)}
+
+/* 節 */
+.sheet h2{font-family:var(--serif);font-size:23px;font-weight:700;letter-spacing:.05em;line-height:1.5;margin:0 0 14px;display:flex;gap:12px;align-items:center}
+.sheet h2 .num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;font-family:var(--sans);font-size:14px;font-weight:700;display:grid;place-items:center;letter-spacing:0}
+.sheet.yomi h2 .num{background:var(--faint)}
+.sheet.yomi h2:after{content:"読みもの";font-family:var(--sans);font-size:11px;font-weight:400;color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:0 9px;letter-spacing:.08em}
+.sheet h3{font-size:15px;margin:22px 0 4px;color:var(--sub)}
+p{margin:14px 0}
+.koe,.hook{margin:18px 0 10px}
+
+/* 決まりの文 */
+.rule{position:relative;margin:16px 0 8px;padding:14px 16px 9px 20px;background:var(--green-w);border-radius:12px;font-weight:600;font-size:16.5px;line-height:1.85}
+.rule:before{content:"";position:absolute;left:8px;top:16px;bottom:14px;width:3px;border-radius:2px;background:var(--green)}
+.rule .meta{display:block;margin-top:5px;font-size:11.5px;font-weight:400;color:var(--faint);line-height:1.6}
+.rule .meta a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+.rule .meta summary{cursor:pointer;list-style:none}.rule .meta summary::-webkit-details-marker{display:none}
+.rule .meta .kq{color:var(--green);font-weight:600;white-space:nowrap;margin-left:2px}
+.rule .meta .kq:after{content:" ▾"}.rule .meta[open] .kq:after{content:" ▴"}
+.rule .meta ul{list-style:none;margin:8px 0 6px;padding:10px 12px;background:#fff;border-radius:10px;font-size:13px;color:#4a4f57;line-height:1.75}
+.rule .meta li{margin:0 0 10px}.rule .meta li:last-child{margin:0}
+.rule .meta .lab{font-weight:700;color:var(--green);text-decoration:none}
+.rule .meta .ans{font-weight:700;margin-left:4px}.rule .meta .o{color:var(--maru)}.rule .meta .x{color:var(--batsu)}
+.ctx{color:var(--faint)}
+
+/* 理由 */
+.why2{margin:6px 0 12px 20px;font-size:14.5px;color:#4a4f57;line-height:1.85}
+.why2 b,.why2 summary{font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--green);margin-right:8px}
+.why2.tatamu{margin-top:0}.why2.tatamu summary{cursor:pointer;list-style:none;display:inline-block;color:var(--faint);font-weight:400;letter-spacing:.06em}
+.why2.tatamu summary::-webkit-details-marker{display:none}
+.why2.tatamu summary:after{content:" ▾"}.why2.tatamu[open] summary:after{content:" ▴"}
+.why2.tatamu[open] summary{display:block;color:var(--green);font-weight:700;letter-spacing:.12em}
+
+/* 出題・あとでつながる */
+.deru,.ato{margin:12px 0;padding:10px 0 0;border-top:1px dashed var(--line);font-size:13.5px;color:#4a4f57;line-height:1.8}
+.deru b,.ato b{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;margin-right:8px;color:var(--green)}
+.ato b{color:var(--sub)}
+.deru .labs{display:block;font-size:11.5px;color:var(--faint);margin-top:2px}.deru .labs a{color:var(--faint);text-underline-offset:3px}
+
+/* 見方・基本の考え */
+.back,.kangae{margin:16px 0;padding:12px 16px;border-radius:12px;font-size:14.5px;line-height:1.85}
+.back{background:var(--gold-w)}.back a{color:var(--gold);font-weight:700;text-decoration:none;font-size:14.5px}
+.kangae{background:var(--indigo-w)}.kangae b{color:var(--indigo)}.kangae a{font-size:12px;color:var(--indigo);margin-left:6px;text-decoration:none;white-space:nowrap}
+
+/* 確かめ */
+.q{margin:20px 0 6px;padding:16px 18px 14px;border:1.5px solid var(--line);border-radius:16px;background:#fdfcfa}
+.q>b{display:inline-block;font-size:11px;letter-spacing:.14em;color:#fff;background:var(--ink);border-radius:999px;padding:1px 11px;margin-bottom:6px;font-weight:700}
+.q br:first-of-type{display:none}
+.q .btns{display:flex;gap:10px;margin-top:10px}
+.q button{flex:1;height:46px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font-size:20px;font-family:var(--sans);color:var(--ink);cursor:pointer;transition:background .15s,border-color .15s}
+.q button:hover{border-color:#bbb}
+.q.done button.ok{background:#e4f3ea;border-color:#7dbf9c;font-weight:700}
+.q.done button.ng{background:#fbe3e1;border-color:#e3a39c}
+.chu{display:block;color:#9a6d12;font-size:12.5px;line-height:1.7;margin-top:2px}
+.kakomon .q{margin:14px 0 4px}.kakomon .q>b{background:var(--green)}
+.q .kr{display:block;margin:6px 0 4px;padding-left:10px;border-left:3px solid var(--line);color:var(--ink)}.q a.ap{font-size:12.5px;color:var(--green);text-decoration:none;font-weight:700}
+.q .ans{display:none;margin-top:10px;font-size:14px;line-height:1.8;color:#4a4f57}.q.done .ans{display:block}
+
+/* まとめ・表 */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.7;margin:10px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}
+thead th,tr:first-child th{font-size:12px;color:var(--sub);font-weight:700;letter-spacing:.06em;border-bottom:1.5px solid var(--ink)}
+tr:not(:first-child) th:first-child{color:var(--sub);font-weight:600;white-space:nowrap}
+table{table-layout:auto;word-break:break-all;overflow-wrap:anywhere}
+.matome h2 .num{background:var(--ink)}
+.shiten{margin:6px 0 18px;padding:14px 16px 8px;border-radius:12px;background:var(--green-w)}
+.shiten h3{margin:0 0 6px;font-size:12px;color:var(--green);letter-spacing:.08em}
+.shiten ol{margin:0;padding-left:1.3em}.shiten li{margin:0 0 10px;font-size:14.5px;line-height:1.85}
+.shiten li b{display:block}
+/* 過去問に出ていない決まり（11/24 夜）: 最初の畳んだ版の見た目で、畳まない。灰色の小さな札に、決まりの文を箇条で */
+.hoka{margin:22px 0 4px;padding:12px 16px 8px;border-radius:12px;background:var(--paper)}
+.hoka .hoka-t{font-size:14px;font-weight:700;color:var(--sub)}
+.hoka p{font-size:13px;color:var(--sub);line-height:1.8;margin:6px 0 8px}
+.hoka ul{margin:0;padding-left:1.2em}.hoka li{font-size:14px;line-height:1.85;margin:0 0 8px}
+.hoka li .src{font-size:11.5px;color:var(--faint);white-space:nowrap}.hoka li .src a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+
+.foot{display:flex;justify-content:space-between;gap:12px;margin:26px 0 10px;font-size:14px}
+.foot a,.foot span{flex:1;padding:14px 16px;border-radius:14px;background:var(--sheet);text-decoration:none;color:var(--ink);box-shadow:0 1px 2px rgba(40,35,20,.04)}
+.foot small{display:block;font-size:11px;color:var(--faint);letter-spacing:.1em}
+.foot .next{text-align:right}.foot span{color:var(--faint)}
+.note{font-size:12px;color:var(--faint);line-height:1.8;margin:18px 4px}
+small{color:var(--sub)}
+
+@media (max-width:480px){
+  body{font-size:15.5px}.hero{padding-top:30px}.hero h1{font-size:31px}
+  .sheet{padding:22px 18px 20px;border-radius:16px}.sheet h2{font-size:20.5px}
+  .rule{font-size:16px}
+}
+.rule.saikei{background:#f6f5f1}.rule.saikei:before{background:var(--faint)}.rule .meta .sk{color:var(--sub)}
+.kj{display:flex;gap:10px;flex-wrap:wrap}.kj a{font-size:13.5px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 14px;color:var(--green);background:#fff}
+.sheet h3{font-size:13px;letter-spacing:.1em;color:var(--sub);margin:26px 0 2px;padding-top:14px;border-top:1px solid var(--line)}
+.saki{font-size:12px;color:var(--sub);margin:-2px 0 10px 20px}.saki:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-right:6px;vertical-align:1px}
+td.grp{font-size:12.5px;font-weight:700;color:var(--green);letter-spacing:.04em;padding-top:16px;border-bottom:1px solid var(--green)}
+table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:38%}
+/* スマホ幅の表（11/22 管理人「スマホだとやたら縦長になる」）: 行の見出しを折り返し、列の幅を決める。札の余白にはみ出して幅をかせぐ。列の数の class（c2〜c5）は build が付ける */
+@media (max-width:520px){
+  table{table-layout:fixed;font-size:13px;line-height:1.6;width:calc(100% + 20px);margin:10px -10px;word-break:normal;line-break:strict}
+  th,td{padding:8px 5px}
+  thead th,tr:first-child th{font-size:11.5px;letter-spacing:0}
+  tr:not(:first-child) th:first-child,table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:auto}
+  table.c2 tr:first-child>:first-child{width:30%}
+  table.c2.sakai tr:first-child>:first-child{width:38%}
+  table.c3 tr:first-child>:first-child{width:23%}
+  table.c4 tr:first-child>:first-child{width:25%}
+  table.c5 tr:first-child>:first-child{width:22%}
+  table.c3,table.c4,table.c5{font-size:12.5px}
+}
+
+/* 用語の小窓 */
+.yg{border-bottom:1px dotted currentColor;cursor:help}
+.yg:focus-visible{outline:2px solid #6b8e4e;outline-offset:2px;border-radius:3px}
+#ygp{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;width:min(560px,calc(100% - 24px));max-height:60vh;overflow:auto;background:#fffdf6;color:#222;border:1px solid #cfc7b0;border-radius:14px;padding:14px 16px 12px;box-shadow:0 10px 34px rgba(0,0,0,.2);z-index:60;font-size:14px;line-height:1.75}
+#ygp[hidden]{display:none}
+#ygp b{display:block;font-size:15px;margin-bottom:4px}
+#ygp p{margin:0 0 6px}
+#ygp p.e{color:#555;font-size:13px}
+#ygp a.c{display:block;margin:2px 0 0;font-size:13px;color:#1d6b57;text-decoration:none;font-weight:700}
+#ygp button{display:block;margin:6px 0 0 auto;border:1px solid #cfc7b0;background:#fff;border-radius:8px;padding:4px 12px;font:inherit;font-size:13px;cursor:pointer}
+
+/* ことばの箱（まぎらわしい語を並べて説明する） */
+dl.kotoba{margin:18px 0;padding:12px 16px 6px;background:#f7f5ee;border:1px solid #e3ddc9;border-radius:12px}
+dl.kotoba .kt{font-size:12px;letter-spacing:.12em;color:#7a6f52;margin-bottom:6px}
+dl.kotoba dt{font-weight:700;margin-top:8px}
+dl.kotoba dd{margin:2px 0 8px;line-height:1.8}
+
+/* 話の場面 */
+.bamen{margin:34px 0 12px;padding-top:18px;border-top:1px solid #e6e1d2;font-family:"Shippori Mincho",serif;font-weight:700;font-size:19px;line-height:1.5}
+.bamen > span:first-child{display:block;font-family:"Zen Kaku Gothic New",sans-serif;font-size:12px;font-weight:500;letter-spacing:.14em;color:#8a7a4f;margin-bottom:2px}
+h2 + .bamen{border-top:0;padding-top:0;margin-top:14px}
+p.ketsu{margin:14px 0;padding:10px 14px;border-left:4px solid #c9a44a;background:#fbf7ea;border-radius:0 10px 10px 0;font-weight:500}
+.sheet > .bamen:first-child{border-top:0;padding-top:0;margin-top:4px}
+/* 11/26 過去問の無い単元のまとめ: 区切りは場面と同じ、札は欄と同じ見た目（場面の中なので、上の余白だけ詰める） */
+.hoka.fuda{margin:14px 0 4px}
+.bamen.tangen > span:first-child{color:var(--sub)}
+/* 11/27 見本: 2 周目に回す所（過去問に出ていない単元のまとめ・章末の欄）を、題だけ出して折りたたむ */
+details.tatamu{margin:26px 0 10px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper)}
+details.tatamu > summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:10px;padding:12px 14px;font-size:15px;line-height:1.5}
+details.tatamu > summary::-webkit-details-marker{display:none}
+details.tatamu > summary:after{content:"開く";margin-left:auto;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu[open] > summary:after{content:"閉じる"}
+details.tatamu > summary .nishu{flex:none;font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff}
+details.tatamu > summary b{font-family:"Shippori Mincho",serif;font-size:16px}
+details.tatamu > summary em{font-style:normal;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu .tatamu-in{padding:0 14px 12px}
+details.tatamu .tatamu-in > p.koe:first-child{margin-top:4px}
+details.tatamu .hoka.fuda{background:#fff}
+.toc a .n{margin-left:auto}
+details.tatamu.ko{margin:14px 0 4px}
+details.tatamu.ko > summary b{font-family:inherit;font-size:14px;font-weight:700;color:var(--sub)}
+.nishu-note{margin:14px 0 0;padding:10px 14px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper);font-size:14px;line-height:1.8;color:var(--sub)}
+.nishu-note .nishu{font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff;margin-right:8px;white-space:nowrap}
+.sheet.matome > details.tatamu{margin:0}
+</style>
+<div class="bar"><div class="in"><a href="/" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">調査士</a><a href="./" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">目次</a><span>民法</span><b>表見代理</b><span class="now"></span></div><div class="prog"><i></i></div></div>
+<main>
+<header class="hero">  <script async src="https://www.googletagmanager.com/gtag/js?id=G-C34PHRSJN4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag("js", new Date());
+    gtag("config", "G-C34PHRSJN4");
+  </script>
+<div class="kick">教科書　民法</div><h1>表見代理</h1>
+<p class="sub">代理権の無い人がした契約でも、本人が責任を負うことがあります。どんなときに相手方が守られるのかを見ます。</p>
+<div class="stat"><span><b>3</b>決まり</span><span><b>3</b>過去問の肢</span><span><b>3</b>確かめ</span></div>
+</header>
+<nav class="sheet toc"><div class="t">この章の流れ</div><ol><li><a href="#b1">権限外の行為の表見代理</a></li><li><a href="#b2">基本代理権</a></li><li><a href="#b3">代理権消滅後の表見代理</a></li><li><a href="#kakomon">この章の過去問を解く<span class="n">3 肢</span></a></li></ol></nav>
+<section class="sheet" id="s1">
+<div class="bamen" id="b1"><span>場面 1</span>権限外の行為の表見代理</div><svg class="fig" viewBox="0 0 320 295" width="320" role="img" aria-label="土地を貸す代理権しかない不動産業者が、権限を越えて、土地を鈴木さんに売った" data-ketsu="佐藤さん→鈴木さん｜○｜③ 売買の効果が及ぶ" data-obi="正当な理由があれば、佐藤さんが責任を負う"><line x1="83.0" y1="40" x2="237.0" y2="40" stroke="#22262b" stroke-width="3"/><path d="M76.0,40.0 L87.0,34.5 L87.0,45.5 z" fill="#22262b"/><path d="M244.0,40.0 L233.0,45.5 L233.0,34.5 z" fill="#22262b"/><circle cx="160.0" cy="40.0" r="10" fill="#1d6b57"/><circle cx="160.0" cy="40.0" r="4.6" fill="none" stroke="#fff" stroke-width="2.2"/><text x="160.0" y="16.0" font-size="11.5" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">③ 売買の効果が及ぶ</text><line x1="80.0" y1="102.0" x2="133.8" y2="173.4" stroke="#22262b" stroke-width="2"/><path d="M138.0,179.0 L128.0,174.0 L136.0,168.0 z" fill="#22262b"/><line x1="182.0" y1="179.0" x2="226.2" y2="110.9" stroke="#c0392b" stroke-width="2" stroke-dasharray="5 4"/><path d="M230.0,105.0 L228.8,116.1 L220.4,110.7 z" fill="#c0392b"/><g fill="#f1ead8" stroke="#333" stroke-width="1.3"><circle cx="52.0" cy="33" r="8.5"/><path d="M37.0,60 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="52.0" y="78.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">佐藤さん</text><text x="52.0" y="93.0" font-size="10.5" text-anchor="middle" fill="#6b7078">本人</text><g fill="#f6dcc8" stroke="#333" stroke-width="1.3"><circle cx="160.0" cy="184" r="8.5"/><path d="M145.0,211 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="160.0" y="229.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">不動産業者</text><text x="160.0" y="244.0" font-size="10.5" text-anchor="middle" fill="#6b7078">代理人（貸す代理権だけ）</text><g fill="#e6efd8" stroke="#333" stroke-width="1.3"><circle cx="268.0" cy="33" r="8.5"/><path d="M253.0,60 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="268.0" y="78.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">鈴木さん</text><text x="268.0" y="93.0" font-size="10.5" text-anchor="middle" fill="#6b7078">相手方</text><rect x="230.5" y="100" width="87.5" height="19" rx="9.5" fill="#eef5f1" stroke="#1d6b57" stroke-width="1.2"/><text x="274.2" y="113.5" font-size="10.5" text-anchor="middle" font-weight="700" fill="#1d6b57">正当な理由あり</text><text x="98.0" y="144.5" font-size="11.5" text-anchor="end" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">① 貸す代理権</text><text x="217.0" y="146.0" font-size="11.5" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#c0392b">② 土地を売る</text><text x="217.0" y="161.0" font-size="10.5" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#c0392b">代理権の範囲の外</text><rect x="6" y="259" width="308" height="30" rx="8" fill="#f6f4ef"/><text x="16.0" y="278.5" font-size="10.5" font-weight="700" fill="#6b7078">結論</text><text x="179.0" y="279.0" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">正当な理由があれば、佐藤さんが責任を負う</text></svg><p class="koe">佐藤さんは、町はずれの土地を人に貸すことを、不動産業者に頼み、貸す手続のために、実印（役所に届け出た印鑑）を預けました。不動産業者が持っているのは、土地を貸す代理権だけです。ところが、不動産業者は、佐藤さんの代理人として、この土地を鈴木さんに売る契約をしてしまいました。</p><p class="koe">鈴木さんは、不動産業者が佐藤さんの実印を持っていたので、売る代理権もあると信じました。そう信じたことには、もっともな理由（正当な理由）がありました。佐藤さんは、「不動産業者が売ってしまうとは、思いもしなかった。私に落ち度は無い」と言っています。佐藤さんは、この契約について責任を負うでしょうか。</p><p class="ketsu">負います。鈴木さんには、不動産業者に権限があると信じる正当な理由があります。そのときは、佐藤さんに過失が無くても、佐藤さんは責任を負います。</p><p class="koe">土地を売る代理権は、不動産業者にはありません。売る契約については、不動産業者は無権代理人です。本来なら、佐藤さんが追認しない限り、契約は佐藤さんに効力を生じません（無権代理の章）。</p><p class="koe">それでも、この場面では、佐藤さんが責任を負います。佐藤さんは、不動産業者に貸す代理権を与え、実印まで預けていました。鈴木さんから見れば、不動産業者は、売る代理権も持っているように見えます。</p><p class="koe">本人が、代理権があるように見えるもとを作っていて、相手方がそう信じたのも無理がないときは、無権代理でも、本人が責任を負います。これを<b>表見代理</b>と呼びます。</p><p class="koe">表見代理には、3 つの型があります。</p><dl class="kotoba narabe"><dt>代理権授与の表示による表見代理</dt><dd>本人が、「この人に代理権を与えた」と相手方に示していた。</dd><dt>権限外の行為の表見代理</dt><dd>代理人が、与えられた権限を越えた。</dd><dt>代理権消滅後の表見代理</dt><dd>代理権が消えた後に、代理人として行為した。</dd></dl><p class="koe">この場面は、2 つ目の、権限外の行為の表見代理です。3 つ目は場面 3 で見ます。1 つ目は、2 周目に見ます。</p><p class="koe">次の決まりの「要件」は、成り立つための条件のことです。</p><div class="rule" id="minpo-sosoku-hyoken-seito-riyu-110">権限外の行為の表見代理の要件は権限外の行為と第三者に権限があると信ずべき正当な理由であり、本人の過失は要件ではない。<details class="meta"><summary><a href="../jobun/minpo110.html" target="_blank" rel="noopener" title="民法110条">民法110条</a>・<a href="../jobun/minpo109.html" target="_blank" rel="noopener" title="民法109条1項">民法109条1項</a>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="../quiz.html?start=R3-1-ウ&mode=year" target="_blank" rel="noopener">R3-1-ウ</a>　Bが、Aから与えられていた代理権限を越えて、Aの代理人としてCとの間で契約を締結した場合において、CがBに権限があると信ずべき正当な理由があるが、Cがそのように信ずるに至ったことについてAに過失がないときは、Aは、Bの行為について、表見代理による責任を負わない。 <span class="ans x">✕</span></li></ul></details></div><div class="back"><b>どちらの責任が大きいか</b>：不動産業者に代理権を与えたのは、佐藤さんです。その範囲を越えられた危険は、正当な理由があった鈴木さんではなく、佐藤さんの側で負います。</div><div class="q"><b>確かめ</b><div>鈴木さんが、家を貸す代理権だけを与えた代理人に実印を預けたところ、代理人は家を売ってしまった。買主に正当な理由があっても、鈴木さんに落ち度が無ければ、鈴木さんは責任を負わない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。本人の過失は要件ではありません。相手方に権限があると信じる正当な理由があれば、鈴木さんは責任を負います。</div></div><div class="bamen" id="b2"><span>場面 2</span>基本代理権</div><svg class="fig" viewBox="0 0 320 313" width="320" role="img" aria-label="何の代理権も無い不動産業者が、佐藤さんの代理人として、土地を鈴木さんに売った" data-ketsu="佐藤さん→鈴木さん｜✕｜売買の効果は及ばない" data-obi="鈴木さんに正当な理由があっても、佐藤さんは責任を負わない"><line x1="83.0" y1="40" x2="237.0" y2="40" stroke="#22262b" stroke-width="3"/><path d="M76.0,40.0 L87.0,34.5 L87.0,45.5 z" fill="#22262b"/><path d="M244.0,40.0 L233.0,45.5 L233.0,34.5 z" fill="#22262b"/><circle cx="160.0" cy="40.0" r="10" fill="#c0392b"/><path d="M155.8,35.8 l8.4,8.4 M164.2,35.8 l-8.4,8.4" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><text x="160.0" y="16.0" font-size="11.5" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">売買の効果は及ばない</text><line x1="80.0" y1="102.0" x2="133.8" y2="173.4" stroke="#c0392b" stroke-width="2" stroke-dasharray="5 4"/><path d="M138.0,179.0 L128.0,174.0 L136.0,168.0 z" fill="#c0392b"/><line x1="182.0" y1="179.0" x2="226.2" y2="110.9" stroke="#c0392b" stroke-width="2" stroke-dasharray="5 4"/><path d="M230.0,105.0 L228.8,116.1 L220.4,110.7 z" fill="#c0392b"/><g fill="#f1ead8" stroke="#333" stroke-width="1.3"><circle cx="52.0" cy="33" r="8.5"/><path d="M37.0,60 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="52.0" y="78.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">佐藤さん</text><text x="52.0" y="93.0" font-size="10.5" text-anchor="middle" fill="#6b7078">本人</text><g fill="#f6dcc8" stroke="#333" stroke-width="1.3"><circle cx="160.0" cy="184" r="8.5"/><path d="M145.0,211 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="160.0" y="229.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">不動産業者</text><text x="160.0" y="244.0" font-size="10.5" text-anchor="middle" fill="#6b7078">代理権は何も無い</text><g fill="#e6efd8" stroke="#333" stroke-width="1.3"><circle cx="268.0" cy="33" r="8.5"/><path d="M253.0,60 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="268.0" y="78.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">鈴木さん</text><text x="268.0" y="93.0" font-size="10.5" text-anchor="middle" fill="#6b7078">相手方</text><rect x="230.5" y="100" width="87.5" height="19" rx="9.5" fill="#eef5f1" stroke="#1d6b57" stroke-width="1.2"/><text x="274.2" y="113.5" font-size="10.5" text-anchor="middle" font-weight="700" fill="#1d6b57">正当な理由あり</text><text x="98.0" y="144.5" font-size="11.5" text-anchor="end" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#c0392b">代理権は無い</text><text x="217.0" y="146.0" font-size="11.5" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#c0392b">① 土地を売る</text><rect x="6" y="259" width="308" height="48" rx="8" fill="#f6f4ef"/><text x="16.0" y="278.5" font-size="10.5" font-weight="700" fill="#6b7078">結論</text><text x="179.0" y="279.0" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">鈴木さんに正当な理由があっても、</text><text x="179.0" y="297.0" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">佐藤さんは責任を負わない</text></svg><p class="koe">佐藤さんは、町はずれに土地を持っています。不動産業者は、佐藤さんから何の代理権も与えられていないのに、佐藤さんの家から実印（役所に届け出た印鑑）を勝手に持ち出し、佐藤さんの代理人として、この土地を鈴木さんに売る契約をしました。</p><p class="koe">鈴木さんは、不動産業者が佐藤さんの実印を持っていたので、売る代理権があると信じました。そう信じたことには、もっともな理由（正当な理由）がありました。鈴木さんは、権限外の行為の表見代理を理由に、佐藤さんに責任を求めることができるでしょうか。</p><p class="ketsu">できません。何の代理権も与えられていない人の行為には、相手方に正当な理由があっても、権限外の行為の表見代理は成り立ちません。</p><p class="koe">権限外の行為の表見代理のもとになる、本人が代理人に与えていた代理権を、<b>基本代理権</b>と呼びます。不動産業者には、基本代理権がありません。越えるもとになる権限が無いので、権限外の行為にはなりません。</p><div class="rule" id="minpo-sosoku-hyoken-kihon-dairiken-110">何らの代理権も与えられていない者の行為には、権限外の行為についての表見代理は成立しない。<details class="meta"><summary><a href="../jobun/minpo110.html" target="_blank" rel="noopener" title="民法110条">民法110条</a>・<a href="../jobun/minpo109.html" target="_blank" rel="noopener" title="民法109条1項">民法109条1項</a>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="../quiz.html?start=H29-1-イ&mode=year" target="_blank" rel="noopener">H29-1-イ</a>　Aから何らの代理権も与えられていないBが、Aのためにすることを示して、A所有の不動産をCに売却した場合において、Cが、Bに売買契約を締結する代理権があると信じ、そのように信じたことに正当な理由があるときは、表見代理が成立する。 <span class="ans x">✕</span></li></ul></details></div><div class="q"><b>確かめ</b><div>何の代理権も持たない人が、伊藤さんの実印を勝手に持ち出し、伊藤さんの代理人として土地を売った。買主が信じたことに正当な理由があっても、権限外の行為の表見代理は成り立たない。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。権限外の行為の表見代理には、もとになる代理権（基本代理権）が要ります。何の代理権も無い人の行為には、成り立ちません。</div></div><div class="bamen" id="b3"><span>場面 3</span>代理権消滅後の表見代理</div><svg class="fig" viewBox="0 0 320 313" width="320" role="img" aria-label="佐藤さんが不動産業者との委任を解除したあとで、不動産業者が、土地を鈴木さんに売った" data-ketsu="佐藤さん→鈴木さん｜○｜③ 売買の効果が及ぶ" data-obi="佐藤さんは、鈴木さんからの引渡しの請求を断れない"><line x1="83.0" y1="40" x2="237.0" y2="40" stroke="#22262b" stroke-width="3"/><path d="M76.0,40.0 L87.0,34.5 L87.0,45.5 z" fill="#22262b"/><path d="M244.0,40.0 L233.0,45.5 L233.0,34.5 z" fill="#22262b"/><circle cx="160.0" cy="40.0" r="10" fill="#1d6b57"/><circle cx="160.0" cy="40.0" r="4.6" fill="none" stroke="#fff" stroke-width="2.2"/><text x="160.0" y="16.0" font-size="11.5" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">③ 売買の効果が及ぶ</text><line x1="80.0" y1="102.0" x2="133.8" y2="173.4" stroke="#22262b" stroke-width="2"/><path d="M138.0,179.0 L128.0,174.0 L136.0,168.0 z" fill="#22262b"/><line x1="182.0" y1="179.0" x2="226.2" y2="110.9" stroke="#c0392b" stroke-width="2" stroke-dasharray="5 4"/><path d="M230.0,105.0 L228.8,116.1 L220.4,110.7 z" fill="#c0392b"/><g fill="#f1ead8" stroke="#333" stroke-width="1.3"><circle cx="52.0" cy="33" r="8.5"/><path d="M37.0,60 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="52.0" y="78.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">佐藤さん</text><text x="52.0" y="93.0" font-size="10.5" text-anchor="middle" fill="#6b7078">本人</text><g fill="#f6dcc8" stroke="#333" stroke-width="1.3"><circle cx="160.0" cy="184" r="8.5"/><path d="M145.0,211 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="160.0" y="229.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">不動産業者</text><text x="160.0" y="244.0" font-size="10.5" text-anchor="middle" fill="#6b7078">代理権が消えた</text><g fill="#e6efd8" stroke="#333" stroke-width="1.3"><circle cx="268.0" cy="33" r="8.5"/><path d="M253.0,60 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="268.0" y="78.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">鈴木さん</text><text x="268.0" y="93.0" font-size="10.5" text-anchor="middle" fill="#6b7078">相手方</text><rect x="238.0" y="100" width="77.0" height="19" rx="9.5" fill="#eef5f1" stroke="#1d6b57" stroke-width="1.2"/><text x="276.5" y="113.5" font-size="10.5" text-anchor="middle" font-weight="700" fill="#1d6b57">善意・無過失</text><text x="98.0" y="144.5" font-size="11.5" text-anchor="end" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">① 委任を解除</text><text x="217.0" y="146.0" font-size="11.5" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#c0392b">② 土地を売る</text><text x="217.0" y="161.0" font-size="10.5" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#c0392b">代理権が消えた後</text><rect x="6" y="259" width="308" height="48" rx="8" fill="#f6f4ef"/><text x="16.0" y="278.5" font-size="10.5" font-weight="700" fill="#6b7078">結論</text><text x="179.0" y="279.0" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">佐藤さんは、鈴木さんからの</text><text x="179.0" y="297.0" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">引渡しの請求を断れない</text></svg><p class="koe">佐藤さんは、町はずれの土地を売ることを、不動産業者に頼みました。不動産業者は、佐藤さんの委任による代理人です。ところが、佐藤さんは考えを変え、その委任を解除しました。そのあとで、不動産業者は、佐藤さんの代理人として、この土地を鈴木さんに売る契約をしました。</p><p class="koe">鈴木さんは、委任が解除されたことを知らず、知らないことに過失もありませんでした。鈴木さんは、佐藤さんに、土地を引き渡すよう求めました。佐藤さんは、「不動産業者の代理権は、もう消えていた」と言って、断ることができるでしょうか。</p><p class="ketsu">断れません。佐藤さんは、過失なく知らなかった鈴木さんには、代理権が消えたことを対抗できません（主張できません）。</p><p class="koe">委任による代理権は、委任が解除されると消えます。次の箱には、破産手続開始の決定（借金を払えなくなった人の財産を、裁判所の手続で清算し始める決定）も出てきます。</p><div class="rule saikei">委任による代理権は委任の終了によっても消滅するから、本人（委任者）が破産手続開始の決定を受けたときや、委任が解除されたときにも消滅する。<div class="meta"><a href="../jobun/minpo111.html" target="_blank" rel="noopener" title="民法111条2項">民法111条2項</a>・<span title="民法653条2号">民法653条2号</span>・<span title="民法651条1項">民法651条1項</span>　<span class="sk">くわしくは 復代理・代理権の消滅の章（過去問に出ていない決まり）</span></div></div><p class="koe">代理権が消えた後の不動産業者は、代理権の無い人です。それでも、佐藤さんが前に与えていた代理権の範囲内の行為で、鈴木さんが善意で過失も無ければ、代理権消滅後の表見代理として、佐藤さんが責任を負います。</p><div class="rule" id="minpo-sosoku-dairiken-shometsu-112-1">代理権の消滅後にされた代理行為について、本人は、善意でかつ過失がない第三者に消滅の事実を対抗することができない。<details class="meta"><summary><a href="../jobun/minpo112.html" target="_blank" rel="noopener" title="民法112条1項">民法112条1項</a>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="../quiz.html?start=H18-1-3&mode=year" target="_blank" rel="noopener">H18-1-3</a>　<span class="ctx">Aは、Bから、B所有の甲土地を売却することについての代理権の授与を受け、Cとの間で、甲土地を1億円で売り渡す旨の売買契約（本件契約）を締結した。この場合に関する。</span> Aが、Bから授与された代理権が消滅した後に、Bの代理人として本件契約を締結した場合、Bは、Cが代理権の消滅を過失なく知らなかったとしても、Cからの本件契約の履行請求を拒絶することができる。 <span class="ans x">✕</span></li></ul></details></div><div class="q"><b>確かめ</b><div>田中さんが、土地を売る委任を解除したあとで、元の代理人がその土地を売った。買主が解除を過失なく知らなかったときは、田中さんは、代理権が消えたことを買主に対抗できない。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。代理権の消滅は、善意で過失の無い相手方には対抗できません。代理権消滅後の表見代理として、田中さんが責任を負います。</div></div></section>
+<section class="sheet matome"><h2 data-t="まとめ"><span class="num">✓</span>この章のまとめ</h2><div class="shiten"><h3>この章を通して</h3><ol><li><b>表見代理は、無権代理なのに、本人が責任を負う場合。</b>本人が与えた代理権を越えた行為や、本人が与えていた代理権が消えた後の行為でも、相手方に正当な理由があるか、相手方が過失なく消滅を知らなかったなら、本人が責任を負います。</li><li><b>もとになる代理権が無ければ、権限外の行為の表見代理は成り立たない。</b>何の代理権も与えられていない人の行為には、相手方に正当な理由があっても、成り立ちません。</li><li><b>本人に落ち度が無くても、責任を負う。</b>権限外の行為の表見代理の条件は、権限外の行為と、相手方の正当な理由の二つだけです。本人の過失は、条件ではありません。</li><li><b>相手方の条件は、型によって言い方が違う。</b>権限外の行為では「正当な理由」、代理権の消滅後では「善意で過失が無い」ことです。</li></ol></div><table class="c2"><tr><th>場面</th><th>結論</th></tr><tr><th>権限外の行為</th><td>相手方に正当な理由があれば、本人が責任を負う。本人の過失は要件ではない</td></tr><tr><th>基本代理権</th><td>何の代理権も無い人の行為には、権限外の行為の表見代理は成り立たない</td></tr><tr><th>代理権の消滅後</th><td>善意無過失の相手方に、本人は代理権の消滅を対抗できない</td></tr></table><p>権限外の行為と、代理権の消滅後の 2 つの型を、並べておきます。</p><table class="c3"><tr><th>型</th><th>本人がしたこと</th><th>相手方の条件</th></tr><tr><th>権限外の行為</th><td>何かの代理権を与えた</td><td>権限があると信ずべき正当な理由</td></tr><tr><th>代理権の消滅後</th><td>前に代理権を与えていた</td><td>消滅を知らず、過失も無い</td></tr></table><details class="tatamu"><summary><span class="nishu">2 周目</span><b>出ていない決まり</b><em>決まり 8</em></summary><div class="tatamu-in"><div class="hoka fuda"><p>次の決まりは、これまでの過去問には出ていません。</p><ul><li id="mt-sosoku-hyoken-109-1">第三者に対して他人に代理権を与えた旨を表示した者は、その代理権の範囲内でその他人が第三者とした行為について責任を負うが、第三者がその他人に代理権が与えられていないことを知り、又は過失によって知らなかったときは、責任を負わない。 <span class="src"><a href="../jobun/minpo109.html" target="_blank" rel="noopener" title="民法109条1項">民法109条1項</a></span></li><li id="mt-sosoku-hyoken-hanigai-seito-riyu">代理権授与の表示による表見代理又は代理権消滅後の表見代理であれば本人が責任を負うべき場合に、その他人が代理権の範囲外の行為をしたときは、第三者がその行為について代理権があると信ずべき正当な理由があるときに限り、本人は責任を負う。 <span class="src"><a href="../jobun/minpo109.html" target="_blank" rel="noopener" title="民法109条2項">民法109条2項</a>・<a href="../jobun/minpo112.html" target="_blank" rel="noopener" title="民法112条2項">民法112条2項</a></span></li><li id="mh-sosoku-110-kohou-dairiken">印鑑証明書の下付申請のような単なる公法上の行為についての代理権は、権限外の行為の表見代理の基本代理権に当たらない（私法上の取引行為の一環としてされる登記申請などの代理権は別）。 <span class="src"><a href="../jobun/minpo110.html" target="_blank" rel="noopener" title="民法110条">民法110条</a>・<span title="最判昭39.4.2">最判昭39.4.2</span></span></li><li id="mt-sosoku-110-jijitsu-koi">金員の借入れの勧誘のような事実行為をする権限は、特段の事由がない限り、権限外の行為の表見代理の基本代理権とならない。 <span class="src"><a href="../jobun/minpo110.html" target="_blank" rel="noopener" title="民法110条">民法110条</a>・<span title="最判昭35.2.19">最判昭35.2.19</span></span></li><li id="mh-sosoku-110-hotei-dairi">権限外の行為の表見代理の規定は、法定代理にも適用される。 <span class="src"><a href="../jobun/minpo110.html" target="_blank" rel="noopener" title="民法110条">民法110条</a>・<span title="大連判昭17.5.20">大連判昭17.5.20</span></span></li><li id="mt-sosoku-110-tentokusha">権限外の行為の表見代理で正当な理由が問われる第三者は代理行為の直接の相手方であり、代理人が権限を越えて約束手形を振り出した場合に受取人が正当な理由を有しないときは、その後の手形所持人が正当な理由を有していても、本人は責任を負わない。 <span class="src"><a href="../jobun/minpo110.html" target="_blank" rel="noopener" title="民法110条">民法110条</a>・<span title="最判昭36.12.12">最判昭36.12.12</span></span></li><li id="mt-sosoku-mukendairinin-mukashitsu">無権代理人の責任は無過失責任であり、無権代理人は過失がなくても責任を負う。 <span class="src"><a href="../jobun/minpo117.html" target="_blank" rel="noopener" title="民法117条1項">民法117条1項</a>・<span title="最判昭62.7.7">最判昭62.7.7</span></span></li><li id="mt-sosoku-hyoken-mukendairinin-sekinin-sentaku">相手方は、表見代理を主張しないで直ちに無権代理人の責任を追及することができ、無権代理人は表見代理の成立を主張して自己の責任を免れることはできない。 <span class="src"><a href="../jobun/minpo117.html" target="_blank" rel="noopener" title="民法117条1項">民法117条1項</a>・<span title="最判昭62.7.7">最判昭62.7.7</span></span></li></ul></div></div></details></section>
+<section class="sheet kakomon" id="kakomon"><h2 data-t="過去問"><span class="num">問</span>この章の過去問を解く</h2><p class="koe">この章の決まりから出た過去問は 3 肢です（H18〜R3）。◯か✕かを選ぶと、答えと、元になる決まりが出ます。</p><div class="q"><b>R3-1-ウ</b><div>Bが、Aから与えられていた代理権限を越えて、Aの代理人としてCとの間で契約を締結した場合において、CがBに権限があると信ずべき正当な理由があるが、Cがそのように信ずるに至ったことについてAに過失がないときは、Aは、Bの行為について、表見代理による責任を負わない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">権限外の行為の表見代理の要件は権限外の行為と第三者に権限があると信ずべき正当な理由であり、本人の過失は要件ではない。</span><a class="ap" href="../quiz.html?start=R3-1-ウ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H29-1-イ</b><div>Aから何らの代理権も与えられていないBが、Aのためにすることを示して、A所有の不動産をCに売却した場合において、Cが、Bに売買契約を締結する代理権があると信じ、そのように信じたことに正当な理由があるときは、表見代理が成立する。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">何らの代理権も与えられていない者の行為には、権限外の行為についての表見代理は成立しない。</span><a class="ap" href="../quiz.html?start=H29-1-イ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H18-1-3</b><div><span class="ctx">Aは、Bから、B所有の甲土地を売却することについての代理権の授与を受け、Cとの間で、甲土地を1億円で売り渡す旨の売買契約（本件契約）を締結した。この場合に関する。</span> Aが、Bから授与された代理権が消滅した後に、Bの代理人として本件契約を締結した場合、Bは、Cが代理権の消滅を過失なく知らなかったとしても、Cからの本件契約の履行請求を拒絶することができる。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">代理権の消滅後にされた代理行為について、本人は、善意でかつ過失がない第三者に消滅の事実を対抗することができない。</span><a class="ap" href="../quiz.html?start=H18-1-3&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div></section>
+<div class="foot"><a class="prev" href="c55_16.html"><small>前</small>無権代理</a><a class="next" href="c55_18.html"><small>次の章</small>無権代理と相続</a></div>
+
+<section class="sheet koe-box" id="koe">
+<style>
+.koe-box{margin-top:28px}
+.koe-box h2{font-family:var(--serif);font-size:18px;margin:0 0 6px}
+.koe-box p{font-size:14px;color:var(--sub);margin:0 0 10px}
+.koe-box textarea{width:100%;min-height:96px;font:inherit;font-size:15px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);resize:vertical}
+.koe-box button{margin-top:8px;font:inherit;font-weight:700;font-size:14px;padding:8px 18px;border-radius:999px;border:1px solid var(--green);background:var(--green);color:#fff;cursor:pointer}
+.koe-box button:disabled{opacity:.5}
+.koe-box .st{font-size:13px;color:var(--sub);margin-top:6px;min-height:1.4em}
+a[data-mada]{pointer-events:none;opacity:.55}
+a[data-mada] small:after{content:"（準備中）"}
+</style>
+<h2>分かりにくい所を教えてください</h2>
+<p>お試し版です。分かりにくかった所、言葉が引っかかった所があれば、場面の番号を添えて送ってください（名前は要りません）。</p>
+<form id="koe-form"><textarea id="koe-t" maxlength="500" placeholder="例）場面 2 の「〜」が分かりにくい"></textarea><br><button id="koe-b" type="submit">送る</button><div class="st" id="koe-s" aria-live="polite"></div></form>
+<script>
+(function(){
+  var f=document.getElementById('koe-form'),t=document.getElementById('koe-t'),b=document.getElementById('koe-b'),s=document.getElementById('koe-s');
+  f.addEventListener('submit',function(e){e.preventDefault();var v=t.value.trim();if(!v){s.textContent='書いてから送ってください。';return;}
+    b.disabled=true;s.textContent='送信中…';
+    fetch('https://script.google.com/macros/s/AKfycbykTsPoM-VFHtSWZUmS-TTqZyi7gtJd637B94mw5i_rDgeNtd6_XCRLLTQQ7Z6Fj_x9/exec',{method:'POST',mode:'no-cors',body:new URLSearchParams({questionId:'教科書-c55_17',comment:v.slice(0,500)})})
+      .then(function(){t.value='';s.textContent='送りました。ありがとうございます。';if(window.gtag)gtag('event','kyokasho_koe',{chapter:'c55_17'});})
+      .catch(function(){s.textContent='送れませんでした。通信状態を確かめて、もう一度お試しください。';b.disabled=false;});});
+  document.querySelectorAll('.q button').forEach(function(x){x.addEventListener('click',function(){var q=x.closest('.q');if(q.dataset.sent)return;q.dataset.sent='1';
+    if(window.gtag)gtag('event','kyokasho_kakunin',{chapter:'c55_17',seikai:x.hasAttribute('data-ok')?'1':'0'});});});
+})();
+</script>
+</section>
+</main>
+<script>window.YG={"alias": {"善意": "zeni-akui", "第三者": "daisansha", "対抗": "taiko", "代理権": "dairinin-dairiken", "代理人": "dairinin-dairiken", "過失": "kashitsu", "履行": "riko", "動産": "fudosan-dosan", "無権代理": "mukendairi", "無権代理人": "mukendairi", "追認": "tsuinin", "善意無過失": "zeni-akui", "引渡し": "hikiwatashi", "権限外の行為": "hyoken-dairi", "代理行為": "dairinin-dairiken", "所持": "senyu", "無過失": "zeni-akui", "委任による代理人": "nini-dairinin", "所持人": "teito-shoken", "破産手続開始の決定": "hasan-tetsuzuki-kaishi-no-kettei", "破産": "k:破産", "私法": "k:私法", "代理": "dairinin-dairiken", "対抗する": "k:対抗する", "契約": "k:契約", "本人": "k:本人", "正当な理由": "k:正当な理由", "法定代理": "k:法定代理", "復代理": "k:復代理", "代理権授与の表示による表見代理": "k:代理権授与の表示による表見代理", "権限外の行為の表見代理": "k:権限外の行為の表見代理", "代理権消滅後の表見代理": "k:代理権消滅後の表見代理", "基本代理権": "k:基本代理権", "無過失責任": "k:無過失責任"}, "ent": {"zeni-akui": {"t": "善意・悪意", "m": "善意は「その事実を知らないこと」、悪意は「知っていること」。良い悪いの意味ではない。善意無過失は、知らなかったことに落ち度もないこと。", "e": "詐欺による取消しは、取消し前に現れた善意でかつ過失がない第三者には対抗できない（民法96条3項）。強迫の取消しは善意の第三者にも対抗できる。代理人が契約したときの善意・悪意は代理人について判断する（民法101条1項）。", "c": "c55_12.html", "ct": "12 章「心裡留保・虚偽表示」"}, "tsuinin": {"t": "追認", "m": "取り消せる行為や無権代理を、後から「それでよい」と認めて確定させること。追認すると以後は取り消せない。", "e": "制限行為能力者の行為を法定代理人が追認する。無権代理を本人が追認する（民法113条）。追認できる時以後に履行を請求したり給付を受けたりすると追認したものとみなされる（民法125条）。無効な行為の追認は新たな行為をしたものとみなされ、初めから有効にはならない（民法119条）。", "c": "c55_03.html", "ct": "3 章「未成年者」"}, "hyoken-dairi": {"t": "表見代理", "m": "本当は代理権が無いのに、あるように見える事情を本人が作った場合に、それを信じた相手方を守るため本人に効力を及ぼす仕組み。代理権授与の表示、権限外の行為、代理権消滅後の三つの型がある。", "e": "代理権が消えた後に元代理人が契約し、相手方が消滅を過失なく知らなかったときは本人は責任を免れない（民法112条1項）。何の代理権も無い者の行為には権限外の表見代理は成立しない。"}, "hasan-tetsuzuki-kaishi-no-kettei": {"t": "破産手続開始の決定", "m": "破産法に出てくる決定。これを受けて復権を得ない者は、調査士になれない。", "e": "決定を受けても、復権を得れば調査士となる資格を失わない。調査士法人は、破産手続開始の決定を受けた時に、所属するすべての調査士会を退会する。"}, "kashitsu": {"t": "過失", "m": "落ち度のこと。条文には「知り、又は過失によって知らなかった」のように、知らなかったことの落ち度を問う形で出てくる。", "e": "詐欺による取消しは、善意でかつ過失がない第三者に対抗できない。重大な過失による錯誤は原則取り消せないが、相手方が錯誤を知り、又は重大な過失で知らなかったときは取り消せる。代理人がした意思表示で過失が問題になるときは、代理人について決める。", "c": "c55_01.html", "ct": "1 章「民法の基本原則」"}, "hikiwatashi": {"t": "引渡し", "m": "物を相手に渡すこと。動産の対抗要件の引渡しには、手元に置いたまま以後は相手のために保管する形（占有改定）も含まれる。", "e": "動産の物権の譲渡は、引渡しが無いと第三者に対抗できない。先に占有改定で引渡しを受けた譲受人が、所有権を対抗できる。所有者は、権限なく物を占有する人に、所有権に基づいて引渡しを求められる。", "c": "c55_11.html", "ct": "11 章「法律行為」"}, "teito-shoken": {"t": "抵当証券", "m": "土地・建物・地上権を目的とする抵当権を持つ者の申請で、その登記を管轄する登記所が交付する証券（抵当証券法1条1項）。抵当証券の譲渡は裏書による。", "e": "表示に関する登記では、承諾を証する情報の場面で出る。合体前の建物に抵当証券が発行されている抵当権の登記があり、それが合体後も存続するときは、抵当権の登記名義人の承諾だけでは足りず、抵当証券の所持人又は裏書人の承諾を証する情報と、抵当証券そのものも提供する。"}, "dairinin-dairiken": {"t": "代理人・代理権", "m": "代理人は、本人に代わって行為をする人で、その権限を代理権という。代理人が代理権の範囲内でした行為（代理行為）は、本人について効果を生じる。", "e": "民法では、本人の死亡や、代理人の死亡・後見開始の審判で代理権が消える。本人が後見開始の審判を受けても、代理権は消えない。代理人が自分や第三者の利益のために代理権を使い、相手方がそれを知り又は知り得たときは、無権代理とみなす。", "c": "c55_14b.html", "ct": "16 章「詐欺・強迫」"}, "riko": {"t": "履行", "m": "義務（債務）を実際に果たすこと。", "e": "他人の代理人として契約をした人は、代理権の証明も本人の追認も無いときは、相手方の選択で履行か損害賠償の責任を負う。遺産分割協議で負担した債務を一人が履行しなくても、それを理由に他の相続人は協議を解除できない。", "c": "c55_16.html", "ct": "21 章「無権代理」"}, "taiko": {"t": "対抗", "m": "自分の権利を相手に対して主張して通すこと。「登記がなければ第三者に対抗できない」は、登記を備えていないと、その権利を第三者に向かって主張できないという意味。", "e": "AがBに土地を売り、その後Cにも売って C が先に登記したときは、BはCに所有権を対抗できない（民法177条）。無権原の占有者や前の所有者は「第三者」に当たらないので、登記が無くても対抗できる。", "c": "c55_06.html", "ct": "6 章「制限行為能力者の相手方の保護」"}, "daisansha": {"t": "第三者", "m": "当事者以外の人。ただし条文ごとに範囲が違う。民法177条の「第三者」は、登記が無いことを主張する正当な利益のある人に限られ、無権原の占有者や前の所有者は含まない。", "e": "AからBへの売買の後にAから同じ土地を買ったCは177条の第三者（Bは登記がないと負ける）。土地を不法に占有しているDは第三者でない（Bは登記がなくても明渡しを請求できる）。", "c": "c55_06.html", "ct": "6 章「制限行為能力者の相手方の保護」"}, "senyu": {"t": "占有", "m": "物を自分のために事実上支配していること。所有権があるかどうかとは別。占有そのものが法律で守られ、占有の訴えや取得時効の土台になる。", "e": "借りて住んでいる人も占有者。占有者は所有の意思・善意・平穏・公然が推定される（民法186条）。前の占有者の占有を自分の占有に足して主張できるが、その瑕疵（悪意など）も引き継ぐ（民法187条）。"}, "mukendairi": {"t": "無権代理", "m": "代理権が無いのに代理人として契約をすること。本人が追認しなければ本人に効力は生じない。追認されるまでは宙ぶらりんで、相手方は取り消せる。", "e": "Bが代理権も無いのにAの代理人としてAの土地をCに売った場合、Aが追認すれば有効、拒絶すれば無効。Bが後にAを単独で相続すると追認を拒絶できない。無権代理人は相手方に履行または損害賠償の責任を負う（民法117条）。", "c": "c55_16.html", "ct": "21 章「無権代理」"}, "nini-dairinin": {"t": "任意代理人", "m": "本人から委任を受けて代理人になった人。条文では「委任による代理人」ともいう。", "e": "任意代理人は、本人の許諾を得たときか、やむを得ない事由があるときでなければ、復代理人を選べない。登記の申請の委任による代理人の権限は、本人が死亡しても消えない。", "c": "c55_15.html", "ct": "18 章「代理」"}, "fudosan-dosan": {"t": "不動産・動産", "m": "不動産は、民法では土地とその定着物、不動産登記法では土地か建物をいう。動産は不動産と区別される物で、民法の加工の規定は動産についてのもの。", "e": "建物に改装を加えても加工の規定は使えず、改装部分は建物の所有者のものになる。動産の物権の譲渡は、引渡しが無いと第三者に対抗できない。", "c": "c55_10.html", "ct": "10 章「物」"}, "k:破産": {"t": "破産", "m": "借金を払えなくなった人の財産を、裁判所の手続で整理して、債権者に公平に分けること。"}, "k:私法": {"t": "私法", "m": "個人や会社どうしの関係を定める法律を、まとめて私法と呼びます。", "c": "c55_00.html", "ct": "0 章「民法の全体像」"}, "k:対抗する": {"t": "対抗する", "m": "自分の権利を、相手に主張して認めさせることです。高橋さんは、鈴木さんに「この土地は私のものです」と言えます。", "c": "c55_06.html", "ct": "6 章「制限行為能力者の相手方の保護」"}, "k:契約": {"t": "契約", "m": "契約は、申込みと承諾という、向かい合う二つの意思表示が合うことで成り立つ法律行為です。", "c": "c55_11.html", "ct": "11 章「法律行為」"}, "k:本人": {"t": "本人", "m": "代わりに法律行為をしてもらう人を本人、本人に代わって法律行為をする人を代理人と呼びます。", "c": "c55_14b.html", "ct": "16 章「詐欺・強迫」"}, "k:正当な理由": {"t": "正当な理由", "m": "もっともな理由。", "c": "c55_14c.html", "ct": "17 章「意思表示の到達と受領能力」"}, "k:法定代理": {"t": "法定代理", "m": "本人が頼むのではなく、法律の定めで代理権が生じる代理を、法定代理と呼びます。", "c": "c55_15.html", "ct": "18 章「代理」"}, "k:復代理": {"t": "復代理", "m": "代理人が、自分に任された行為をさせるために、さらに代理人を選ぶことを復代理と呼び、選ばれた人を復代理人と呼びます。", "c": "c55_15c.html", "ct": "20 章「復代理・代理権の消滅」"}, "k:代理権授与の表示による表見代理": {"t": "代理権授与の表示による表見代理", "m": "本人が、「この人に代理権を与えた」と相手方に示していたときの表見代理。"}, "k:権限外の行為の表見代理": {"t": "権限外の行為の表見代理", "m": "代理人が、与えられた権限を越えて行為したときの表見代理。"}, "k:代理権消滅後の表見代理": {"t": "代理権消滅後の表見代理", "m": "代理権が消えた後に、代理人として行為したときの表見代理。"}, "k:基本代理権": {"t": "基本代理権", "m": "権限外の行為の表見代理のもとになる、本人が代理人に与えていた代理権を、基本代理権と呼びます。"}, "k:無過失責任": {"t": "無過失責任", "m": "落ち度（過失）が無くても負う責任。"}}, "skip": ["不動産", "一不動産一登記記録", "非課税"]}</script>
+<script>document.querySelectorAll('.q button').forEach(b=>b.addEventListener('click',()=>{const q=b.closest('.q');q.classList.add('done');q.querySelectorAll('button').forEach(x=>x.classList.toggle('ok',x.hasAttribute('data-ok')));if(!b.hasAttribute('data-ok'))b.classList.add('ng');}));
+const bar=document.querySelector('.bar .prog i'),now=document.querySelector('.bar .now'),hs=[...document.querySelectorAll('.sheet h2')];
+function upd(){const d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?100*d.scrollTop/m:0)+'%';let c='';for(const x of hs){if(x.getBoundingClientRect().top<120)c=x.dataset.t||'';}now.textContent=c;}
+addEventListener('scroll',upd,{passive:true});upd();
+// 用語の小窓。本文に出てくる用語集の語（やさしい版と同じ用語集）に点線を引き、押すと意味を下に出す。
+// 同じ語は、場面ごと（場面の無い章は節ごと）に最初の 1 回。見出し・リンク・ボタン・過去問の一覧・図・表の見出しの中は対象にしない。
+// 太字（その場で教えている語）には点線を引かず、その場面ではもう引かない。教科書の章で教えた語は、小窓に「教えた章」へのリンクが出る。
+(function () {
+  if (!window.YG) return;
+  const A = YG.alias, E = YG.ent;
+  const SK = new Set(YG.skip || []);   // 中に用語を含むが別の語（不動産の中の「動産」など）。先に食わせて、小窓にしない
+  const ks = Object.keys(A).concat([...SK]).sort((a, b) => b.length - a.length);
+  if (!ks.length) return;
+  const re = new RegExp(ks.map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|'), 'g');
+  const NG = 'a,button,summary,.meta,.labs,svg,h1,h2,h3,th,.bamen,.yg,.saki,nav,.stat,.kick,script,style';
+  document.querySelectorAll('.hero,.sheet').forEach(sec => {
+    let seen = new Set();
+    const w = document.createTreeWalker(sec, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
+      acceptNode: n => n.nodeType === 1
+        ? (n.classList.contains('bamen') ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP)   // 場面の区切りだけ拾う
+        : ((n.parentElement && n.parentElement.closest(NG)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT)
+    });
+    const ns = []; while (w.nextNode()) ns.push(w.currentNode);
+    ns.forEach(n => {
+      if (n.nodeType === 1) { seen = new Set(); return; }   // 場面が変わったら、もう一度引く
+      const s = n.nodeValue; let last = 0, f = null, m; re.lastIndex = 0;
+      const futo = n.parentElement.tagName === 'B';
+      while ((m = re.exec(s))) {
+        if (SK.has(m[0])) continue;
+        const id = A[m[0]]; if (seen.has(id)) continue; seen.add(id);
+        if (futo) continue;
+        f = f || document.createDocumentFragment();
+        f.append(s.slice(last, m.index));
+        const b = document.createElement('span'); b.className = 'yg'; b.tabIndex = 0; b.setAttribute('role', 'button'); b.dataset.y = id; b.textContent = m[0];
+        f.append(b); last = m.index + m[0].length;
+      }
+      if (f) { f.append(s.slice(last)); n.replaceWith(f); }
+    });
+  });
+  const p = document.createElement('div'); p.id = 'ygp'; p.hidden = true; p.setAttribute('role', 'dialog'); document.body.append(p);
+  function show(el) {
+    const e = E[el.dataset.y]; if (!e) return;
+    p.textContent = '';
+    const t = document.createElement('b'); t.textContent = e.t;
+    const m = document.createElement('p'); m.textContent = e.m; p.append(t, m);
+    if (e.e) { const x = document.createElement('p'); x.className = 'e'; x.textContent = e.e; p.append(x); }
+    if (e.c) { const a = document.createElement('a'); a.className = 'c'; a.href = e.c; a.textContent = e.ct + ' で学んだ語 ›'; p.append(a); }
+    const c = document.createElement('button'); c.type = 'button'; c.textContent = '閉じる'; c.addEventListener('click', () => { p.hidden = true; }); p.append(c);
+    p.hidden = false;
+  }
+  document.addEventListener('click', ev => {
+    const y = ev.target.closest('.yg'); if (y) { show(y); return; }
+    if (!ev.target.closest('#ygp')) p.hidden = true;
+  });
+  document.addEventListener('keydown', ev => {
+    if (ev.key === 'Escape') p.hidden = true;
+    if (ev.key === 'Enter' && document.activeElement && document.activeElement.classList.contains('yg')) show(document.activeElement);
+  });
+})();
+</script>
+</html>

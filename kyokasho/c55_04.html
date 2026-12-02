@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>4 章 成年被後見人｜ちょらぼ教科書（お試し）</title>
+<link rel="canonical" href="../kyokasho/c55_04.html">
+<meta name="description" content="土地家屋調査士試験のための民法の教科書（お試し版）。4 章「成年被後見人」。後見開始の審判／成年被後見人の法律行為／審判の前の法律行為／審判の取消し">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ちょらぼ">
+<meta property="og:title" content="4 章 成年被後見人｜ちょらぼ教科書"><meta property="og:url" content="https://cholabo.jp/kyokasho/c55_04.html">
+<meta property="og:image" content="https://cholabo.jp/ogimage.png"><meta property="og:locale" content="ja_JP">
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>/* 教科書の段の見た目（build/kyokasho_kyo.py が各章に埋め込む）。2026-11-20
+   方針: 色は 3 つまで（緑＝決まり、金＝見方、藍＝基本の考え）。枠線と色面を減らし、余白と文字の大きさで区別する。 */
+:root{
+  --paper:#f6f4ef; --sheet:#fff; --ink:#22262b; --sub:#6b7078; --faint:#9a9ea5; --line:#e7e3da;
+  --green:#1d6b57; --green-w:#eef5f1; --gold:#9a6d12; --gold-w:#fbf5e4; --indigo:#434c9c; --indigo-w:#f1f2fa;
+  --maru:#c0392b; --batsu:#2b4bb0;
+  --serif:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
+  --sans:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic UI","Noto Sans JP",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.95;-webkit-font-smoothing:antialiased;font-feature-settings:"palt"}
+a{color:var(--green)}
+main{max-width:700px;margin:0 auto;padding:0 16px 80px}
+
+/* 上の帯: いまの章と、どこまで読んだか */
+.bar{position:sticky;top:0;z-index:10;background:rgba(246,244,239,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:700px;margin:0 auto;padding:10px 16px 9px;display:flex;align-items:baseline;gap:10px;font-size:13px;color:var(--sub)}
+.bar b{font-family:var(--serif);font-size:15px;color:var(--ink);letter-spacing:.04em}
+.bar .now{margin-left:auto;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:55%}
+.bar .prog{height:2px;background:transparent}.bar .prog i{display:block;height:2px;width:0;background:var(--green);transition:width .1s linear}
+
+/* 章の頭 */
+.hero{padding:44px 4px 20px}
+.hero .kick{font-size:12.5px;letter-spacing:.18em;color:var(--green);font-weight:700}
+.hero h1{font-family:var(--serif);font-size:38px;font-weight:700;letter-spacing:.08em;line-height:1.3;margin:6px 0 10px}
+.hero .sub{color:var(--sub);font-size:15px;line-height:1.8;margin:0 0 16px}
+.hero .stat{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--sub);padding-top:14px;border-top:1px solid var(--line)}
+.hero .stat b{font-family:var(--serif);font-size:20px;color:var(--ink);margin-right:3px;font-weight:700}
+.hero .iri{display:block;margin-top:14px;font-size:13px;line-height:1.6;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:12px;padding:8px 14px;background:var(--sheet)}
+.hero .iri:before{content:"先に読む";display:block;font-size:11px;letter-spacing:.12em;color:var(--faint)}
+.hero .iri:after{content:" ›";color:var(--green)}
+
+.sheet{background:var(--sheet);border-radius:18px;padding:26px 24px 24px;margin:18px 0;box-shadow:0 1px 2px rgba(40,35,20,.04),0 8px 24px -12px rgba(40,35,20,.10)}
+.sheet.fig0{padding:18px 24px 14px}
+.figcap{font-size:12.5px;color:var(--sub);text-align:center;line-height:1.7;margin:6px 0 0}
+.fig{display:block;margin:16px auto;max-width:100%;height:auto}
+
+.toc{padding:18px 24px}
+.toc .t{font-size:12px;letter-spacing:.14em;color:var(--faint)}
+.toc ol{list-style:none;margin:6px 0 0;padding:0;counter-reset:t}
+.toc li{counter-increment:t;border-top:1px solid var(--line)}.toc li:first-child{border-top:0}
+.toc a{display:flex;gap:12px;align-items:baseline;padding:9px 0;color:var(--ink);text-decoration:none;font-size:15px}
+.toc a:before{content:counter(t);font-family:var(--serif);font-size:15px;color:var(--green);width:1.2em;text-align:center}
+.toc a .n{margin-left:auto;font-size:12px;color:var(--faint)}
+
+/* 節 */
+.sheet h2{font-family:var(--serif);font-size:23px;font-weight:700;letter-spacing:.05em;line-height:1.5;margin:0 0 14px;display:flex;gap:12px;align-items:center}
+.sheet h2 .num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;font-family:var(--sans);font-size:14px;font-weight:700;display:grid;place-items:center;letter-spacing:0}
+.sheet.yomi h2 .num{background:var(--faint)}
+.sheet.yomi h2:after{content:"読みもの";font-family:var(--sans);font-size:11px;font-weight:400;color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:0 9px;letter-spacing:.08em}
+.sheet h3{font-size:15px;margin:22px 0 4px;color:var(--sub)}
+p{margin:14px 0}
+.koe,.hook{margin:18px 0 10px}
+
+/* 決まりの文 */
+.rule{position:relative;margin:16px 0 8px;padding:14px 16px 9px 20px;background:var(--green-w);border-radius:12px;font-weight:600;font-size:16.5px;line-height:1.85}
+.rule:before{content:"";position:absolute;left:8px;top:16px;bottom:14px;width:3px;border-radius:2px;background:var(--green)}
+.rule .meta{display:block;margin-top:5px;font-size:11.5px;font-weight:400;color:var(--faint);line-height:1.6}
+.rule .meta a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+.rule .meta summary{cursor:pointer;list-style:none}.rule .meta summary::-webkit-details-marker{display:none}
+.rule .meta .kq{color:var(--green);font-weight:600;white-space:nowrap;margin-left:2px}
+.rule .meta .kq:after{content:" ▾"}.rule .meta[open] .kq:after{content:" ▴"}
+.rule .meta ul{list-style:none;margin:8px 0 6px;padding:10px 12px;background:#fff;border-radius:10px;font-size:13px;color:#4a4f57;line-height:1.75}
+.rule .meta li{margin:0 0 10px}.rule .meta li:last-child{margin:0}
+.rule .meta .lab{font-weight:700;color:var(--green);text-decoration:none}
+.rule .meta .ans{font-weight:700;margin-left:4px}.rule .meta .o{color:var(--maru)}.rule .meta .x{color:var(--batsu)}
+.ctx{color:var(--faint)}
+
+/* 理由 */
+.why2{margin:6px 0 12px 20px;font-size:14.5px;color:#4a4f57;line-height:1.85}
+.why2 b,.why2 summary{font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--green);margin-right:8px}
+.why2.tatamu{margin-top:0}.why2.tatamu summary{cursor:pointer;list-style:none;display:inline-block;color:var(--faint);font-weight:400;letter-spacing:.06em}
+.why2.tatamu summary::-webkit-details-marker{display:none}
+.why2.tatamu summary:after{content:" ▾"}.why2.tatamu[open] summary:after{content:" ▴"}
+.why2.tatamu[open] summary{display:block;color:var(--green);font-weight:700;letter-spacing:.12em}
+
+/* 出題・あとでつながる */
+.deru,.ato{margin:12px 0;padding:10px 0 0;border-top:1px dashed var(--line);font-size:13.5px;color:#4a4f57;line-height:1.8}
+.deru b,.ato b{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;margin-right:8px;color:var(--green)}
+.ato b{color:var(--sub)}
+.deru .labs{display:block;font-size:11.5px;color:var(--faint);margin-top:2px}.deru .labs a{color:var(--faint);text-underline-offset:3px}
+
+/* 見方・基本の考え */
+.back,.kangae{margin:16px 0;padding:12px 16px;border-radius:12px;font-size:14.5px;line-height:1.85}
+.back{background:var(--gold-w)}.back a{color:var(--gold);font-weight:700;text-decoration:none;font-size:14.5px}
+.kangae{background:var(--indigo-w)}.kangae b{color:var(--indigo)}.kangae a{font-size:12px;color:var(--indigo);margin-left:6px;text-decoration:none;white-space:nowrap}
+
+/* 確かめ */
+.q{margin:20px 0 6px;padding:16px 18px 14px;border:1.5px solid var(--line);border-radius:16px;background:#fdfcfa}
+.q>b{display:inline-block;font-size:11px;letter-spacing:.14em;color:#fff;background:var(--ink);border-radius:999px;padding:1px 11px;margin-bottom:6px;font-weight:700}
+.q br:first-of-type{display:none}
+.q .btns{display:flex;gap:10px;margin-top:10px}
+.q button{flex:1;height:46px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font-size:20px;font-family:var(--sans);color:var(--ink);cursor:pointer;transition:background .15s,border-color .15s}
+.q button:hover{border-color:#bbb}
+.q.done button.ok{background:#e4f3ea;border-color:#7dbf9c;font-weight:700}
+.q.done button.ng{background:#fbe3e1;border-color:#e3a39c}
+.chu{display:block;color:#9a6d12;font-size:12.5px;line-height:1.7;margin-top:2px}
+.kakomon .q{margin:14px 0 4px}.kakomon .q>b{background:var(--green)}
+.q .kr{display:block;margin:6px 0 4px;padding-left:10px;border-left:3px solid var(--line);color:var(--ink)}.q a.ap{font-size:12.5px;color:var(--green);text-decoration:none;font-weight:700}
+.q .ans{display:none;margin-top:10px;font-size:14px;line-height:1.8;color:#4a4f57}.q.done .ans{display:block}
+
+/* まとめ・表 */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.7;margin:10px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}
+thead th,tr:first-child th{font-size:12px;color:var(--sub);font-weight:700;letter-spacing:.06em;border-bottom:1.5px solid var(--ink)}
+tr:not(:first-child) th:first-child{color:var(--sub);font-weight:600;white-space:nowrap}
+table{table-layout:auto;word-break:break-all;overflow-wrap:anywhere}
+.matome h2 .num{background:var(--ink)}
+.shiten{margin:6px 0 18px;padding:14px 16px 8px;border-radius:12px;background:var(--green-w)}
+.shiten h3{margin:0 0 6px;font-size:12px;color:var(--green);letter-spacing:.08em}
+.shiten ol{margin:0;padding-left:1.3em}.shiten li{margin:0 0 10px;font-size:14.5px;line-height:1.85}
+.shiten li b{display:block}
+/* 過去問に出ていない決まり（11/24 夜）: 最初の畳んだ版の見た目で、畳まない。灰色の小さな札に、決まりの文を箇条で */
+.hoka{margin:22px 0 4px;padding:12px 16px 8px;border-radius:12px;background:var(--paper)}
+.hoka .hoka-t{font-size:14px;font-weight:700;color:var(--sub)}
+.hoka p{font-size:13px;color:var(--sub);line-height:1.8;margin:6px 0 8px}
+.hoka ul{margin:0;padding-left:1.2em}.hoka li{font-size:14px;line-height:1.85;margin:0 0 8px}
+.hoka li .src{font-size:11.5px;color:var(--faint);white-space:nowrap}.hoka li .src a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+
+.foot{display:flex;justify-content:space-between;gap:12px;margin:26px 0 10px;font-size:14px}
+.foot a,.foot span{flex:1;padding:14px 16px;border-radius:14px;background:var(--sheet);text-decoration:none;color:var(--ink);box-shadow:0 1px 2px rgba(40,35,20,.04)}
+.foot small{display:block;font-size:11px;color:var(--faint);letter-spacing:.1em}
+.foot .next{text-align:right}.foot span{color:var(--faint)}
+.note{font-size:12px;color:var(--faint);line-height:1.8;margin:18px 4px}
+small{color:var(--sub)}
+
+@media (max-width:480px){
+  body{font-size:15.5px}.hero{padding-top:30px}.hero h1{font-size:31px}
+  .sheet{padding:22px 18px 20px;border-radius:16px}.sheet h2{font-size:20.5px}
+  .rule{font-size:16px}
+}
+.rule.saikei{background:#f6f5f1}.rule.saikei:before{background:var(--faint)}.rule .meta .sk{color:var(--sub)}
+.kj{display:flex;gap:10px;flex-wrap:wrap}.kj a{font-size:13.5px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 14px;color:var(--green);background:#fff}
+.sheet h3{font-size:13px;letter-spacing:.1em;color:var(--sub);margin:26px 0 2px;padding-top:14px;border-top:1px solid var(--line)}
+.saki{font-size:12px;color:var(--sub);margin:-2px 0 10px 20px}.saki:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-right:6px;vertical-align:1px}
+td.grp{font-size:12.5px;font-weight:700;color:var(--green);letter-spacing:.04em;padding-top:16px;border-bottom:1px solid var(--green)}
+table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:38%}
+/* スマホ幅の表（11/22 管理人「スマホだとやたら縦長になる」）: 行の見出しを折り返し、列の幅を決める。札の余白にはみ出して幅をかせぐ。列の数の class（c2〜c5）は build が付ける */
+@media (max-width:520px){
+  table{table-layout:fixed;font-size:13px;line-height:1.6;width:calc(100% + 20px);margin:10px -10px;word-break:normal;line-break:strict}
+  th,td{padding:8px 5px}
+  thead th,tr:first-child th{font-size:11.5px;letter-spacing:0}
+  tr:not(:first-child) th:first-child,table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:auto}
+  table.c2 tr:first-child>:first-child{width:30%}
+  table.c2.sakai tr:first-child>:first-child{width:38%}
+  table.c3 tr:first-child>:first-child{width:23%}
+  table.c4 tr:first-child>:first-child{width:25%}
+  table.c5 tr:first-child>:first-child{width:22%}
+  table.c3,table.c4,table.c5{font-size:12.5px}
+}
+
+/* 用語の小窓 */
+.yg{border-bottom:1px dotted currentColor;cursor:help}
+.yg:focus-visible{outline:2px solid #6b8e4e;outline-offset:2px;border-radius:3px}
+#ygp{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;width:min(560px,calc(100% - 24px));max-height:60vh;overflow:auto;background:#fffdf6;color:#222;border:1px solid #cfc7b0;border-radius:14px;padding:14px 16px 12px;box-shadow:0 10px 34px rgba(0,0,0,.2);z-index:60;font-size:14px;line-height:1.75}
+#ygp[hidden]{display:none}
+#ygp b{display:block;font-size:15px;margin-bottom:4px}
+#ygp p{margin:0 0 6px}
+#ygp p.e{color:#555;font-size:13px}
+#ygp a.c{display:block;margin:2px 0 0;font-size:13px;color:#1d6b57;text-decoration:none;font-weight:700}
+#ygp button{display:block;margin:6px 0 0 auto;border:1px solid #cfc7b0;background:#fff;border-radius:8px;padding:4px 12px;font:inherit;font-size:13px;cursor:pointer}
+
+/* ことばの箱（まぎらわしい語を並べて説明する） */
+dl.kotoba{margin:18px 0;padding:12px 16px 6px;background:#f7f5ee;border:1px solid #e3ddc9;border-radius:12px}
+dl.kotoba .kt{font-size:12px;letter-spacing:.12em;color:#7a6f52;margin-bottom:6px}
+dl.kotoba dt{font-weight:700;margin-top:8px}
+dl.kotoba dd{margin:2px 0 8px;line-height:1.8}
+
+/* 話の場面 */
+.bamen{margin:34px 0 12px;padding-top:18px;border-top:1px solid #e6e1d2;font-family:"Shippori Mincho",serif;font-weight:700;font-size:19px;line-height:1.5}
+.bamen > span:first-child{display:block;font-family:"Zen Kaku Gothic New",sans-serif;font-size:12px;font-weight:500;letter-spacing:.14em;color:#8a7a4f;margin-bottom:2px}
+h2 + .bamen{border-top:0;padding-top:0;margin-top:14px}
+p.ketsu{margin:14px 0;padding:10px 14px;border-left:4px solid #c9a44a;background:#fbf7ea;border-radius:0 10px 10px 0;font-weight:500}
+.sheet > .bamen:first-child{border-top:0;padding-top:0;margin-top:4px}
+/* 11/26 過去問の無い単元のまとめ: 区切りは場面と同じ、札は欄と同じ見た目（場面の中なので、上の余白だけ詰める） */
+.hoka.fuda{margin:14px 0 4px}
+.bamen.tangen > span:first-child{color:var(--sub)}
+/* 11/27 見本: 2 周目に回す所（過去問に出ていない単元のまとめ・章末の欄）を、題だけ出して折りたたむ */
+details.tatamu{margin:26px 0 10px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper)}
+details.tatamu > summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:10px;padding:12px 14px;font-size:15px;line-height:1.5}
+details.tatamu > summary::-webkit-details-marker{display:none}
+details.tatamu > summary:after{content:"開く";margin-left:auto;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu[open] > summary:after{content:"閉じる"}
+details.tatamu > summary .nishu{flex:none;font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff}
+details.tatamu > summary b{font-family:"Shippori Mincho",serif;font-size:16px}
+details.tatamu > summary em{font-style:normal;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu .tatamu-in{padding:0 14px 12px}
+details.tatamu .tatamu-in > p.koe:first-child{margin-top:4px}
+details.tatamu .hoka.fuda{background:#fff}
+.toc a .n{margin-left:auto}
+details.tatamu.ko{margin:14px 0 4px}
+details.tatamu.ko > summary b{font-family:inherit;font-size:14px;font-weight:700;color:var(--sub)}
+.nishu-note{margin:14px 0 0;padding:10px 14px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper);font-size:14px;line-height:1.8;color:var(--sub)}
+.nishu-note .nishu{font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff;margin-right:8px;white-space:nowrap}
+.sheet.matome > details.tatamu{margin:0}
+</style>
+<div class="bar"><div class="in"><a href="/" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">調査士</a><a href="./" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">目次</a><span>民法</span><b>成年被後見人</b><span class="now"></span></div><div class="prog"><i></i></div></div>
+<main>
+<header class="hero">  <script async src="https://www.googletagmanager.com/gtag/js?id=G-C34PHRSJN4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag("js", new Date());
+    gtag("config", "G-C34PHRSJN4");
+  </script>
+<div class="kick">教科書　民法</div><h1>成年被後見人</h1>
+<p class="sub">大人でも、判断する力を失うことがあります。高橋さんのこれからの契約は、どう守られるでしょうか。</p>
+<div class="stat"><span><b>6</b>決まり</span><span><b>7</b>過去問の肢</span><span><b>6</b>確かめ</span></div>
+</header>
+<nav class="sheet toc"><div class="t">この章の流れ</div><ol><li><a href="#b1">後見開始の審判</a></li><li><a href="#b2">未成年者と後見開始の審判</a></li><li><a href="#b3">成年被後見人の法律行為</a></li><li><a href="#b4">成年後見人の同意</a></li><li><a href="#b5">審判の前の法律行為</a></li><li><a href="#b6">後見開始の審判の取消し</a></li><li><a href="#kakomon">この章の過去問を解く<span class="n">7 肢</span></a></li></ol></nav>
+<section class="sheet" id="s1">
+<div class="bamen" id="b1"><span>場面 1</span>後見開始の審判</div><svg class="fig" viewBox="0 0 320 240" width="320" role="img" aria-label="高橋さんの娘が家庭裁判所に審判を求め、家庭裁判所が高橋さんについて審判をした" data-obi="娘が、高橋さんを守る人に選ばれた"><line x1="74.0" y1="124.0" x2="126.9" y2="74.8" stroke="#22262b" stroke-width="2"/><path d="M132.0,70.0 L128.1,80.5 L121.3,73.2 z" fill="#22262b"/><line x1="188.0" y1="70.0" x2="240.9" y2="119.2" stroke="#22262b" stroke-width="2"/><path d="M246.0,124.0 L235.3,120.8 L242.1,113.5 z" fill="#22262b"/><g fill="#f6dcc8" stroke="#333" stroke-width="1.3"><circle cx="52.0" cy="129" r="8.5"/><path d="M37.0,156 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="52.0" y="174.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">娘</text><text x="52.0" y="189.0" font-size="10.5" text-anchor="middle" fill="#6b7078">高橋さんの娘</text><g fill="#e6efd8" stroke="#333" stroke-width="1.3" stroke-linejoin="round"><path d="M143.0,21 L160.0,7 L177.0,21 z"/><rect x="146.0" y="21" width="28" height="17"/><path d="M153.0,21 v17 M160.0,21 v17 M167.0,21 v17" fill="none"/><rect x="143.0" y="38" width="34" height="4"/></g><text x="160.0" y="60.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">家庭裁判所</text><g fill="#f1ead8" stroke="#333" stroke-width="1.3"><circle cx="268.0" cy="129" r="8.5"/><path d="M253.0,156 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="268.0" y="174.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">高橋さん</text><text x="268.0" y="189.0" font-size="10.5" text-anchor="middle" fill="#6b7078">82歳</text><text x="92.0" y="101.0" font-size="11.5" text-anchor="end" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">① 審判を求める</text><text x="228.0" y="101.0" font-size="11.5" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">② 審判をする</text><rect x="6" y="204" width="308" height="30" rx="8" fill="#f6f4ef"/><text x="16.0" y="223.5" font-size="10.5" font-weight="700" fill="#6b7078">結論</text><text x="179.0" y="224.0" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">娘が、高橋さんを守る人に選ばれた</text></svg><p class="koe">高橋さんは 82 歳です。認知症が進み、自分が何をしているのか分からないことが増えました。前に、訪ねてきた業者とリフォームの契約をしたときは、意思能力が無かったので、契約は無効でした（権利能力・意思能力の章）。ただ、同じことが起きるたびに、「その時は分かっていなかった」とあとから証明するのは大変です。高橋さんの娘は、どうすればよいでしょうか。</p><p class="ketsu">家庭裁判所に、後見開始の審判を請求します。審判があると、高橋さんがそのあとにする法律行為は、意思能力が無かったことを証明しなくても、原則として取り消すことができるようになります。</p><p class="koe"><b>後見開始の審判</b>は、精神上の障害により、事理を弁識する能力（物事の意味を理解して判断する力）を欠く常況（いつもその状態であること）にある人について、家庭裁判所がする審判です。審判を受けた人を<b>成年被後見人</b>と呼びます。成年被後見人には、守る人として<b>成年後見人</b>が付きます。「被」は「される側」の意味です。</p><p class="koe">審判を請求することができるのは、本人、配偶者、<b>四親等内の親族</b>（いとこまでの近い親族）などです。高橋さんの場合は、娘が請求しました。家庭裁判所は、娘を成年後見人に選びました。</p><p class="koe">娘は、高橋さんの財産を管理し、財産に関する法律行為を、高橋さんに代わってすることができます。たとえば、介護施設に入る契約です。本人に代わって法律行為をし、その効果を本人に生じさせることを<b>代理</b>と呼びます。その権限が<b>代理権</b>です。娘は、高橋さんがした法律行為を、取り消すことも、追認することもできます。</p><div class="rule" id="mt-sosoku-seinen-hikokennin-teigi">成年被後見人とは、精神上の障害により事理を弁識する能力を欠く常況にあるとして、家庭裁判所の後見開始の審判を受けた者をいい、これに成年後見人が付される。<div class="meta"><a href="../jobun/minpo7.html" target="_blank" rel="noopener" title="民法7条">民法7条</a>・<span title="民法8条">民法8条</span></div></div><div class="q"><b>確かめ</b><div>後見開始の審判を受けた成年被後見人には成年後見人が付され、成年後見人は、成年被後見人の財産に関する法律行為について、成年被後見人に代わってすることができる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。成年後見人は、財産に関する法律行為について代理権を持ちます。</div></div><div class="bamen" id="b2"><span>場面 2</span>未成年者と後見開始の審判</div><svg class="fig" viewBox="0 0 320 258" width="320" role="img" aria-label="16歳の鈴木さんのおじが、後見開始の審判を求めた" data-obi="おじがいても、後見開始の審判をすることができる"><line x1="74.0" y1="124.0" x2="126.9" y2="74.8" stroke="#22262b" stroke-width="2"/><path d="M132.0,70.0 L128.1,80.5 L121.3,73.2 z" fill="#22262b"/><line x1="188.0" y1="70.0" x2="240.9" y2="119.2" stroke="#22262b" stroke-width="2"/><path d="M246.0,124.0 L235.3,120.8 L242.1,113.5 z" fill="#22262b"/><g fill="#f6dcc8" stroke="#333" stroke-width="1.3"><circle cx="52.0" cy="129" r="8.5"/><path d="M37.0,156 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="52.0" y="174.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">おじ</text><text x="52.0" y="189.0" font-size="10.5" text-anchor="middle" fill="#6b7078">親代わり</text><g fill="#e6efd8" stroke="#333" stroke-width="1.3" stroke-linejoin="round"><path d="M143.0,21 L160.0,7 L177.0,21 z"/><rect x="146.0" y="21" width="28" height="17"/><path d="M153.0,21 v17 M160.0,21 v17 M167.0,21 v17" fill="none"/><rect x="143.0" y="38" width="34" height="4"/></g><text x="160.0" y="60.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">家庭裁判所</text><g fill="#f1ead8" stroke="#333" stroke-width="1.3"><circle cx="268.0" cy="129" r="8.5"/><path d="M253.0,156 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="268.0" y="174.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">鈴木さん</text><text x="268.0" y="189.0" font-size="10.5" text-anchor="middle" fill="#6b7078">16歳</text><text x="92.0" y="101.0" font-size="11.5" text-anchor="end" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">① 審判を求める</text><text x="228.0" y="101.0" font-size="11.5" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">② 審判をする</text><rect x="6" y="204" width="308" height="48" rx="8" fill="#f6f4ef"/><text x="16.0" y="223.5" font-size="10.5" font-weight="700" fill="#6b7078">結論</text><text x="179.0" y="224.0" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">おじがいても、</text><text x="179.0" y="242.0" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">後見開始の審判をすることができる</text></svg><p class="koe">鈴木さんは 16 歳です。両親を亡くし、おじが親代わりになっています。未成年者に親権を行う人がいないときに、親に代わって法定代理人になる人を、<b>未成年後見人</b>と呼びます。おじは、鈴木さんの未成年後見人です。</p><p class="koe">鈴木さんは、事故で頭に大けがをして、判断する力をいつも欠く状態になりました。おじは、鈴木さんについて、後見開始の審判を請求することができるでしょうか。</p><p class="ketsu">できます。未成年後見人が付いている未成年者についても、後見開始の審判をすることができます。</p><p class="koe">審判を請求できる人には、おじのような未成年後見人も挙げられています。未成年後見は年齢による守り、後見開始の審判は判断する力による守りで、別の仕組みです。</p><div class="rule" id="minpo-sosoku-kouken-kaishi-7">未成年後見人が選任されている未成年者についても、後見開始の審判をすることができる。<details class="meta"><summary><a href="../jobun/minpo7.html" target="_blank" rel="noopener" title="民法7条">民法7条</a>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="../quiz.html?start=H30-1-ア&mode=year" target="_blank" rel="noopener">H30-1-ア</a>　未成年後見人が選任されている未成年者については、後見開始の審判をして成年後見人を付することができない。 <span class="ans x">✕</span></li></ul></details></div><div class="q"><b>確かめ</b><div>16 歳の鈴木さんには、未成年後見人が付いている。鈴木さんが判断する力をいつも欠く状態になっても、後見開始の審判を受けることはできない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。未成年後見人が付いている未成年者についても、後見開始の審判をすることができます。年齢による守りと、判断する力による守りは、別の仕組みです。</div></div><div class="bamen" id="b3"><span>場面 3</span>成年被後見人の法律行為</div><svg class="fig" viewBox="0 0 320 304" width="320" role="img" aria-label="成年被後見人の高橋さんの 2 つの買い物と、成年後見人の娘" data-ketsu="高橋さん→布団の業者｜○｜取り消せる" data-obi="布団は取り消せる。夕食の材料は取り消せない"><path d="M160.0,210.0 Q214.0,245.1 262.1,213.8" fill="none" stroke="#22262b" stroke-width="3"/><path d="M268.0,210.0 L261.8,220.6 L255.8,211.4 z" fill="#22262b"/><circle cx="214.0" cy="227.6" r="10" fill="#1d6b57"/><circle cx="214.0" cy="227.6" r="4.6" fill="none" stroke="#fff" stroke-width="2.2"/><text x="214.0" y="250.6" font-size="11.5" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">取り消せる</text><line x1="139.0" y1="156.0" x2="81.0" y2="156.0" stroke="#22262b" stroke-width="2"/><path d="M74.0,156.0 L84.0,151.0 L84.0,161.0 z" fill="#22262b"/><line x1="181.0" y1="156.0" x2="239.0" y2="156.0" stroke="#22262b" stroke-width="2"/><path d="M246.0,156.0 L236.0,161.0 L236.0,151.0 z" fill="#22262b"/><line x1="160.0" y1="81.0" x2="160.0" y2="131.0" stroke="#6b7078" stroke-width="2"/><g fill="#e6efd8" stroke="#333" stroke-width="1.3" stroke-linejoin="round"><path d="M35.0,149 L52.0,135 L69.0,149 z"/><rect x="38.0" y="149" width="28" height="17"/><path d="M45.0,149 v17 M52.0,149 v17 M59.0,149 v17" fill="none"/><rect x="35.0" y="166" width="34" height="4"/></g><text x="52.0" y="188.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">スーパー</text><g fill="#f1ead8" stroke="#333" stroke-width="1.3"><circle cx="160.0" cy="143" r="8.5"/><path d="M145.0,170 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="160.0" y="188.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">高橋さん</text><text x="160.0" y="203.0" font-size="10.5" text-anchor="middle" fill="#6b7078">成年被後見人</text><g fill="#e6efd8" stroke="#333" stroke-width="1.3"><circle cx="268.0" cy="143" r="8.5"/><path d="M253.0,170 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="268.0" y="188.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">布団の業者</text><g fill="#f6dcc8" stroke="#333" stroke-width="1.3"><circle cx="160.0" cy="15" r="8.5"/><path d="M145.0,42 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="160.0" y="60.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">娘</text><text x="160.0" y="75.0" font-size="10.5" text-anchor="middle" fill="#6b7078">成年後見人</text><text x="106.5" y="143.0" font-size="11" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">夕食の材料</text><text x="213.5" y="143.0" font-size="11" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">布団 40万円</text><text x="171.0" y="110.0" font-size="11.5" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">代理権・取消権</text><rect x="6" y="268" width="308" height="30" rx="8" fill="#f6f4ef"/><text x="16.0" y="287.1" font-size="10.5" font-weight="700" fill="#6b7078">結論</text><text x="179.0" y="287.6" font-size="11.5" text-anchor="middle" font-weight="700" fill="#22262b">布団は取り消せる。夕食の材料は取り消せない</text></svg><p class="koe">高橋さんは、後見開始の審判を受けて、成年被後見人になりました。成年後見人は、娘です。ここまでは、場面 1 と同じです。</p><p class="koe">審判のあと、高橋さんは一人でスーパーに行き、夕食の材料を買いました。別の日には、訪ねてきた業者から、40 万円の布団を買いました。娘は、どちらも取り消すことができるでしょうか。</p><p class="ketsu">布団の契約は、取り消すことができます。夕食の材料は、取り消せません。成年被後見人の法律行為は取り消すことができますが、日用品の購入その他日常生活に関する行為は除かれます。</p><p class="koe">夕食の材料は、毎日の暮らしに要る日用品の買い物です。訪ねてきた業者から買う 40 万円の布団は、日々の暮らしに要る程度を超えた買い物なので、日常生活に関する行為に当たりません。</p><p class="koe">この例外は、買った時に高橋さんがたまたま分かっていたかどうかや、店が後見の開始を知っていたかどうかで分けていません。本人が自分で決められる範囲を残すためのものです。</p><div class="rule" id="minpo-sosoku-seinen-hikouken-9">成年被後見人の法律行為は取り消すことができるが、日用品の購入その他日常生活に関する行為については取り消すことができない。<details class="meta"><summary><a href="../jobun/minpo9.html" target="_blank" rel="noopener" title="民法9条">民法9条</a>　<span class="kq">過去問 4</span></summary><ul><li><a class="lab" href="../quiz.html?start=R6-1-エ&mode=year" target="_blank" rel="noopener">R6-1-エ</a>　成年被後見人であるAがBから日用品を買った場合には、Aの成年後見人Cは、Aが成年被後見人であることをBが知っていたときに限り、当該日用品の売買契約を取り消すことができる。 <span class="ans x">✕</span></li><li><a class="lab" href="../quiz.html?start=H30-1-イ&mode=year" target="_blank" rel="noopener">H30-1-イ</a>　成年被後見人が日用品を買い受けた場合には、その売主が買主について後見が開始していることを知らなかったときであっても、買主の成年後見人は、当該日用品の売買契約を取り消すことができる。 <span class="ans x">✕</span></li><li><a class="lab" href="../quiz.html?start=H26-1-ア&mode=year" target="_blank" rel="noopener">H26-1-ア</a>　成年被後見人は、意思能力のある状態で日常生活に関する法律行為をした場合であっても、その法律行為を取り消すことができる。 <span class="ans x">✕</span></li><li><a class="lab" href="../quiz.html?start=H20-3-オ&mode=year" target="_blank" rel="noopener">H20-3-オ</a>　<span class="ctx">無効な法律行為と取り消すことができる法律行為に関し、「この法律行為」が取り消すことができる法律行為のみを指しているか。</span> 成年被後見人がした法律行為は、原則としてこの法律行為である。 <span class="ans o">◯</span></li></ul></details></div><div class="back"><b>全体としてうまく回るか</b>：日用品の買い物まで取り消せるとすると、店は成年被後見人に物を売るのをためらい、本人も暮らしにくくなります。日常の取引は有効のままにしておくほうが、全体として都合がよいのです。</div><div class="q"><b>確かめ</b><div>成年被後見人の伊藤さんが、近所の店で一人で歯ブラシと洗剤を買った。店が伊藤さんの後見の開始を知っていても、この買い物は取り消すことができない。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。日用品の購入その他日常生活に関する行為は、取り消せません。店が知っていたかどうかでは分けません。</div></div><div class="bamen" id="b4"><span>場面 4</span>成年後見人の同意</div><svg class="fig" viewBox="0 0 320 307" width="320" role="img" aria-label="成年後見人の娘が「いいよ」と言い、成年被後見人の高橋さんが布団を買った" data-ketsu="高橋さん→布団の業者｜○｜取り消せる" data-obi="娘が「いいよ」と言っていても、取り消せる"><path d="M84.0,210.0 Q160.0,251.3 229.8,213.3" fill="none" stroke="#22262b" stroke-width="3"/><path d="M236.0,210.0 L229.0,220.1 L223.7,210.4 z" fill="#22262b"/><circle cx="160.0" cy="230.6" r="10" fill="#1d6b57"/><circle cx="160.0" cy="230.6" r="4.6" fill="none" stroke="#fff" stroke-width="2.2"/><text x="160.0" y="253.6" font-size="11.5" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">取り消せる</text><line x1="84.0" y1="81.0" x2="84.0" y2="124.0" stroke="#22262b" stroke-width="2"/><path d="M84.0,131.0 L79.0,121.0 L89.0,121.0 z" fill="#22262b"/><line x1="105.0" y1="156.0" x2="207.0" y2="156.0" stroke="#22262b" stroke-width="2"/><path d="M214.0,156.0 L204.0,161.0 L204.0,151.0 z" fill="#22262b"/><g fill="#f6dcc8" stroke="#333" stroke-width="1.3"><circle cx="84.0" cy="15" r="8.5"/><path d="M69.0,42 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="84.0" y="60.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">娘</text><text x="84.0" y="75.0" font-size="10.5" text-anchor="middle" fill="#6b7078">成年後見人</text><g fill="#f1ead8" stroke="#333" stroke-width="1.3"><circle cx="84.0" cy="143" r="8.5"/><path d="M69.0,170 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="84.0" y="188.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">高橋さん</text><text x="84.0" y="203.0" font-size="10.5" text-anchor="middle" fill="#6b7078">成年被後見人</text><g fill="#e6efd8" stroke="#333" stroke-width="1.3"><circle cx="236.0" cy="143" r="8.5"/><path d="M221.0,170 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="236.0" y="188.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">布団の業者</text><text x="95.0" y="110.0" font-size="11.5" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">① 「買っていいよ」</text><text x="159.5" y="143.0" font-size="11" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">② 布団を買う</text><rect x="6" y="271" width="308" height="30" rx="8" fill="#f6f4ef"/><text x="16.0" y="290.1" font-size="10.5" font-weight="700" fill="#6b7078">結論</text><text x="179.0" y="290.6" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">娘が「いいよ」と言っていても、取り消せる</text></svg><p class="koe">高橋さんは、後見開始の審判を受けて、成年被後見人になりました。成年後見人は、娘です。ここまでは、場面 1 と同じです。</p><p class="koe">高橋さんは、訪ねてきた業者から 40 万円の布団を勧められ、娘に「買ってもいいか」と聞きました。娘は「いいよ」と答え、高橋さんは布団を買いました。娘は、あとでこの契約を取り消すことができるでしょうか。</p><p class="ketsu">できます。成年被後見人が成年後見人の同意を得てした法律行為でも、日用品の購入その他日常生活に関する行為でない限り、取り消すことができます。</p><p class="koe">未成年者の法定代理人は、未成年者の法律行為を前もって認めること（同意）ができました（未成年者の章）。成年後見人には、この同意権がありません。高橋さんは、判断する力をいつも欠いています。同意をもらっても、そのとおりの契約を自分ですることは、期待できないからです。</p><div class="rule" id="mt-sosoku-seinen-hikokennin-doui-torikeshi">成年被後見人が成年後見人の同意を得てした法律行為であっても、日用品の購入その他日常生活に関する行為でない限り、取り消すことができる。<div class="meta"><a href="../jobun/minpo9.html" target="_blank" rel="noopener" title="民法9条">民法9条</a></div></div><div class="q"><b>確かめ</b><div>成年被後見人が、成年後見人の同意を得てした不動産の売買契約は、取り消すことができない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。成年後見人には、同意権がありません。同意を得てした法律行為も、日常生活に関する行為でなければ、取り消すことができます。</div></div><div class="bamen" id="b5"><span>場面 5</span>審判の前の法律行為</div><svg class="fig" viewBox="0 0 320 297" width="320" role="img" aria-label="高橋さんがリフォームの契約をしたあとで、後見開始の審判を受けた" data-ketsu="高橋さん→業者｜✕｜取り消せない" data-obi="審判の前の契約は、成年被後見人だという理由では取り消せない"><path d="M84.0,182.0 Q160.0,223.3 229.8,185.3" fill="none" stroke="#22262b" stroke-width="3"/><path d="M236.0,182.0 L229.0,192.1 L223.7,182.4 z" fill="#22262b"/><circle cx="160.0" cy="202.6" r="10" fill="#c0392b"/><path d="M155.8,198.4 l8.4,8.4 M164.2,198.4 l-8.4,8.4" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><text x="160.0" y="225.6" font-size="11.5" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">取り消せない</text><line x1="105.0" y1="142.0" x2="207.0" y2="142.0" stroke="#22262b" stroke-width="2"/><path d="M214.0,142.0 L204.0,147.0 L204.0,137.0 z" fill="#22262b"/><line x1="84.0" y1="67.0" x2="84.0" y2="110.0" stroke="#22262b" stroke-width="2"/><path d="M84.0,117.0 L79.0,107.0 L89.0,107.0 z" fill="#22262b"/><g fill="#e6efd8" stroke="#333" stroke-width="1.3"><circle cx="236.0" cy="129" r="8.5"/><path d="M221.0,156 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="236.0" y="174.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">業者</text><g fill="#f1ead8" stroke="#333" stroke-width="1.3"><circle cx="84.0" cy="129" r="8.5"/><path d="M69.0,156 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="84.0" y="174.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">高橋さん</text><g fill="#e6efd8" stroke="#333" stroke-width="1.3" stroke-linejoin="round"><path d="M67.0,21 L84.0,7 L101.0,21 z"/><rect x="70.0" y="21" width="28" height="17"/><path d="M77.0,21 v17 M84.0,21 v17 M91.0,21 v17" fill="none"/><rect x="67.0" y="38" width="34" height="4"/></g><text x="84.0" y="60.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">家庭裁判所</text><text x="159.5" y="129.0" font-size="11" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">① リフォームの契約</text><text x="95.0" y="96.0" font-size="11.5" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">② 後見開始の審判</text><rect x="6" y="243" width="308" height="48" rx="8" fill="#f6f4ef"/><text x="16.0" y="262.1" font-size="10.5" font-weight="700" fill="#6b7078">結論</text><text x="179.0" y="262.6" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">審判の前の契約は、</text><text x="179.0" y="280.6" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">成年被後見人だという理由では取り消せない</text></svg><p class="koe">高橋さんは、後見開始の審判を受ける前に、訪ねてきた業者とリフォームの契約をしていました。そのあとで審判を受けて成年被後見人になり、娘が成年後見人になりました。</p><p class="koe">娘は、成年後見人として、このリフォームの契約を、成年被後見人がした法律行為だという理由で取り消すことができるでしょうか。</p><p class="ketsu">取り消せません。成年被後見人であることを理由に取り消すことができるのは、審判の後にした法律行為です。審判の前の契約は、意思能力が無かったことを証明して、無効だと主張することになります。</p><div class="rule" id="minpo-sosoku-shinpan-mae-keiyaku-9">成年被後見人であることを理由に取り消せるのは、後見開始の審判を受けた後にした法律行為である。審判を受ける前にした契約は、この理由では取り消せない。<details class="meta"><summary><a href="../jobun/minpo9.html" target="_blank" rel="noopener" title="民法9条">民法9条</a>・<a href="../jobun/minpo3_2.html" target="_blank" rel="noopener" title="民法3条の2">民法3条の2</a>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="../quiz.html?start=R6-1-ア&mode=year" target="_blank" rel="noopener">R6-1-ア</a>　成年後見人は、成年被後見人が後見開始の審判を受ける前に締結した契約について、その締結の時に既に後見開始の事由が存在していたことを証明して、取り消すことができる。 <span class="ans x">✕</span></li></ul></details></div><div class="q"><b>確かめ</b><div>伊藤さんは、後見開始の審判を受ける前に、業者と布団を買う契約をした。審判のあと、成年後見人は、伊藤さんが成年被後見人であることを理由に、この契約を取り消すことができる。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。成年被後見人であることを理由に取り消せるのは、審判の後にした法律行為だけです。審判の前の契約は、意思能力が無かったことを証明して、無効を主張することになります。</div></div><div class="bamen" id="b6"><span>場面 6</span>後見開始の審判の取消し</div><p class="koe">高橋さんは、後見開始の審判を受けて、成年被後見人になりました。成年後見人は、娘です。ここまでは、場面 1 と同じです。</p><p class="koe">数年後、高橋さんは治療を受けて、判断する力を取り戻しました。後見開始の審判は、ひとりでに効力を失うでしょうか。</p><p class="ketsu">失いません。家庭裁判所が審判を取り消すまで、高橋さんは成年被後見人のままで、行為能力も回復しません。本人や家族などが、家庭裁判所に審判の取消しを請求します。</p><div class="rule" id="minpo-sosoku-shinpan-torikeshi-10">後見開始の原因が消滅しても、家庭裁判所が請求により後見開始の審判を取り消すまで、その効力は続く。<details class="meta"><summary><a href="../jobun/minpo10.html" target="_blank" rel="noopener" title="民法10条">民法10条</a>　<span class="kq">過去問 1</span></summary><ul><li><a class="lab" href="../quiz.html?start=H26-1-エ&mode=year" target="_blank" rel="noopener">H26-1-エ</a>　成年被後見人が事理を弁識する能力を欠く常況にないこととなった場合には、後見開始の審判は直ちに失効し、成年被後見人は行為能力を回復する。 <span class="ans x">✕</span></li></ul></details></div><div class="q"><b>確かめ</b><div>成年被後見人の田中さんは、治療を受けて、判断する力が戻った。田中さんは、家庭裁判所が後見開始の審判を取り消すまでは、成年被後見人のままである。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。判断する力が戻っても、審判はひとりでに効力を失いません。家庭裁判所が請求を受けて審判を取り消すまで、成年被後見人のままです。</div></div></section>
+<section class="sheet matome"><h2 data-t="まとめ"><span class="num">✓</span>この章のまとめ</h2><div class="shiten"><h3>この章を通して</h3><ol><li><b>審判の時が、境目になる。</b>成年被後見人であることを理由に取り消せるのは、後見開始の審判の後にした法律行為です。審判の前の契約は、意思能力が無かったなら無効、という別の道になります。</li><li><b>審判は、取り消されるまで続く。</b>判断する力が戻っても、家庭裁判所が審判を取り消すまでは、成年被後見人のままです。</li><li><b>取り消せるのが原則で、日常生活に関する行為は別。</b>成年被後見人の法律行為は取り消すことができます。日用品の購入その他日常生活に関する行為は、相手方が後見を知っていたかどうかにかかわらず、取り消せません。</li><li><b>成年後見人は、代わってする人。</b>成年後見人は代理権を持ちますが、同意権は持ちません。同意を得てした法律行為でも、日常生活に関する行為でなければ、取り消すことができます。</li></ol></div><table class="c2"><tr><th>場面</th><th>結論</th></tr><tr><th>後見開始の審判</th><td>事理を弁識する能力を欠く常況にある人について、家庭裁判所がする。成年後見人が付き、代理権を持つ</td></tr><tr><th>未成年後見人がいる未成年者</th><td>後見開始の審判をすることができる</td></tr><tr><th>成年被後見人の法律行為</th><td>取り消すことができる。日用品の購入その他日常生活に関する行為は、取り消せない</td></tr><tr><th>同意を得てした法律行為</th><td>成年後見人に同意権は無い。同意を得ても、日常生活に関する行為でなければ取り消せる</td></tr><tr><th>審判の前の法律行為</th><td>成年被後見人であることを理由には、取り消せない。意思能力が無かったなら、無効</td></tr><tr><th>審判の取消し</th><td>原因がなくなっても、家庭裁判所が取り消すまで続く</td></tr></table><details class="tatamu"><summary><span class="nishu">2 周目</span><b>出ていない決まり</b><em>決まり 2</em></summary><div class="tatamu-in"><div class="hoka fuda"><p>次の決まりは、これまでの過去問には出ていません。</p><ul><li id="mt-sosoku-koken-kaishi-seikyusha">後見開始の審判を請求することができるのは、本人、配偶者、四親等内の親族、未成年後見人、未成年後見監督人、保佐人、保佐監督人、補助人、補助監督人又は検察官である。 <span class="src"><a href="../jobun/minpo7.html" target="_blank" rel="noopener" title="民法7条">民法7条</a></span></li><li id="mt-sosoku-hogosha-shokken-sennin">家庭裁判所は、後見開始・保佐開始・補助開始の審判をするときは、職権で、それぞれ成年後見人・保佐人・補助人を選任する。 <span class="src"><span title="民法843条1項">民法843条1項</span>・<span title="民法876条の2第1項">民法876条の2第1項</span>・<span title="民法876条の7第1項">民法876条の7第1項</span></span></li></ul></div></div></details></section>
+<section class="sheet kakomon" id="kakomon"><h2 data-t="過去問"><span class="num">問</span>この章の過去問を解く</h2><p class="koe">この章の決まりから出た過去問は 7 肢です（H20〜R6）。◯か✕かを選ぶと、答えと、元になる決まりが出ます。</p><div class="q"><b>H30-1-ア</b><div>未成年後見人が選任されている未成年者については、後見開始の審判をして成年後見人を付することができない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">未成年後見人が選任されている未成年者についても、後見開始の審判をすることができる。</span><a class="ap" href="../quiz.html?start=H30-1-ア&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>R6-1-エ</b><div>成年被後見人であるAがBから日用品を買った場合には、Aの成年後見人Cは、Aが成年被後見人であることをBが知っていたときに限り、当該日用品の売買契約を取り消すことができる。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">成年被後見人の法律行為は取り消すことができるが、日用品の購入その他日常生活に関する行為については取り消すことができない。</span><a class="ap" href="../quiz.html?start=R6-1-エ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H30-1-イ</b><div>成年被後見人が日用品を買い受けた場合には、その売主が買主について後見が開始していることを知らなかったときであっても、買主の成年後見人は、当該日用品の売買契約を取り消すことができる。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">成年被後見人の法律行為は取り消すことができるが、日用品の購入その他日常生活に関する行為については取り消すことができない。</span><a class="ap" href="../quiz.html?start=H30-1-イ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H26-1-ア</b><div>成年被後見人は、意思能力のある状態で日常生活に関する法律行為をした場合であっても、その法律行為を取り消すことができる。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">成年被後見人の法律行為は取り消すことができるが、日用品の購入その他日常生活に関する行為については取り消すことができない。</span><a class="ap" href="../quiz.html?start=H26-1-ア&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H20-3-オ</b><div><span class="ctx">無効な法律行為と取り消すことができる法律行為に関し、「この法律行為」が取り消すことができる法律行為のみを指しているか。</span> 成年被後見人がした法律行為は、原則としてこの法律行為である。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">成年被後見人の法律行為は取り消すことができるが、日用品の購入その他日常生活に関する行為については取り消すことができない。</span><a class="ap" href="../quiz.html?start=H20-3-オ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>R6-1-ア</b><div>成年後見人は、成年被後見人が後見開始の審判を受ける前に締結した契約について、その締結の時に既に後見開始の事由が存在していたことを証明して、取り消すことができる。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">成年被後見人であることを理由に取り消せるのは、後見開始の審判を受けた後にした法律行為である。審判を受ける前にした契約は、この理由では取り消せない。</span><a class="ap" href="../quiz.html?start=R6-1-ア&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H26-1-エ</b><div>成年被後見人が事理を弁識する能力を欠く常況にないこととなった場合には、後見開始の審判は直ちに失効し、成年被後見人は行為能力を回復する。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">答えは ✕。<span class="kr">後見開始の原因が消滅しても、家庭裁判所が請求により後見開始の審判を取り消すまで、その効力は続く。</span><a class="ap" href="../quiz.html?start=H26-1-エ&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div></section>
+<div class="foot"><a class="prev" href="c55_03.html"><small>前</small>未成年者</a><a class="next" href="c55_05.html"><small>次の章</small>保佐・補助</a></div>
+
+<section class="sheet koe-box" id="koe">
+<style>
+.koe-box{margin-top:28px}
+.koe-box h2{font-family:var(--serif);font-size:18px;margin:0 0 6px}
+.koe-box p{font-size:14px;color:var(--sub);margin:0 0 10px}
+.koe-box textarea{width:100%;min-height:96px;font:inherit;font-size:15px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);resize:vertical}
+.koe-box button{margin-top:8px;font:inherit;font-weight:700;font-size:14px;padding:8px 18px;border-radius:999px;border:1px solid var(--green);background:var(--green);color:#fff;cursor:pointer}
+.koe-box button:disabled{opacity:.5}
+.koe-box .st{font-size:13px;color:var(--sub);margin-top:6px;min-height:1.4em}
+a[data-mada]{pointer-events:none;opacity:.55}
+a[data-mada] small:after{content:"（準備中）"}
+</style>
+<h2>分かりにくい所を教えてください</h2>
+<p>お試し版です。分かりにくかった所、言葉が引っかかった所があれば、場面の番号を添えて送ってください（名前は要りません）。</p>
+<form id="koe-form"><textarea id="koe-t" maxlength="500" placeholder="例）場面 2 の「〜」が分かりにくい"></textarea><br><button id="koe-b" type="submit">送る</button><div class="st" id="koe-s" aria-live="polite"></div></form>
+<script>
+(function(){
+  var f=document.getElementById('koe-form'),t=document.getElementById('koe-t'),b=document.getElementById('koe-b'),s=document.getElementById('koe-s');
+  f.addEventListener('submit',function(e){e.preventDefault();var v=t.value.trim();if(!v){s.textContent='書いてから送ってください。';return;}
+    b.disabled=true;s.textContent='送信中…';
+    fetch('https://script.google.com/macros/s/AKfycbykTsPoM-VFHtSWZUmS-TTqZyi7gtJd637B94mw5i_rDgeNtd6_XCRLLTQQ7Z6Fj_x9/exec',{method:'POST',mode:'no-cors',body:new URLSearchParams({questionId:'教科書-c55_04',comment:v.slice(0,500)})})
+      .then(function(){t.value='';s.textContent='送りました。ありがとうございます。';if(window.gtag)gtag('event','kyokasho_koe',{chapter:'c55_04'});})
+      .catch(function(){s.textContent='送れませんでした。通信状態を確かめて、もう一度お試しください。';b.disabled=false;});});
+  document.querySelectorAll('.q button').forEach(function(x){x.addEventListener('click',function(){var q=x.closest('.q');if(q.dataset.sent)return;q.dataset.sent='1';
+    if(window.gtag)gtag('event','kyokasho_kakunin',{chapter:'c55_04',seikai:x.hasAttribute('data-ok')?'1':'0'});});});
+})();
+</script>
+</section>
+</main>
+<script>window.YG={"alias": {"無効": "torikeshi-muko", "取消し": "torikeshi-muko", "代理権": "dairinin-dairiken", "代理人": "dairinin-dairiken", "動産": "fudosan-dosan", "法律行為": "horitsu-koi", "追認": "tsuinin", "未成年者": "hotei-dairinin", "法定代理人": "hotei-dairinin", "後見開始": "seinen-hikokennin", "保佐開始": "seinen-hikokennin", "補助開始": "seinen-hikokennin", "審判": "shinpan", "事理を弁識する能力": "seinen-hikokennin", "後見開始の審判": "seinen-hikokennin", "行為能力": "seigen-koi-noryokusha", "親族": "shinzoku-shinto", "取消権": "torikeshi-muko", "後見開始の事由": "seinen-hikokennin", "未成年後見人": "hotei-dairinin", "成年後見人": "seinen-hikokennin", "保佐人": "seinen-hikokennin", "補助開始の審判": "seinen-hikokennin", "四親等内の親族": "shinzoku-shinto", "意思能力": "ishi-noryoku", "管理": "hozon-koi", "取り消す": "torikeshi-muko", "補助人": "seinen-hikokennin", "親権": "hotei-dairinin", "代理": "dairinin-dairiken", "職権": "shokken", "家庭裁判所": "k:家庭裁判所", "検察官": "k:検察官", "未成年後見監督人": "k:未成年後見監督人", "回復": "k:回復", "権利能力": "k:権利能力", "同意権": "k:同意権"}, "ent": {"ishi-noryoku": {"t": "意思能力", "m": "物事を判断できる力。意思表示をした時にこれが無かったときは、その法律行為は無効になる。行為能力の制限とは別のもの。", "c": "c55_02.html", "ct": "2 章「権利能力・意思能力」"}, "tsuinin": {"t": "追認", "m": "取り消せる行為や無権代理を、後から「それでよい」と認めて確定させること。追認すると以後は取り消せない。", "e": "制限行為能力者の行為を法定代理人が追認する。無権代理を本人が追認する（民法113条）。追認できる時以後に履行を請求したり給付を受けたりすると追認したものとみなされる（民法125条）。無効な行為の追認は新たな行為をしたものとみなされ、初めから有効にはならない（民法119条）。", "c": "c55_03.html", "ct": "3 章「未成年者」"}, "torikeshi-muko": {"t": "取消しと無効", "m": "無効は、初めから効力が無いこと（だれでも主張できる）。取消しは、いったん有効だったものを取消権者が取り消すことで初めから無効になること（取り消すまでは有効）。", "e": "通謀虚偽表示は無効（民法94条1項）、詐欺・強迫や制限行為能力者の行為は取り消せる（民法96条1項・5条2項）。取消権は追認できる時から5年、行為の時から20年で消える（民法126条）。", "c": "c55_03.html", "ct": "3 章「未成年者」"}, "seigen-koi-noryokusha": {"t": "制限行為能力者", "m": "一人で完全に有効な法律行為をする能力（行為能力）が制限されている人。未成年者・成年被後見人・被保佐人・被補助人の四つ。一人でした行為は取り消せる（範囲は種類による）。", "e": "未成年者が親の同意なくした売買は取り消せる（民法5条2項）。制限行為能力を理由とする取消しは善意の第三者にも対抗できる。制限行為能力者でも代理人にはなれ、その代理行為は行為能力の制限を理由に取り消せない（民法102条）。", "c": "c55_03.html", "ct": "3 章「未成年者」"}, "hotei-dairinin": {"t": "法定代理人", "m": "本人の意思によらず法律で代理権を持つ人。未成年者の親権者、成年被後見人の成年後見人など。", "e": "未成年者が所有する土地の分筆は親権者が本人に代わって申請でき、家庭裁判所の許可は要らない。申請書には法定代理人が記名押印すれば足り、本人の押印は要らない。代理権限を証する情報は戸籍謄本や後見登記の登記事項証明書。", "c": "c55_03.html", "ct": "3 章「未成年者」"}, "dairinin-dairiken": {"t": "代理人・代理権", "m": "代理人は、本人に代わって行為をする人で、その権限を代理権という。代理人が代理権の範囲内でした行為（代理行為）は、本人について効果を生じる。", "e": "民法では、本人の死亡や、代理人の死亡・後見開始の審判で代理権が消える。本人が後見開始の審判を受けても、代理権は消えない。代理人が自分や第三者の利益のために代理権を使い、相手方がそれを知り又は知り得たときは、無権代理とみなす。", "c": "c55_03.html", "ct": "3 章「未成年者」"}, "horitsu-koi": {"t": "法律行為", "m": "意思表示によって権利や義務を発生・変更・消滅させる行為。売買契約・贈与・遺言・取消しなど。「取り消すことができる法律行為」のように、条文の主語としてよく出る。", "e": "成年被後見人の法律行為は取り消せるが、日用品の購入その他日常生活に関する行為は取り消せない（民法9条）。不法な条件を付した法律行為は無効（民法132条）。", "c": "c55_02.html", "ct": "2 章「権利能力・意思能力」"}, "seinen-hikokennin": {"t": "成年被後見人・被保佐人・被補助人", "m": "判断能力の程度に応じた三段階。成年被後見人（判断能力を欠く常況、後見人が代理）、被保佐人（著しく不十分、保佐人の同意が要る行為がある）、被補助人（不十分、審判で定めた行為だけ）。保佐人は被保佐人に付けられる人、補助人は被補助人に付けられる人で、家庭裁判所の審判で定めた特定の法律行為については代理権を持つ。", "e": "成年被後見人の法律行為は取り消せるが日用品の購入は取り消せない（民法9条）。被保佐人が保証をするには保佐人の同意が要る（民法13条1項2号）。補助開始の審判には本人の同意が要る（民法15条2項）。", "c": "c55_03.html", "ct": "3 章「未成年者」"}, "shinpan": {"t": "審判", "m": "スポーツの審判とは違い、法律では家庭裁判所がする判断をいう。後見開始・保佐開始・補助開始の審判などがある。", "e": "保佐開始の審判は、判断する力が著しく不十分な人について、本人や配偶者などの請求で家庭裁判所がする。後見開始の原因が消えても、家庭裁判所が請求により審判を取り消すまで効力は続く。", "c": "c55_03.html", "ct": "3 章「未成年者」"}, "shinzoku-shinto": {"t": "親族・親等", "m": "親族は、六親等内の血族、配偶者、三親等内の姻族。親等は親族間の世代の数で数え、兄弟姉妹やおじ・おばのような傍系は、一方から共通の祖先までさかのぼり、そこから他方まで下る世代の数で数える。", "e": "親と子は一親等、祖父母・孫・兄弟姉妹は二親等、おじ・おば・甥・姪は三親等、いとこは四親等。登記官は、自分の四親等内の親族が申請人である登記をすることができない（登記官の除斥）。"}, "shokken": {"t": "職権", "m": "申請がなくても登記官が自分の判断で登記をすること。表示に関する登記は現状を正しく記録することが目的なので、職権でできる場面が多い。", "e": "滅失した建物の登記、地目の変更、錯誤による更正、河川区域内の旨の記録、合筆後の抵当権の登記の移記。権利に関する登記は原則職権でできない。"}, "hozon-koi": {"t": "保存行為・管理行為・変更行為", "m": "共有物について、現状を守る行為が保存行為（各共有者が一人でできる）、使い方を決めるのが管理（持分の価格の過半数）、形や性質を変えるのが変更（全員の同意。ただし軽微な変更は過半数）。", "e": "不実の登記の抹消請求、無権原の占有者への明渡請求、地積の更正の登記、合体による登記等は保存行為。賃貸借の解除、分筆・合筆の登記は管理（軽微変更）。建物の取壊しや売却は変更・処分で全員。"}, "fudosan-dosan": {"t": "不動産・動産", "m": "不動産は、民法では土地とその定着物、不動産登記法では土地か建物をいう。動産は不動産と区別される物で、民法の加工の規定は動産についてのもの。", "e": "建物に改装を加えても加工の規定は使えず、改装部分は建物の所有者のものになる。動産の物権の譲渡は、引渡しが無いと第三者に対抗できない。"}, "k:家庭裁判所": {"t": "家庭裁判所", "m": "家族や相続にかかわる事件を扱う裁判所。後見開始の審判、不在者の財産の管理人の選任、失踪の宣告などをする。"}, "k:検察官": {"t": "検察官", "m": "犯罪を捜査して裁判にかける役目の公務員。民法では、公益の代表として、後見開始の審判や、不在者の財産の管理人の選任などを請求することができる。"}, "k:未成年後見監督人": {"t": "未成年後見監督人", "m": "未成年後見人の仕事を監督する人。"}, "k:回復": {"t": "回復", "m": "元の状態に戻すこと。失った物や権利を取り戻すこと。"}, "k:権利能力": {"t": "権利能力", "m": "権利を持ち、義務を負うことができる資格を、権利能力と呼びます。", "c": "c55_02.html", "ct": "2 章「権利能力・意思能力」"}, "k:同意権": {"t": "同意権", "m": "法定代理人などが、本人のする法律行為を、前もって認める権限。", "c": "c55_03.html", "ct": "3 章「未成年者」"}}, "skip": ["不動産", "一不動産一登記記録", "非課税"]}</script>
+<script>document.querySelectorAll('.q button').forEach(b=>b.addEventListener('click',()=>{const q=b.closest('.q');q.classList.add('done');q.querySelectorAll('button').forEach(x=>x.classList.toggle('ok',x.hasAttribute('data-ok')));if(!b.hasAttribute('data-ok'))b.classList.add('ng');}));
+const bar=document.querySelector('.bar .prog i'),now=document.querySelector('.bar .now'),hs=[...document.querySelectorAll('.sheet h2')];
+function upd(){const d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?100*d.scrollTop/m:0)+'%';let c='';for(const x of hs){if(x.getBoundingClientRect().top<120)c=x.dataset.t||'';}now.textContent=c;}
+addEventListener('scroll',upd,{passive:true});upd();
+// 用語の小窓。本文に出てくる用語集の語（やさしい版と同じ用語集）に点線を引き、押すと意味を下に出す。
+// 同じ語は、場面ごと（場面の無い章は節ごと）に最初の 1 回。見出し・リンク・ボタン・過去問の一覧・図・表の見出しの中は対象にしない。
+// 太字（その場で教えている語）には点線を引かず、その場面ではもう引かない。教科書の章で教えた語は、小窓に「教えた章」へのリンクが出る。
+(function () {
+  if (!window.YG) return;
+  const A = YG.alias, E = YG.ent;
+  const SK = new Set(YG.skip || []);   // 中に用語を含むが別の語（不動産の中の「動産」など）。先に食わせて、小窓にしない
+  const ks = Object.keys(A).concat([...SK]).sort((a, b) => b.length - a.length);
+  if (!ks.length) return;
+  const re = new RegExp(ks.map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|'), 'g');
+  const NG = 'a,button,summary,.meta,.labs,svg,h1,h2,h3,th,.bamen,.yg,.saki,nav,.stat,.kick,script,style';
+  document.querySelectorAll('.hero,.sheet').forEach(sec => {
+    let seen = new Set();
+    const w = document.createTreeWalker(sec, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
+      acceptNode: n => n.nodeType === 1
+        ? (n.classList.contains('bamen') ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP)   // 場面の区切りだけ拾う
+        : ((n.parentElement && n.parentElement.closest(NG)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT)
+    });
+    const ns = []; while (w.nextNode()) ns.push(w.currentNode);
+    ns.forEach(n => {
+      if (n.nodeType === 1) { seen = new Set(); return; }   // 場面が変わったら、もう一度引く
+      const s = n.nodeValue; let last = 0, f = null, m; re.lastIndex = 0;
+      const futo = n.parentElement.tagName === 'B';
+      while ((m = re.exec(s))) {
+        if (SK.has(m[0])) continue;
+        const id = A[m[0]]; if (seen.has(id)) continue; seen.add(id);
+        if (futo) continue;
+        f = f || document.createDocumentFragment();
+        f.append(s.slice(last, m.index));
+        const b = document.createElement('span'); b.className = 'yg'; b.tabIndex = 0; b.setAttribute('role', 'button'); b.dataset.y = id; b.textContent = m[0];
+        f.append(b); last = m.index + m[0].length;
+      }
+      if (f) { f.append(s.slice(last)); n.replaceWith(f); }
+    });
+  });
+  const p = document.createElement('div'); p.id = 'ygp'; p.hidden = true; p.setAttribute('role', 'dialog'); document.body.append(p);
+  function show(el) {
+    const e = E[el.dataset.y]; if (!e) return;
+    p.textContent = '';
+    const t = document.createElement('b'); t.textContent = e.t;
+    const m = document.createElement('p'); m.textContent = e.m; p.append(t, m);
+    if (e.e) { const x = document.createElement('p'); x.className = 'e'; x.textContent = e.e; p.append(x); }
+    if (e.c) { const a = document.createElement('a'); a.className = 'c'; a.href = e.c; a.textContent = e.ct + ' で学んだ語 ›'; p.append(a); }
+    const c = document.createElement('button'); c.type = 'button'; c.textContent = '閉じる'; c.addEventListener('click', () => { p.hidden = true; }); p.append(c);
+    p.hidden = false;
+  }
+  document.addEventListener('click', ev => {
+    const y = ev.target.closest('.yg'); if (y) { show(y); return; }
+    if (!ev.target.closest('#ygp')) p.hidden = true;
+  });
+  document.addEventListener('keydown', ev => {
+    if (ev.key === 'Escape') p.hidden = true;
+    if (ev.key === 'Enter' && document.activeElement && document.activeElement.classList.contains('yg')) show(document.activeElement);
+  });
+})();
+</script>
+</html>

@@ -71,13 +71,19 @@
          色は持たせず、群ごとに小見出し。準備中のものは薄く出して押せない -->
     <nav id="hub" class="hub" aria-label="コンテンツ">
       <!-- 質問 AI（テスト版、2026-11-27）。ログインして申し込んだ先着のテスターだけが使える。正本は experiments/kijutsu_ai/qa_kijutsu/web/tutor.html -->
+      <!-- 12/2 お試しの 2 つを並べる。質問 AI は期間限定、教科書（仮）は民法 総則だけ。生成は build/kyokasho_app.py → app/kyokasho/ -->
       <section class="hub-group">
-        <h2 class="db-heading">質問</h2>
+        <h2 class="db-heading">お試し中</h2>
         <div class="db-grid">
           <a class="db-btn" href="tutor.html">
             <span class="db-btn-mark" aria-hidden="true">問</span>
             <span class="db-btn-name">質問 AI</span>
-            <span class="db-btn-sub">テスト版・先着 20 人</span>
+            <span class="db-btn-sub">12/10まで</span>
+          </a>
+          <a class="db-btn" href="kyokasho/">
+            <span class="db-btn-mark" aria-hidden="true">教</span>
+            <span class="db-btn-name">教科書(仮)</span>
+            <span class="db-btn-sub">民法 総則</span>
           </a>
         </div>
       </section>
@@ -145,6 +151,7 @@
     <section id="updates" class="updates" aria-label="更新情報">
       <h2 class="updates-heading">更新</h2>
       <ul class="updates-list">
+        <li><time datetime="2026-12-02">12/2</time>教科書（仮）民法 総則 33 章をお試しで公開</li>
         <li><time datetime="2026-11-30">11/30</time>過去問ダウンロードに R8 を追加。質問 AI の枠を 50 人に拡大</li>
         <li><time datetime="2026-11-29">11/29</time>質問 AI（テスト版）を公開。ログインして申し込んだ先着 20 人</li>
         <li><time datetime="2026-11-28">11/28</time>座標計算の入門・応用編・ドリルを、x や θ を使う式に直した</li>

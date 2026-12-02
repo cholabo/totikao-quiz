@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>15 章 錯誤｜ちょらぼ教科書（お試し）</title>
+<link rel="canonical" href="../kyokasho/c55_14.html">
+<meta name="description" content="土地家屋調査士試験のための民法の教科書（お試し版）。15 章「錯誤」。錯誤／表意者の重大な過失／錯誤と第三者">
+<meta property="og:type" content="article"><meta property="og:site_name" content="ちょらぼ">
+<meta property="og:title" content="15 章 錯誤｜ちょらぼ教科書"><meta property="og:url" content="https://cholabo.jp/kyokasho/c55_14.html">
+<meta property="og:image" content="https://cholabo.jp/ogimage.png"><meta property="og:locale" content="ja_JP">
+<link rel="icon" href="/favicon.ico" type="image/x-icon">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>/* 教科書の段の見た目（build/kyokasho_kyo.py が各章に埋め込む）。2026-11-20
+   方針: 色は 3 つまで（緑＝決まり、金＝見方、藍＝基本の考え）。枠線と色面を減らし、余白と文字の大きさで区別する。 */
+:root{
+  --paper:#f6f4ef; --sheet:#fff; --ink:#22262b; --sub:#6b7078; --faint:#9a9ea5; --line:#e7e3da;
+  --green:#1d6b57; --green-w:#eef5f1; --gold:#9a6d12; --gold-w:#fbf5e4; --indigo:#434c9c; --indigo-w:#f1f2fa;
+  --maru:#c0392b; --batsu:#2b4bb0;
+  --serif:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho","Noto Serif JP",serif;
+  --sans:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic UI","Noto Sans JP",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.95;-webkit-font-smoothing:antialiased;font-feature-settings:"palt"}
+a{color:var(--green)}
+main{max-width:700px;margin:0 auto;padding:0 16px 80px}
+
+/* 上の帯: いまの章と、どこまで読んだか */
+.bar{position:sticky;top:0;z-index:10;background:rgba(246,244,239,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar .in{max-width:700px;margin:0 auto;padding:10px 16px 9px;display:flex;align-items:baseline;gap:10px;font-size:13px;color:var(--sub)}
+.bar b{font-family:var(--serif);font-size:15px;color:var(--ink);letter-spacing:.04em}
+.bar .now{margin-left:auto;font-size:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:55%}
+.bar .prog{height:2px;background:transparent}.bar .prog i{display:block;height:2px;width:0;background:var(--green);transition:width .1s linear}
+
+/* 章の頭 */
+.hero{padding:44px 4px 20px}
+.hero .kick{font-size:12.5px;letter-spacing:.18em;color:var(--green);font-weight:700}
+.hero h1{font-family:var(--serif);font-size:38px;font-weight:700;letter-spacing:.08em;line-height:1.3;margin:6px 0 10px}
+.hero .sub{color:var(--sub);font-size:15px;line-height:1.8;margin:0 0 16px}
+.hero .stat{display:flex;gap:18px;flex-wrap:wrap;font-size:12.5px;color:var(--sub);padding-top:14px;border-top:1px solid var(--line)}
+.hero .stat b{font-family:var(--serif);font-size:20px;color:var(--ink);margin-right:3px;font-weight:700}
+.hero .iri{display:block;margin-top:14px;font-size:13px;line-height:1.6;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:12px;padding:8px 14px;background:var(--sheet)}
+.hero .iri:before{content:"先に読む";display:block;font-size:11px;letter-spacing:.12em;color:var(--faint)}
+.hero .iri:after{content:" ›";color:var(--green)}
+
+.sheet{background:var(--sheet);border-radius:18px;padding:26px 24px 24px;margin:18px 0;box-shadow:0 1px 2px rgba(40,35,20,.04),0 8px 24px -12px rgba(40,35,20,.10)}
+.sheet.fig0{padding:18px 24px 14px}
+.figcap{font-size:12.5px;color:var(--sub);text-align:center;line-height:1.7;margin:6px 0 0}
+.fig{display:block;margin:16px auto;max-width:100%;height:auto}
+
+.toc{padding:18px 24px}
+.toc .t{font-size:12px;letter-spacing:.14em;color:var(--faint)}
+.toc ol{list-style:none;margin:6px 0 0;padding:0;counter-reset:t}
+.toc li{counter-increment:t;border-top:1px solid var(--line)}.toc li:first-child{border-top:0}
+.toc a{display:flex;gap:12px;align-items:baseline;padding:9px 0;color:var(--ink);text-decoration:none;font-size:15px}
+.toc a:before{content:counter(t);font-family:var(--serif);font-size:15px;color:var(--green);width:1.2em;text-align:center}
+.toc a .n{margin-left:auto;font-size:12px;color:var(--faint)}
+
+/* 節 */
+.sheet h2{font-family:var(--serif);font-size:23px;font-weight:700;letter-spacing:.05em;line-height:1.5;margin:0 0 14px;display:flex;gap:12px;align-items:center}
+.sheet h2 .num{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;font-family:var(--sans);font-size:14px;font-weight:700;display:grid;place-items:center;letter-spacing:0}
+.sheet.yomi h2 .num{background:var(--faint)}
+.sheet.yomi h2:after{content:"読みもの";font-family:var(--sans);font-size:11px;font-weight:400;color:var(--faint);border:1px solid var(--line);border-radius:999px;padding:0 9px;letter-spacing:.08em}
+.sheet h3{font-size:15px;margin:22px 0 4px;color:var(--sub)}
+p{margin:14px 0}
+.koe,.hook{margin:18px 0 10px}
+
+/* 決まりの文 */
+.rule{position:relative;margin:16px 0 8px;padding:14px 16px 9px 20px;background:var(--green-w);border-radius:12px;font-weight:600;font-size:16.5px;line-height:1.85}
+.rule:before{content:"";position:absolute;left:8px;top:16px;bottom:14px;width:3px;border-radius:2px;background:var(--green)}
+.rule .meta{display:block;margin-top:5px;font-size:11.5px;font-weight:400;color:var(--faint);line-height:1.6}
+.rule .meta a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+.rule .meta summary{cursor:pointer;list-style:none}.rule .meta summary::-webkit-details-marker{display:none}
+.rule .meta .kq{color:var(--green);font-weight:600;white-space:nowrap;margin-left:2px}
+.rule .meta .kq:after{content:" ▾"}.rule .meta[open] .kq:after{content:" ▴"}
+.rule .meta ul{list-style:none;margin:8px 0 6px;padding:10px 12px;background:#fff;border-radius:10px;font-size:13px;color:#4a4f57;line-height:1.75}
+.rule .meta li{margin:0 0 10px}.rule .meta li:last-child{margin:0}
+.rule .meta .lab{font-weight:700;color:var(--green);text-decoration:none}
+.rule .meta .ans{font-weight:700;margin-left:4px}.rule .meta .o{color:var(--maru)}.rule .meta .x{color:var(--batsu)}
+.ctx{color:var(--faint)}
+
+/* 理由 */
+.why2{margin:6px 0 12px 20px;font-size:14.5px;color:#4a4f57;line-height:1.85}
+.why2 b,.why2 summary{font-size:11px;font-weight:700;letter-spacing:.12em;color:var(--green);margin-right:8px}
+.why2.tatamu{margin-top:0}.why2.tatamu summary{cursor:pointer;list-style:none;display:inline-block;color:var(--faint);font-weight:400;letter-spacing:.06em}
+.why2.tatamu summary::-webkit-details-marker{display:none}
+.why2.tatamu summary:after{content:" ▾"}.why2.tatamu[open] summary:after{content:" ▴"}
+.why2.tatamu[open] summary{display:block;color:var(--green);font-weight:700;letter-spacing:.12em}
+
+/* 出題・あとでつながる */
+.deru,.ato{margin:12px 0;padding:10px 0 0;border-top:1px dashed var(--line);font-size:13.5px;color:#4a4f57;line-height:1.8}
+.deru b,.ato b{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.12em;margin-right:8px;color:var(--green)}
+.ato b{color:var(--sub)}
+.deru .labs{display:block;font-size:11.5px;color:var(--faint);margin-top:2px}.deru .labs a{color:var(--faint);text-underline-offset:3px}
+
+/* 見方・基本の考え */
+.back,.kangae{margin:16px 0;padding:12px 16px;border-radius:12px;font-size:14.5px;line-height:1.85}
+.back{background:var(--gold-w)}.back a{color:var(--gold);font-weight:700;text-decoration:none;font-size:14.5px}
+.kangae{background:var(--indigo-w)}.kangae b{color:var(--indigo)}.kangae a{font-size:12px;color:var(--indigo);margin-left:6px;text-decoration:none;white-space:nowrap}
+
+/* 確かめ */
+.q{margin:20px 0 6px;padding:16px 18px 14px;border:1.5px solid var(--line);border-radius:16px;background:#fdfcfa}
+.q>b{display:inline-block;font-size:11px;letter-spacing:.14em;color:#fff;background:var(--ink);border-radius:999px;padding:1px 11px;margin-bottom:6px;font-weight:700}
+.q br:first-of-type{display:none}
+.q .btns{display:flex;gap:10px;margin-top:10px}
+.q button{flex:1;height:46px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font-size:20px;font-family:var(--sans);color:var(--ink);cursor:pointer;transition:background .15s,border-color .15s}
+.q button:hover{border-color:#bbb}
+.q.done button.ok{background:#e4f3ea;border-color:#7dbf9c;font-weight:700}
+.q.done button.ng{background:#fbe3e1;border-color:#e3a39c}
+.chu{display:block;color:#9a6d12;font-size:12.5px;line-height:1.7;margin-top:2px}
+.kakomon .q{margin:14px 0 4px}.kakomon .q>b{background:var(--green)}
+.q .kr{display:block;margin:6px 0 4px;padding-left:10px;border-left:3px solid var(--line);color:var(--ink)}.q a.ap{font-size:12.5px;color:var(--green);text-decoration:none;font-weight:700}
+.q .ans{display:none;margin-top:10px;font-size:14px;line-height:1.8;color:#4a4f57}.q.done .ans{display:block}
+
+/* まとめ・表 */
+table{border-collapse:collapse;width:100%;font-size:14px;line-height:1.7;margin:10px 0}
+th,td{border-bottom:1px solid var(--line);padding:9px 8px;text-align:left;vertical-align:top}
+thead th,tr:first-child th{font-size:12px;color:var(--sub);font-weight:700;letter-spacing:.06em;border-bottom:1.5px solid var(--ink)}
+tr:not(:first-child) th:first-child{color:var(--sub);font-weight:600;white-space:nowrap}
+table{table-layout:auto;word-break:break-all;overflow-wrap:anywhere}
+.matome h2 .num{background:var(--ink)}
+.shiten{margin:6px 0 18px;padding:14px 16px 8px;border-radius:12px;background:var(--green-w)}
+.shiten h3{margin:0 0 6px;font-size:12px;color:var(--green);letter-spacing:.08em}
+.shiten ol{margin:0;padding-left:1.3em}.shiten li{margin:0 0 10px;font-size:14.5px;line-height:1.85}
+.shiten li b{display:block}
+/* 過去問に出ていない決まり（11/24 夜）: 最初の畳んだ版の見た目で、畳まない。灰色の小さな札に、決まりの文を箇条で */
+.hoka{margin:22px 0 4px;padding:12px 16px 8px;border-radius:12px;background:var(--paper)}
+.hoka .hoka-t{font-size:14px;font-weight:700;color:var(--sub)}
+.hoka p{font-size:13px;color:var(--sub);line-height:1.8;margin:6px 0 8px}
+.hoka ul{margin:0;padding-left:1.2em}.hoka li{font-size:14px;line-height:1.85;margin:0 0 8px}
+.hoka li .src{font-size:11.5px;color:var(--faint);white-space:nowrap}.hoka li .src a{color:var(--faint);text-decoration:underline dotted;text-underline-offset:3px}
+
+.foot{display:flex;justify-content:space-between;gap:12px;margin:26px 0 10px;font-size:14px}
+.foot a,.foot span{flex:1;padding:14px 16px;border-radius:14px;background:var(--sheet);text-decoration:none;color:var(--ink);box-shadow:0 1px 2px rgba(40,35,20,.04)}
+.foot small{display:block;font-size:11px;color:var(--faint);letter-spacing:.1em}
+.foot .next{text-align:right}.foot span{color:var(--faint)}
+.note{font-size:12px;color:var(--faint);line-height:1.8;margin:18px 4px}
+small{color:var(--sub)}
+
+@media (max-width:480px){
+  body{font-size:15.5px}.hero{padding-top:30px}.hero h1{font-size:31px}
+  .sheet{padding:22px 18px 20px;border-radius:16px}.sheet h2{font-size:20.5px}
+  .rule{font-size:16px}
+}
+.rule.saikei{background:#f6f5f1}.rule.saikei:before{background:var(--faint)}.rule .meta .sk{color:var(--sub)}
+.kj{display:flex;gap:10px;flex-wrap:wrap}.kj a{font-size:13.5px;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:3px 14px;color:var(--green);background:#fff}
+.sheet h3{font-size:13px;letter-spacing:.1em;color:var(--sub);margin:26px 0 2px;padding-top:14px;border-top:1px solid var(--line)}
+.saki{font-size:12px;color:var(--sub);margin:-2px 0 10px 20px}.saki:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--gold);margin-right:6px;vertical-align:1px}
+td.grp{font-size:12.5px;font-weight:700;color:var(--green);letter-spacing:.04em;padding-top:16px;border-bottom:1px solid var(--green)}
+table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:38%}
+/* スマホ幅の表（11/22 管理人「スマホだとやたら縦長になる」）: 行の見出しを折り返し、列の幅を決める。札の余白にはみ出して幅をかせぐ。列の数の class（c2〜c5）は build が付ける */
+@media (max-width:520px){
+  table{table-layout:fixed;font-size:13px;line-height:1.6;width:calc(100% + 20px);margin:10px -10px;word-break:normal;line-break:strict}
+  th,td{padding:8px 5px}
+  thead th,tr:first-child th{font-size:11.5px;letter-spacing:0}
+  tr:not(:first-child) th:first-child,table.sakai tr:not(:first-child) th:first-child{white-space:normal;width:auto}
+  table.c2 tr:first-child>:first-child{width:30%}
+  table.c2.sakai tr:first-child>:first-child{width:38%}
+  table.c3 tr:first-child>:first-child{width:23%}
+  table.c4 tr:first-child>:first-child{width:25%}
+  table.c5 tr:first-child>:first-child{width:22%}
+  table.c3,table.c4,table.c5{font-size:12.5px}
+}
+
+/* 用語の小窓 */
+.yg{border-bottom:1px dotted currentColor;cursor:help}
+.yg:focus-visible{outline:2px solid #6b8e4e;outline-offset:2px;border-radius:3px}
+#ygp{position:fixed;left:50%;transform:translateX(-50%);bottom:14px;width:min(560px,calc(100% - 24px));max-height:60vh;overflow:auto;background:#fffdf6;color:#222;border:1px solid #cfc7b0;border-radius:14px;padding:14px 16px 12px;box-shadow:0 10px 34px rgba(0,0,0,.2);z-index:60;font-size:14px;line-height:1.75}
+#ygp[hidden]{display:none}
+#ygp b{display:block;font-size:15px;margin-bottom:4px}
+#ygp p{margin:0 0 6px}
+#ygp p.e{color:#555;font-size:13px}
+#ygp a.c{display:block;margin:2px 0 0;font-size:13px;color:#1d6b57;text-decoration:none;font-weight:700}
+#ygp button{display:block;margin:6px 0 0 auto;border:1px solid #cfc7b0;background:#fff;border-radius:8px;padding:4px 12px;font:inherit;font-size:13px;cursor:pointer}
+
+/* ことばの箱（まぎらわしい語を並べて説明する） */
+dl.kotoba{margin:18px 0;padding:12px 16px 6px;background:#f7f5ee;border:1px solid #e3ddc9;border-radius:12px}
+dl.kotoba .kt{font-size:12px;letter-spacing:.12em;color:#7a6f52;margin-bottom:6px}
+dl.kotoba dt{font-weight:700;margin-top:8px}
+dl.kotoba dd{margin:2px 0 8px;line-height:1.8}
+
+/* 話の場面 */
+.bamen{margin:34px 0 12px;padding-top:18px;border-top:1px solid #e6e1d2;font-family:"Shippori Mincho",serif;font-weight:700;font-size:19px;line-height:1.5}
+.bamen > span:first-child{display:block;font-family:"Zen Kaku Gothic New",sans-serif;font-size:12px;font-weight:500;letter-spacing:.14em;color:#8a7a4f;margin-bottom:2px}
+h2 + .bamen{border-top:0;padding-top:0;margin-top:14px}
+p.ketsu{margin:14px 0;padding:10px 14px;border-left:4px solid #c9a44a;background:#fbf7ea;border-radius:0 10px 10px 0;font-weight:500}
+.sheet > .bamen:first-child{border-top:0;padding-top:0;margin-top:4px}
+/* 11/26 過去問の無い単元のまとめ: 区切りは場面と同じ、札は欄と同じ見た目（場面の中なので、上の余白だけ詰める） */
+.hoka.fuda{margin:14px 0 4px}
+.bamen.tangen > span:first-child{color:var(--sub)}
+/* 11/27 見本: 2 周目に回す所（過去問に出ていない単元のまとめ・章末の欄）を、題だけ出して折りたたむ */
+details.tatamu{margin:26px 0 10px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper)}
+details.tatamu > summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:10px;padding:12px 14px;font-size:15px;line-height:1.5}
+details.tatamu > summary::-webkit-details-marker{display:none}
+details.tatamu > summary:after{content:"開く";margin-left:auto;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu[open] > summary:after{content:"閉じる"}
+details.tatamu > summary .nishu{flex:none;font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff}
+details.tatamu > summary b{font-family:"Shippori Mincho",serif;font-size:16px}
+details.tatamu > summary em{font-style:normal;font-size:12px;color:var(--faint);white-space:nowrap}
+details.tatamu .tatamu-in{padding:0 14px 12px}
+details.tatamu .tatamu-in > p.koe:first-child{margin-top:4px}
+details.tatamu .hoka.fuda{background:#fff}
+.toc a .n{margin-left:auto}
+details.tatamu.ko{margin:14px 0 4px}
+details.tatamu.ko > summary b{font-family:inherit;font-size:14px;font-weight:700;color:var(--sub)}
+.nishu-note{margin:14px 0 0;padding:10px 14px;border:1px dashed #d9d3c2;border-radius:12px;background:var(--paper);font-size:14px;line-height:1.8;color:var(--sub)}
+.nishu-note .nishu{font-size:11px;letter-spacing:.08em;color:#8a7a4f;border:1px solid #d9d3c2;border-radius:999px;padding:1px 8px;background:#fff;margin-right:8px;white-space:nowrap}
+.sheet.matome > details.tatamu{margin:0}
+</style>
+<div class="bar"><div class="in"><a href="/" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">調査士</a><a href="./" style="color:inherit;text-decoration:none;border:1px solid #d9d4c8;border-radius:999px;padding:1px 10px;font-size:12px;white-space:nowrap">目次</a><span>民法</span><b>錯誤</b><span class="now"></span></div><div class="prog"><i></i></div></div>
+<main>
+<header class="hero">  <script async src="https://www.googletagmanager.com/gtag/js?id=G-C34PHRSJN4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag("js", new Date());
+    gtag("config", "G-C34PHRSJN4");
+  </script>
+<div class="kick">教科書　民法</div><h1>錯誤</h1>
+<p class="sub">思い違いをしてした意思表示は、取り消すことができる場合があります。取り消せる要件と、取り消したことをだれに主張できるかを見ます。</p>
+<div class="stat"><span><b>4</b>決まり</span><span><b>2</b>過去問の肢</span><span><b>4</b>確かめ</span></div>
+</header>
+<nav class="sheet toc"><div class="t">この章の流れ</div><ol><li><a href="#b1">錯誤とは</a></li><li><a href="#b2">基礎事情の錯誤</a></li><li><a href="#b3">表意者の重大な過失</a></li><li><a href="#b4">錯誤と第三者</a></li><li><a href="#kakomon">この章の過去問を解く<span class="n">2 肢</span></a></li></ol></nav>
+<section class="sheet" id="s1">
+<div class="bamen" id="b1"><span>場面 1</span>錯誤とは</div><p class="koe">佐藤さんは、持っている土地を、田中さんに 1,000 万円で売るつもりでした。ところが、田中さんに渡した申込みの書面に、0 を 1 つ落として「100 万円」と書いてしまいました。佐藤さんは書面を読み返しましたが、見落としました。佐藤さんに、ひどい不注意（重大な過失）はありません。田中さんは、書き間違いだとは思わず、すぐに承諾しました。佐藤さんは、この売買を取り消せるでしょうか。</p><p class="ketsu">取り消すことができます。値段が 10 分の 1 になるほどの思い違いは、売るかどうかを左右する、重要な思い違いで、佐藤さんに重大な過失も無いからです。</p><p class="koe">思い違いのことを、<b>錯誤</b>と呼びます。民法は、錯誤を 2 つに分けています。1 つは、表示に対応する意思が欠けている錯誤です。「100 万円で売る」という意思は、佐藤さんにはありません。言い間違いや書き間違いが、これに当たります。</p><p class="koe">もう 1 つは、表意者が法律行為の基礎とした事情についての認識が、事実と違っている錯誤で、これを<b>基礎事情の錯誤</b>と呼びます。売る・買うと決めた前提の事情を、事実と違って思い込んでいた場合です。</p><p class="koe">錯誤があっても、いつでも取り消せるわけではありません。その錯誤が、法律行為の目的と、取引の世の中の常識（取引上の社会通念）に照らして、重要なものであることが要ります。</p><div class="rule" id="mt-sosoku-sakugo-torikeshi-95-1">意思表示は、①意思表示に対応する意思を欠く錯誤、又は②表意者が法律行為の基礎とした事情についてのその認識が真実に反する錯誤に基づくものであって、その錯誤が法律行為の目的及び取引上の社会通念に照らして重要なものであるときは、取り消すことができる。<div class="meta"><a href="../jobun/minpo95.html" target="_blank" rel="noopener" title="民法95条1項">民法95条1項</a></div></div><div class="q"><b>確かめ</b><div>鈴木さんは、家を 3,000 万円で売るつもりで、書面に「300 万円」と書き間違えた。鈴木さんに重大な過失は無い。この売買は、錯誤により初めから無効である。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。無効ではありません。重要な錯誤による意思表示は、取り消すことができます。</div></div><div class="bamen" id="b2"><span>場面 2</span>基礎事情の錯誤</div><p class="koe">佐藤さんは、持っている土地を、田中さんに 1,000 万円で売りました。田中さんは、「この土地の前に、新しい道路ができる」という話を信じて、買うことにしたのでした。ところが、道路の話は、うわさにすぎませんでした。田中さんは、買う時に、道路の話を佐藤さんに何も言っていませんでした。田中さんは、錯誤を理由に、売買を取り消せるでしょうか。</p><p class="ketsu">取り消せません。道路ができることを売買の前提にしている、と言葉でも態度でも表示していなかったからです。</p><p class="koe">田中さんの「買います」という意思は、表示と食い違っていません。思い違いをしたのは、買うと決めた理由（動機）のほうです。道路ができるという事情は、田中さんが法律行為の基礎とした事情で、田中さんの錯誤は、基礎事情の錯誤です。</p><p class="koe">基礎事情の錯誤は、その事情が法律行為の基礎とされていることが表示されていたときに限って、取り消すことができます。買う時に「道路ができると聞いたので、買います」と伝えていれば、表示されていたことになります。田中さんは、何も言わず、そぶりも見せずに買ったので、道路の事情は、田中さんの心の中にとどまっています。</p><div class="rule" id="mt-sosoku-sakugo-kiso-jijo-hyoji-95-2">表意者が法律行為の基礎とした事情についてのその認識が真実に反する錯誤（動機の錯誤）による意思表示の取消しは、その事情が法律行為の基礎とされていることが表示されていたときに限り、することができる。<div class="meta"><a href="../jobun/minpo95.html" target="_blank" rel="noopener" title="民法95条2項">民法95条2項</a></div></div><div class="q"><b>確かめ</b><div>伊藤さんは、「近くに駅ができる」と信じて土地を買ったが、そのことを買う時に売主に何も伝えていなかった。伊藤さんは、錯誤を理由にこの売買を取り消すことができない。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。買うと決めた前提の事情の錯誤は、その事情が売買の基礎とされていることが表示されていたときに限って、取り消せます。伊藤さんは、何も伝えていません。</div></div><div class="bamen" id="b3"><span>場面 3</span>表意者の重大な過失</div><p class="koe">佐藤さんは、持っている土地を、田中さんに 1,000 万円で売るつもりでした。ところが、田中さんに渡した申込みの書面に、「100 万円」と書いてしまいました。佐藤さんは、書面を作ったあと、一度も読み返さずに渡していました。読み返せば、すぐに気づく書き間違いでした。田中さんは、書き間違いだとは気づかず、気づかなかったことに、ひどい不注意もありませんでした。田中さんは承諾しました。佐藤さんは、錯誤を理由に、売買を取り消せるでしょうか。</p><p class="ketsu">取り消せません。佐藤さんの錯誤は、佐藤さんのひどい不注意から生じたものだからです。</p><p class="koe">普通の人ならすべき注意を、ひどく欠いていることを、<b>重大な過失</b>と呼びます。縮めて<b>重過失</b>ともいいます。錯誤が、表意者の重大な過失によるものだったときは、原則として、取り消すことができません。</p><p class="koe">ただし、相手方が、表意者に錯誤があることを知っていたとき、又は重大な過失によって知らなかったときは、表意者に重大な過失があっても、取り消すことができます。</p><p class="koe">次の決まりの「悪意」は、相手方が錯誤を知っていたことです。</p><div class="rule" id="minpo-sosoku-sakugo-jusakushitsu-95-3">重大な過失による錯誤は取り消せないが、相手方が悪意又は重過失なら取り消せる。<details class="meta"><summary><a href="../jobun/minpo95.html" target="_blank" rel="noopener" title="民法95条3項">民法95条3項</a>　<span class="kq">過去問 2</span></summary><ul><li><a class="lab" href="../quiz.html?start=R7-1-ア&mode=year" target="_blank" rel="noopener">R7-1-ア</a>　錯誤による意思表示は、その錯誤が表意者の重大な過失によるものであった場合であっても、相手方が表意者に錯誤があることを重大な過失により知らなかったときは、取り消すことができる。 <span class="ans o">◯</span></li><li><a class="lab" href="../quiz.html?start=H17-2-3&mode=year" target="_blank" rel="noopener">H17-2-3</a>　AB間でAがBに土地を売り渡す契約を締結したが、Aの意思表示について法律行為の要素に錯誤があった場合において、Aに重大な過失があったときは、Aはその意思表示の取消を主張することができない。 <span class="ans o">◯</span></li></ul></details></div><div class="back"><b>どちらの責任が大きいか</b>：一度も読み返さなかった佐藤さんの落ち度は、大きいものです。ただ、相手方が書き間違いに気づきながら黙って承諾したのなら、相手方にも同じだけの落ち度があります。佐藤さんだけを責める理由はありません。</div><div class="q"><b>確かめ</b><div>高橋さんは、読み返せばすぐ気づく値段の書き間違いをして、申込みをした。相手方は、書き間違いに気づきながら、黙って承諾した。高橋さんは、錯誤を理由に取り消すことができる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">◯。錯誤が表意者の重大な過失によるものでも、相手方が錯誤を知っていたときは、取り消すことができます。</div></div><div class="bamen" id="b4"><span>場面 4</span>錯誤と第三者</div><svg class="fig" viewBox="0 0 320 241" width="320" role="img" aria-label="佐藤さんが書き間違えて田中さんに売り、田中さんが不動産業者に転売し、そのあと佐藤さんが取り消した" data-ketsu="佐藤さん→不動産業者｜✕｜取り戻せない" data-obi="佐藤さんは、不動産業者に対抗できない"><path d="M52.0,119.0 Q160.0,169.2 261.7,122.0" fill="none" stroke="#22262b" stroke-width="3"/><path d="M268.0,119.0 L260.3,128.6 L255.7,118.7 z" fill="#22262b"/><circle cx="160.0" cy="144.1" r="10" fill="#c0392b"/><path d="M155.8,139.9 l8.4,8.4 M164.2,139.9 l-8.4,8.4" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><text x="160.0" y="167.1" font-size="11.5" text-anchor="middle" font-weight="700" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">取り戻せない</text><line x1="73.0" y1="42.0" x2="131.0" y2="42.0" stroke="#22262b" stroke-width="2"/><path d="M138.0,42.0 L128.0,47.0 L128.0,37.0 z" fill="#22262b"/><line x1="181.0" y1="42.0" x2="239.0" y2="42.0" stroke="#22262b" stroke-width="2"/><path d="M246.0,42.0 L236.0,47.0 L236.0,37.0 z" fill="#22262b"/><g fill="#f1ead8" stroke="#333" stroke-width="1.3"><circle cx="52.0" cy="29" r="8.5"/><path d="M37.0,56 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="52.0" y="74.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">佐藤さん</text><text x="52.0" y="89.0" font-size="10.5" text-anchor="middle" fill="#6b7078">売主</text><g fill="#e6efd8" stroke="#333" stroke-width="1.3"><circle cx="160.0" cy="29" r="8.5"/><path d="M145.0,56 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="160.0" y="74.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">田中さん</text><text x="160.0" y="89.0" font-size="10.5" text-anchor="middle" fill="#6b7078">買主</text><g fill="#f6dcc8" stroke="#333" stroke-width="1.3"><circle cx="268.0" cy="29" r="8.5"/><path d="M253.0,56 v-3 a15,13 0 0 1 30,0 v3 z"/></g><text x="268.0" y="74.0" font-size="13" text-anchor="middle" font-weight="700" fill="#22262b">不動産業者</text><rect x="238.0" y="96" width="77.0" height="19" rx="9.5" fill="#eef5f1" stroke="#1d6b57" stroke-width="1.2"/><text x="276.5" y="109.5" font-size="10.5" text-anchor="middle" font-weight="700" fill="#1d6b57">善意・無過失</text><text x="105.5" y="15.0" font-size="11" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">① 書き間違えて売る</text><text x="213.5" y="15.0" font-size="11" text-anchor="middle" stroke="#fff" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round" fill="#22262b">② 転売</text><text x="160.0" y="197.1" font-size="11" text-anchor="middle" font-weight="700" fill="#c0392b">③ 佐藤さんが、田中さんとの売買を取り消した</text><rect x="6" y="205" width="308" height="30" rx="8" fill="#f6f4ef"/><text x="16.0" y="224.6" font-size="10.5" font-weight="700" fill="#6b7078">結論</text><text x="179.0" y="225.1" font-size="12.5" text-anchor="middle" font-weight="700" fill="#22262b">佐藤さんは、不動産業者に対抗できない</text></svg><p class="koe">佐藤さんは、持っている土地を、田中さんに 1,000 万円で売るつもりで、申込みの書面に「100 万円」と書き間違えました。田中さんは、書き間違いだとは思わずに承諾しました。佐藤さんに重大な過失は無く、この錯誤は、取り消すことのできる重要な錯誤です。</p><p class="koe">佐藤さんが取り消す前に、田中さんは、この土地を、不動産業者に売っていました（転売していました）。不動産業者は、佐藤さんの書き間違いのことを知らず、知らないことに過失もありませんでした。そのあとで、佐藤さんは、田中さんとの売買を取り消しました。佐藤さんは、不動産業者から土地を取り戻せるでしょうか。</p><p class="ketsu">取り戻せません。佐藤さんは、取り消したことを、善意で過失の無い不動産業者に対抗できません。</p><p class="koe">取り消すと、売買は初めから無効だったことになります。本来なら、田中さんは初めから所有者でなかったことになり、田中さんから買った不動産業者も、土地を取得できないはずです（制限行為能力者の相手方の保護の章）。</p><p class="koe">ただ、錯誤による取消しは、善意でかつ過失の無い第三者には、対抗できません。心裡留保や虚偽表示では、第三者は善意であれば守られました（心裡留保・虚偽表示の章）。錯誤では、過失が無いことまで求められます。</p><div class="rule" id="mt-sosoku-sakugo-daisansha-95-4">錯誤による意思表示の取消しは、善意でかつ過失がない第三者に対抗することができない。<div class="meta"><a href="../jobun/minpo95.html" target="_blank" rel="noopener" title="民法95条4項">民法95条4項</a></div></div><div class="q"><b>確かめ</b><div>錯誤による意思表示の取消しは、取消し前に現れた善意の第三者には、その第三者が知らないことに過失があったときでも、対抗することができない。</div><div class="btns"><button>◯</button><button data-ok>✕</button></div><div class="ans">✕。錯誤による取消しを対抗できないのは、善意で、しかも過失の無い第三者です。善意でも過失があれば、対抗できます。</div></div></section>
+<section class="sheet matome"><h2 data-t="まとめ"><span class="num">✓</span>この章のまとめ</h2><div class="shiten"><h3>この章を通して</h3><ol><li><b>思い違いがあっても、いつでも取り消せるわけではない。</b>錯誤が重要なものであることが要ります。買うと決めた前提の事情の思い違いなら、その事情が基礎とされていると表示されていたことも要ります。</li><li><b>表意者の落ち度と、相手方の落ち度を比べる。</b>表意者に重大な過失があれば、原則として取り消せません。ただ、相手方が錯誤を知り、又は重大な過失で知らなかったときは、取り消せます。</li><li><b>第三者は、善意で過失も無いときに守られる。</b>心裡留保や虚偽表示では、第三者は善意であれば守られました。錯誤では、過失が無いことまで要ります。</li></ol></div><table class="c2"><tr><th>場面</th><th>結論</th></tr><tr><th>錯誤</th><td>錯誤が重要なものなら、取り消せる（無効ではない）</td></tr><tr><th>基礎事情の錯誤</th><td>その事情が基礎とされていることが表示されていたときに限って、取り消せる</td></tr><tr><th>重大な過失</th><td>表意者に重大な過失があれば、原則として取り消せない。相手方が錯誤を知り、又は重大な過失で知らなかったときは、取り消せる</td></tr><tr><th>錯誤と第三者</th><td>取消しを、善意で過失の無い第三者に対抗できない</td></tr></table><details class="tatamu"><summary><span class="nishu">2 周目</span><b>出ていない決まり</b><em>決まり 4</em></summary><div class="tatamu-in"><div class="hoka fuda"><p>次の決まりは、これまでの過去問には出ていません。</p><ul><li id="mt-sosoku-sakugo-jukashitsu-kijun">錯誤における表意者の重大な過失の有無は、普通の知慮を有する者がすべき注意の程度を標準として定める。 <span class="src"><a href="../jobun/minpo95.html" target="_blank" rel="noopener" title="民法95条3項">民法95条3項</a>・<span title="大判大6.11.8">大判大6.11.8</span></span></li><li id="mt-sosoku-sakugo-kyotsu-95-3-2">錯誤が表意者の重大な過失によるものであっても、相手方が表意者と同一の錯誤に陥っていたときは、表意者はその意思表示を取り消すことができる。 <span class="src"><a href="../jobun/minpo95.html" target="_blank" rel="noopener" title="民法95条3項2号">民法95条3項2号</a></span></li><li id="mt-sosoku-sakugo-mokuji-hyoji">動機の錯誤で意思表示の効力を争うのに要る、法律行為の基礎とした事情の表示は、黙示的なものでもよい（離婚に伴う財産分与で、自分に課税されないことを当然の前提とし、その旨を黙示的に表示していた場合など）。 <span class="src"><a href="../jobun/minpo95.html" target="_blank" rel="noopener" title="民法95条2項">民法95条2項</a>・<span title="最判平元.9.14">最判平元.9.14</span>・<a href="../jobun/minpo95.html" target="_blank" rel="noopener" title="民法95条1項2号">民法95条1項2号</a></span></li><li id="mh-sosoku-sakugo-sozoku-houki">相続の放棄は家庭裁判所が申述を受理することで効力を生ずるが、私法上の財産上の法律行為であるから、錯誤の規定の適用がある。 <span class="src"><a href="../jobun/minpo95.html" target="_blank" rel="noopener" title="民法95条">民法95条</a>・<a href="../jobun/minpo938.html" target="_blank" rel="noopener" title="民法938条">民法938条</a>・<span title="最判昭40.5.27">最判昭40.5.27</span></span></li></ul></div></div></details></section>
+<section class="sheet kakomon" id="kakomon"><h2 data-t="過去問"><span class="num">問</span>この章の過去問を解く</h2><p class="koe">この章の決まりから出た過去問は 2 肢です（H17〜R7）。◯か✕かを選ぶと、答えと、元になる決まりが出ます。</p><div class="q"><b>R7-1-ア</b><div>錯誤による意思表示は、その錯誤が表意者の重大な過失によるものであった場合であっても、相手方が表意者に錯誤があることを重大な過失により知らなかったときは、取り消すことができる。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">重大な過失による錯誤は取り消せないが、相手方が悪意又は重過失なら取り消せる。</span><a class="ap" href="../quiz.html?start=R7-1-ア&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div><div class="q"><b>H17-2-3</b><div>AB間でAがBに土地を売り渡す契約を締結したが、Aの意思表示について法律行為の要素に錯誤があった場合において、Aに重大な過失があったときは、Aはその意思表示の取消を主張することができない。</div><div class="btns"><button data-ok>◯</button><button>✕</button></div><div class="ans">答えは ◯。<span class="kr">重大な過失による錯誤は取り消せないが、相手方が悪意又は重過失なら取り消せる。</span><a class="ap" href="../quiz.html?start=H17-2-3&mode=year" target="_blank" rel="noopener">アプリで解説を読む ›</a></div></div></section>
+<div class="foot"><a class="prev" href="c55_13b.html"><small>前</small>虚偽表示の類推適用</a><a class="next" href="c55_14b.html"><small>次の章</small>詐欺・強迫</a></div>
+
+<section class="sheet koe-box" id="koe">
+<style>
+.koe-box{margin-top:28px}
+.koe-box h2{font-family:var(--serif);font-size:18px;margin:0 0 6px}
+.koe-box p{font-size:14px;color:var(--sub);margin:0 0 10px}
+.koe-box textarea{width:100%;min-height:96px;font:inherit;font-size:15px;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);resize:vertical}
+.koe-box button{margin-top:8px;font:inherit;font-weight:700;font-size:14px;padding:8px 18px;border-radius:999px;border:1px solid var(--green);background:var(--green);color:#fff;cursor:pointer}
+.koe-box button:disabled{opacity:.5}
+.koe-box .st{font-size:13px;color:var(--sub);margin-top:6px;min-height:1.4em}
+a[data-mada]{pointer-events:none;opacity:.55}
+a[data-mada] small:after{content:"（準備中）"}
+</style>
+<h2>分かりにくい所を教えてください</h2>
+<p>お試し版です。分かりにくかった所、言葉が引っかかった所があれば、場面の番号を添えて送ってください（名前は要りません）。</p>
+<form id="koe-form"><textarea id="koe-t" maxlength="500" placeholder="例）場面 2 の「〜」が分かりにくい"></textarea><br><button id="koe-b" type="submit">送る</button><div class="st" id="koe-s" aria-live="polite"></div></form>
+<script>
+(function(){
+  var f=document.getElementById('koe-form'),t=document.getElementById('koe-t'),b=document.getElementById('koe-b'),s=document.getElementById('koe-s');
+  f.addEventListener('submit',function(e){e.preventDefault();var v=t.value.trim();if(!v){s.textContent='書いてから送ってください。';return;}
+    b.disabled=true;s.textContent='送信中…';
+    fetch('https://script.google.com/macros/s/AKfycbykTsPoM-VFHtSWZUmS-TTqZyi7gtJd637B94mw5i_rDgeNtd6_XCRLLTQQ7Z6Fj_x9/exec',{method:'POST',mode:'no-cors',body:new URLSearchParams({questionId:'教科書-c55_14',comment:v.slice(0,500)})})
+      .then(function(){t.value='';s.textContent='送りました。ありがとうございます。';if(window.gtag)gtag('event','kyokasho_koe',{chapter:'c55_14'});})
+      .catch(function(){s.textContent='送れませんでした。通信状態を確かめて、もう一度お試しください。';b.disabled=false;});});
+  document.querySelectorAll('.q button').forEach(function(x){x.addEventListener('click',function(){var q=x.closest('.q');if(q.dataset.sent)return;q.dataset.sent='1';
+    if(window.gtag)gtag('event','kyokasho_kakunin',{chapter:'c55_14',seikai:x.hasAttribute('data-ok')?'1':'0'});});});
+})();
+</script>
+</section>
+</main>
+<script>window.YG={"alias": {"意思表示": "ishi-hyoji", "無効": "torikeshi-muko", "善意": "zeni-akui", "第三者": "daisansha", "対抗": "taiko", "詐欺": "sagi-kyohaku", "取消し": "torikeshi-muko", "過失": "kashitsu", "動産": "fudosan-dosan", "法律行為": "horitsu-koi", "制限行為能力": "seigen-koi-noryokusha", "重大な過失": "juudai-na-kashitsu", "制限行為能力者": "seigen-koi-noryokusha", "行為能力": "seigen-koi-noryokusha", "悪意": "zeni-akui", "強迫": "sagi-kyohaku", "行為能力者": "seigen-koi-noryokusha", "表意者": "hyoisha", "虚偽表示": "kyogi-hyoji", "承諾": "shodaku", "無過失": "zeni-akui", "取り消す": "torikeshi-muko", "相続の放棄": "sozoku-hoki", "受理": "juri-yuko-yoken", "家庭裁判所": "k:家庭裁判所", "私法": "k:私法", "放棄": "k:放棄", "対抗する": "k:対抗する", "申込み": "k:申込み", "契約": "k:契約", "目的": "k:目的", "心裡留保": "k:心裡留保", "類推適用": "k:類推適用", "基礎事情の錯誤": "k:基礎事情の錯誤", "重過失": "k:重過失"}, "ent": {"ishi-hyoji": {"t": "意思表示", "m": "ある法律上の効果を望む意思を外に表すこと。契約の申込みと承諾、取消し、追認、遺言などはすべて意思表示。", "e": "AがBに「この土地を売る」と言うのが意思表示。詐欺・強迫によってされた意思表示は取り消せる（民法96条1項）。相手方が正当な理由なく到達を妨げたときは、通常到達すべきだった時に到達したものとみなす（民法97条2項）。", "c": "c55_02.html", "ct": "2 章「権利能力・意思能力」"}, "zeni-akui": {"t": "善意・悪意", "m": "善意は「その事実を知らないこと」、悪意は「知っていること」。良い悪いの意味ではない。善意無過失は、知らなかったことに落ち度もないこと。", "e": "詐欺による取消しは、取消し前に現れた善意でかつ過失がない第三者には対抗できない（民法96条3項）。強迫の取消しは善意の第三者にも対抗できる。代理人が契約したときの善意・悪意は代理人について判断する（民法101条1項）。", "c": "c55_12.html", "ct": "12 章「心裡留保・虚偽表示」"}, "torikeshi-muko": {"t": "取消しと無効", "m": "無効は、初めから効力が無いこと（だれでも主張できる）。取消しは、いったん有効だったものを取消権者が取り消すことで初めから無効になること（取り消すまでは有効）。", "e": "通謀虚偽表示は無効（民法94条1項）、詐欺・強迫や制限行為能力者の行為は取り消せる（民法96条1項・5条2項）。取消権は追認できる時から5年、行為の時から20年で消える（民法126条）。", "c": "c55_03.html", "ct": "3 章「未成年者」"}, "seigen-koi-noryokusha": {"t": "制限行為能力者", "m": "一人で完全に有効な法律行為をする能力（行為能力）が制限されている人。未成年者・成年被後見人・被保佐人・被補助人の四つ。一人でした行為は取り消せる（範囲は種類による）。", "e": "未成年者が親の同意なくした売買は取り消せる（民法5条2項）。制限行為能力を理由とする取消しは善意の第三者にも対抗できる。制限行為能力者でも代理人にはなれ、その代理行為は行為能力の制限を理由に取り消せない（民法102条）。", "c": "c55_03.html", "ct": "3 章「未成年者」"}, "kashitsu": {"t": "過失", "m": "落ち度のこと。条文には「知り、又は過失によって知らなかった」のように、知らなかったことの落ち度を問う形で出てくる。", "e": "詐欺による取消しは、善意でかつ過失がない第三者に対抗できない。重大な過失による錯誤は原則取り消せないが、相手方が錯誤を知り、又は重大な過失で知らなかったときは取り消せる。代理人がした意思表示で過失が問題になるときは、代理人について決める。", "c": "c55_01.html", "ct": "1 章「民法の基本原則」"}, "sozoku-hoki": {"t": "相続放棄", "m": "相続人が家庭裁判所に申述して、相続をしないと決めること。放棄した人は初めから相続人でなかったものとみなされ、その子は代襲しない。", "e": "熟慮期間（知った時から3か月）内に家庭裁判所に申述する（民法915条・938条）。各相続人が単独ででき、他の相続人の承諾は要らない。一度した放棄は期間内でも撤回できない（民法919条1項）。放棄の効果は登記なしで第三者にも及ぶ（最判昭42.1.20）。"}, "hyoisha": {"t": "表意者", "m": "意思表示をした人。", "e": "表意者が本心でないと知ってした意思表示も有効。ただし、相手方がそれを知り、又は知ることができたときは無効。錯誤による取消しを主張できるのは、表意者の側に限られる。", "c": "c55_12.html", "ct": "12 章「心裡留保・虚偽表示」"}, "taiko": {"t": "対抗", "m": "自分の権利を相手に対して主張して通すこと。「登記がなければ第三者に対抗できない」は、登記を備えていないと、その権利を第三者に向かって主張できないという意味。", "e": "AがBに土地を売り、その後Cにも売って C が先に登記したときは、BはCに所有権を対抗できない（民法177条）。無権原の占有者や前の所有者は「第三者」に当たらないので、登記が無くても対抗できる。", "c": "c55_06.html", "ct": "6 章「制限行為能力者の相手方の保護」"}, "kyogi-hyoji": {"t": "虚偽表示", "m": "相手方と示し合わせて、本当はする気のない意思表示をすること（差押えを逃れるために売ったことにする、など）。当事者間では無効だが、その無効は善意の第三者に対抗できない。", "e": "AとBが通謀してAの土地をB名義にし、事情を知らないCがBから買ったときは、AはCに無効を主張できない（民法94条2項）。通謀が無くても、他人名義の登記を知りながら放置した者は同じ扱いを受ける。", "c": "c55_12.html", "ct": "12 章「心裡留保・虚偽表示」"}, "horitsu-koi": {"t": "法律行為", "m": "意思表示によって権利や義務を発生・変更・消滅させる行為。売買契約・贈与・遺言・取消しなど。「取り消すことができる法律行為」のように、条文の主語としてよく出る。", "e": "成年被後見人の法律行為は取り消せるが、日用品の購入その他日常生活に関する行為は取り消せない（民法9条）。不法な条件を付した法律行為は無効（民法132条）。", "c": "c55_02.html", "ct": "2 章「権利能力・意思能力」"}, "daisansha": {"t": "第三者", "m": "当事者以外の人。ただし条文ごとに範囲が違う。民法177条の「第三者」は、登記が無いことを主張する正当な利益のある人に限られ、無権原の占有者や前の所有者は含まない。", "e": "AからBへの売買の後にAから同じ土地を買ったCは177条の第三者（Bは登記がないと負ける）。土地を不法に占有しているDは第三者でない（Bは登記がなくても明渡しを請求できる）。", "c": "c55_06.html", "ct": "6 章「制限行為能力者の相手方の保護」"}, "juri-yuko-yoken": {"t": "受理要件・有効要件", "m": "登記の申請が却下される理由（却下事由）を二つに分ける呼び方。登記されてしまっても無効で、権利に関する登記なら登記官が職権で抹消の手続をとるもの（管轄違い、登記事項でないもの、二重の登記、政令で定める登記すべきでないもの）が有効要件。それ以外（申請権限、方式、添付情報、登録免許税など）が受理要件で、見過ごされて登記されても職権で抹消する対象には入っていない。", "e": "他の登記所の管轄の土地の登記、すでにある登記と同じ登記は有効要件の欠け。添付情報が足りない、登録免許税を納めていないは受理要件の欠け。補正できる不備なら、登記官が定めた期間内に補正すれば却下されない。法律の条文にある言葉ではなく、講学上の分け方。"}, "sagi-kyohaku": {"t": "詐欺・強迫", "m": "詐欺はだまして意思表示をさせること、強迫はおどして意思表示をさせること。どちらも取り消せるが、第三者の保護に差がある。", "e": "詐欺の取消しは取消し前の善意無過失の第三者に対抗できないが、強迫の取消しは善意の第三者にも対抗できる（民法96条3項）。第三者が詐欺をしたときは相手方が知り得た場合だけ取り消せるが、第三者の強迫なら相手方の善悪を問わず取り消せる（同条2項）。", "c": "c55_06.html", "ct": "6 章「制限行為能力者の相手方の保護」"}, "juudai-na-kashitsu": {"t": "重大な過失", "m": "「重過失」ともいう。表意者に重大な過失があると、錯誤を理由とする取消しは原則できない。", "e": "ただし、相手方が錯誤を知っていたか、重大な過失で知らなかったときは、重大な過失のある表意者でも取り消せる。"}, "shodaku": {"t": "承諾（第三者の承諾）", "m": "その登記で不利益を受ける第三者が同意すること。承諾を証する情報（承諾書＋印鑑証明書）で示す。", "e": "分筆後の一方の土地の抵当権を消滅させるときの抵当権者、持分の更正で持分を更正される他の共有者（増える側も減る側も）、共用部分にする建物に権利を持つ人。合筆の制限は承諾では外せない（承諾書を付けても抵当権のある土地は合筆できない）。", "c": "c55_11.html", "ct": "11 章「法律行為」"}, "fudosan-dosan": {"t": "不動産・動産", "m": "不動産は、民法では土地とその定着物、不動産登記法では土地か建物をいう。動産は不動産と区別される物で、民法の加工の規定は動産についてのもの。", "e": "建物に改装を加えても加工の規定は使えず、改装部分は建物の所有者のものになる。動産の物権の譲渡は、引渡しが無いと第三者に対抗できない。", "c": "c55_10.html", "ct": "10 章「物」"}, "k:家庭裁判所": {"t": "家庭裁判所", "m": "家族や相続にかかわる事件を扱う裁判所。後見開始の審判、不在者の財産の管理人の選任、失踪の宣告などをする。"}, "k:私法": {"t": "私法", "m": "個人や会社どうしの関係を定める法律を、まとめて私法と呼びます。", "c": "c55_00.html", "ct": "0 章「民法の全体像」"}, "k:放棄": {"t": "放棄", "m": "権利や利益を手放すこと。", "c": "c55_05.html", "ct": "5 章「保佐・補助」"}, "k:対抗する": {"t": "対抗する", "m": "自分の権利を、相手に主張して認めさせることです。高橋さんは、鈴木さんに「この土地は私のものです」と言えます。", "c": "c55_06.html", "ct": "6 章「制限行為能力者の相手方の保護」"}, "k:申込み": {"t": "申込み", "m": "契約の内容を示して、契約を結びたいと申し入れる意思表示を、申込みと呼びます。", "c": "c55_11.html", "ct": "11 章「法律行為」"}, "k:契約": {"t": "契約", "m": "契約は、申込みと承諾という、向かい合う二つの意思表示が合うことで成り立つ法律行為です。", "c": "c55_11.html", "ct": "11 章「法律行為」"}, "k:目的": {"t": "目的", "m": "法律で「目的」と言うときは、「ねらい」の意味ではなく、契約や権利の対象を指すことがあります。対象になっている物を、目的物と呼びます。この売買の目的物は、畑です。", "c": "c55_11.html", "ct": "11 章「法律行為」"}, "k:心裡留保": {"t": "心裡留保", "m": "表意者が、自分の表示が真意でないと知りながらする意思表示を、心裡留保と呼びます。", "c": "c55_12.html", "ct": "12 章「心裡留保・虚偽表示」"}, "k:類推適用": {"t": "類推適用", "m": "条文がそのままは当てはまらない場面に、よく似ているので、その条文を当てはめること。", "c": "c55_13b.html", "ct": "14 章「虚偽表示の類推適用」"}, "k:基礎事情の錯誤": {"t": "基礎事情の錯誤", "m": "表意者が法律行為の基礎とした事情についての認識が、事実と違っている錯誤。"}, "k:重過失": {"t": "重過失", "m": "普通の人ならすべき注意を、ひどく欠いていることを、重大な過失と呼びます。縮めて重過失ともいいます。"}}, "skip": ["不動産", "一不動産一登記記録", "非課税"]}</script>
+<script>document.querySelectorAll('.q button').forEach(b=>b.addEventListener('click',()=>{const q=b.closest('.q');q.classList.add('done');q.querySelectorAll('button').forEach(x=>x.classList.toggle('ok',x.hasAttribute('data-ok')));if(!b.hasAttribute('data-ok'))b.classList.add('ng');}));
+const bar=document.querySelector('.bar .prog i'),now=document.querySelector('.bar .now'),hs=[...document.querySelectorAll('.sheet h2')];
+function upd(){const d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?100*d.scrollTop/m:0)+'%';let c='';for(const x of hs){if(x.getBoundingClientRect().top<120)c=x.dataset.t||'';}now.textContent=c;}
+addEventListener('scroll',upd,{passive:true});upd();
+// 用語の小窓。本文に出てくる用語集の語（やさしい版と同じ用語集）に点線を引き、押すと意味を下に出す。
+// 同じ語は、場面ごと（場面の無い章は節ごと）に最初の 1 回。見出し・リンク・ボタン・過去問の一覧・図・表の見出しの中は対象にしない。
+// 太字（その場で教えている語）には点線を引かず、その場面ではもう引かない。教科書の章で教えた語は、小窓に「教えた章」へのリンクが出る。
+(function () {
+  if (!window.YG) return;
+  const A = YG.alias, E = YG.ent;
+  const SK = new Set(YG.skip || []);   // 中に用語を含むが別の語（不動産の中の「動産」など）。先に食わせて、小窓にしない
+  const ks = Object.keys(A).concat([...SK]).sort((a, b) => b.length - a.length);
+  if (!ks.length) return;
+  const re = new RegExp(ks.map(k => k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|'), 'g');
+  const NG = 'a,button,summary,.meta,.labs,svg,h1,h2,h3,th,.bamen,.yg,.saki,nav,.stat,.kick,script,style';
+  document.querySelectorAll('.hero,.sheet').forEach(sec => {
+    let seen = new Set();
+    const w = document.createTreeWalker(sec, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT, {
+      acceptNode: n => n.nodeType === 1
+        ? (n.classList.contains('bamen') ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_SKIP)   // 場面の区切りだけ拾う
+        : ((n.parentElement && n.parentElement.closest(NG)) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT)
+    });
+    const ns = []; while (w.nextNode()) ns.push(w.currentNode);
+    ns.forEach(n => {
+      if (n.nodeType === 1) { seen = new Set(); return; }   // 場面が変わったら、もう一度引く
+      const s = n.nodeValue; let last = 0, f = null, m; re.lastIndex = 0;
+      const futo = n.parentElement.tagName === 'B';
+      while ((m = re.exec(s))) {
+        if (SK.has(m[0])) continue;
+        const id = A[m[0]]; if (seen.has(id)) continue; seen.add(id);
+        if (futo) continue;
+        f = f || document.createDocumentFragment();
+        f.append(s.slice(last, m.index));
+        const b = document.createElement('span'); b.className = 'yg'; b.tabIndex = 0; b.setAttribute('role', 'button'); b.dataset.y = id; b.textContent = m[0];
+        f.append(b); last = m.index + m[0].length;
+      }
+      if (f) { f.append(s.slice(last)); n.replaceWith(f); }
+    });
+  });
+  const p = document.createElement('div'); p.id = 'ygp'; p.hidden = true; p.setAttribute('role', 'dialog'); document.body.append(p);
+  function show(el) {
+    const e = E[el.dataset.y]; if (!e) return;
+    p.textContent = '';
+    const t = document.createElement('b'); t.textContent = e.t;
+    const m = document.createElement('p'); m.textContent = e.m; p.append(t, m);
+    if (e.e) { const x = document.createElement('p'); x.className = 'e'; x.textContent = e.e; p.append(x); }
+    if (e.c) { const a = document.createElement('a'); a.className = 'c'; a.href = e.c; a.textContent = e.ct + ' で学んだ語 ›'; p.append(a); }
+    const c = document.createElement('button'); c.type = 'button'; c.textContent = '閉じる'; c.addEventListener('click', () => { p.hidden = true; }); p.append(c);
+    p.hidden = false;
+  }
+  document.addEventListener('click', ev => {
+    const y = ev.target.closest('.yg'); if (y) { show(y); return; }
+    if (!ev.target.closest('#ygp')) p.hidden = true;
+  });
+  document.addEventListener('keydown', ev => {
+    if (ev.key === 'Escape') p.hidden = true;
+    if (ev.key === 'Enter' && document.activeElement && document.activeElement.classList.contains('yg')) show(document.activeElement);
+  });
+})();
+</script>
+</html>
