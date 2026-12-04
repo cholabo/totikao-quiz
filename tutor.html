@@ -239,7 +239,7 @@ details.card summary { cursor:pointer; font-size:14px; } details.card ol { font-
     if (t.applied) { tbox.appendChild(el("p", "", "申し込みを受け付けました。いまは順番待ちです（あと " + t.waiting + " 人目）。空きが出たら、この画面で使えるようになります。")); return; }
     // 手順を 3 つ並べ、済んだものに印を付ける。今やることを目立たせる
     const done1 = !!t.login, done2 = done1 && !!t.profile_ok;
-    tbox.appendChild(el("p", "t-head", "テスターの申し込み（先着 " + t.max + " 人・" + (t.login ? (t.seats_left > 0 ? "残り " + t.seats_left + " 人" : "いまは満席。申し込むと順番待ち") : "無料") + "）"));
+    tbox.appendChild(el("p", "t-head", t.max >= 1000 ? "テスターの申し込み（無料）" : "テスターの申し込み（先着 " + t.max + " 人・" + (t.login ? (t.seats_left > 0 ? "残り " + t.seats_left + " 人" : "いまは満席。申し込むと順番待ち") : "無料") + "）"));
     tbox.appendChild(el("p", "", "使うには、次の 3 つが要ります。"));
     const ol = el("ol", "steps"); tbox.appendChild(ol);
     const step = (done, now, title, body) => { const li = el("li", done ? "done" : now ? "now" : ""); li.appendChild(el("b", "", (done ? "✓ " : "") + title)); if (body) li.appendChild(body); ol.appendChild(li); return li; };
