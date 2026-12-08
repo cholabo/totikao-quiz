@@ -98,5 +98,22 @@
     catch{st.textContent='送信できませんでした';b.disabled=false}return false}
     </script>
   </main>
+  <script>
+  // ホーム画面から開いたとき（standalone）はタブもアドレスバーも無く、PDF が同じ窓に開くと印刷も戻るのもしにくい。
+  // アプリの範囲（manifest の scope）の外の住所なら iPhone はブラウザの画面で開くので、www 付き（cholabo.jp へ転送される）で開く
+  // （2026-12-08 X で「閉じれない」の報告）
+  (function(){
+    var sa = window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone === true;
+    if (!sa) return;
+    document.addEventListener("click", function(e){
+      var a = e.target.closest && e.target.closest('a[target="_blank"]');
+      if (!a) return;
+      var u = new URL(a.href);
+      if (u.hostname === "cholabo.jp") u.hostname = "www.cholabo.jp";
+      e.preventDefault();
+      window.open(u.href, "_blank", "noopener");
+    });
+  })();
+  </script>
 </body>
 </html>
