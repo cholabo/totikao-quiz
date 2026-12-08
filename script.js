@@ -91,6 +91,7 @@ const MAX_RESPONSE_TIME_MS = 60 * 60 * 1000;
 const QUIZ_FEEDBACK_ENDPOINT = "https://script.google.com/macros/s/AKfycbykTsPoM-VFHtSWZUmS-TTqZyi7gtJd637B94mw5i_rDgeNtd6_XCRLLTQQ7Z6Fj_x9/exec";
 const searchParams = new URLSearchParams(window.location.search);
 const requestedStartLabel = searchParams.get("start");
+const requestedGroup = searchParams.get("g");   // 厳選テーマ別の群を URL から開く（印刷用の過去問集の QR。2026-12-08）
 const requestedMode = ["year", "review", "timeattack", "tag"].includes(searchParams.get("mode")) ? searchParams.get("mode") : null;
 let learningState = loadLearningState();
 
@@ -353,7 +354,18 @@ function initTagMode() {
   fetch("data/tagmode.json?v=20261022a")
     .then(res => (res.ok ? res.json() : Promise.reject()))
     .then(data => {
-      const resume = loadTagResume();
+      let resume = loadTagResume();
+      // quiz.html?mode=tag&g=g12 で来たら、その群のまだ完了していない最初の肢から（続きがその群ならそこから）。
+      // g は 1 回読んだら URL から外す（先の群へ進んだあと再読み込みで戻されないように）
+      const byUrl = requestedGroup && data.groups.find(g => g.id === requestedGroup);
+      if (byUrl) {
+        if (!resume || resume.g !== byUrl.id) {
+          resume = { g: byUrl.id, label: byUrl.items.find(label => getResultOf(learningState, label) !== "correct") || byUrl.items[0] };
+          saveTagResume(resume.g, resume.label);
+        }
+        localStorage.setItem("quizMode", "tag");
+        history.replaceState(null, "", "quiz.html?mode=tag");
+      }
       tagGroups = data.groups;
       tagGroup = resume && data.groups.find(g => g.id === resume.g);
       if (!tagGroup) {
