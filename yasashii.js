@@ -110,6 +110,18 @@ function showItem(group, i) {
     const read = readOf();
     read[group.id] = [...new Set([...(read[group.id] || []), it.label])];
     store.set("yasashii.read", read);
+    try {
+      if (typeof window.gtag === "function") {
+        window.gtag("event", "yasashii_answer", {
+          question_label: it.label,
+          group_id: group.id,
+          area: group.area,
+          is_correct: btn.dataset.choice === it.ans ? 1 : 0,
+        });
+      }
+    } catch {
+      // 計測の失敗で画面を止めない
+    }
     const nx = document.getElementById("ys-next");
     nx.textContent = i + 1 < group.items.length ? "次へ" : "このテーマのまとめへ";
     nx.classList.remove("hidden");

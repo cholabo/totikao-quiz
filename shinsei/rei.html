@@ -188,7 +188,7 @@ canvas.ink { position: absolute; inset: 0; width: 100%; height: 100%; touch-acti
 <div class="bar"><div class="in" id="bar"></div></div>
 
 <script>window.SH_SITE = 1;</script>
-<script src="rei-data.js?v=d5b7ea13"></script>
+<script src="rei-data.js?v=1717d5e4"></script>
 <script>
 const CASES = window.CASES || [];
 const GIVEN = "令和6年10月20日申請　代理人 丁山五郎";
@@ -268,7 +268,7 @@ function cell(id, a, opt = {}) {
   d.append(ta, el("div", "ans" + (a ? "" : " blank"), a || "空欄"), el("span", "mark"));
   cells.push({ id, a, d, ta, set: !!opt.set });
   ta.addEventListener("input", () => { ta.style.height = "auto"; ta.style.height = ta.scrollHeight + "px"; d.classList.remove("ok", "ng"); save() });
-  d.addEventListener("click", () => { if (mode === "look") { d.classList.toggle("open"); bar() } });
+  d.addEventListener("click", () => { if (mode === "look") { const opening = !d.classList.contains("open"); d.classList.toggle("open"); if (opening) trackPractice("open_cell"); bar() } });
   d.addEventListener("keydown", e => { if (mode === "look" && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); d.click() } });
   return d;
 }
@@ -309,13 +309,38 @@ function drawSheet(c) {
   const cv = el("canvas", "ink"); cv.id = "ink"; sheet.append(cv); initInk(cv);
 }
 
+// ---- 計測（サイト公開版のみ。同じ事例×モード×操作はページ滞在中に1回だけ） ----
+const trackedPractice = new Set();
+function trackPractice(action, extra = {}) {
+  if (!window.SH_SITE || !CASE) return;
+  const key = `${CASE.id}:${mode}:${action}`;
+  if (trackedPractice.has(key)) return;
+  trackedPractice.add(key);
+  try {
+    if (typeof window.gtag === "function") {
+      window.gtag("event", "shinsei_practice", {
+        case_id: CASE.id,
+        case_kind: CASE.kind,
+        is_kako: CASE.kako ? 1 : 0,
+        mode,
+        action,
+        ...extra
+      });
+    }
+  } catch (e) {
+    // 計測の失敗で画面を止めない
+  }
+}
+
 // ---- 採点（打つ） ----
 const norm = s => (s || "").normalize("NFKC").replace(/(\d),(?=\d{3})/g, "$1").replace(/[\s　]+/g, "").replace(/[,，]/g, "、").replace(/[‐－−ー]/g, "-");
 const toks = s => (s || "").normalize("NFKC").split(/[\s　、,]+/).filter(Boolean).sort().join("|");
 function check() { let ok = 0;
   for (const c of cells) { const hit = c.set ? toks(c.ta.value) === toks(c.a) : norm(c.ta.value) === norm(c.a);
     c.d.classList.toggle("ok", hit); c.d.classList.toggle("ng", !hit); $(".mark", c.d).textContent = hit ? "○" : "✕"; if (hit) ok++ }
-  checked = { ok, n: cells.length }; $("#kimari").open = true; bar() }
+  checked = { ok, n: cells.length }; $("#kimari").open = true;
+  trackPractice("check", { ok_count: ok, total_count: cells.length, all_ok: ok === cells.length ? 1 : 0 });
+  bar() }
 
 // ---- 手書き（書く） ----
 let strokes = [], tool = "pen", penSeen = false, ctx, cv, baseW = 0, ro = null;
@@ -354,11 +379,11 @@ function B(label, fn, cls, pressed) { const b = el("button", "btn" + (cls ? " " 
 function bar() { const r = $("#bar"); r.innerHTML = ""; const msg = el("div", "msg"); const g = el("div", "grp");
   const next = B("次 ›", () => go(idx + 1)); next.disabled = idx >= CASES.length - 1;
   if (mode === "look") { const n = cells.filter(c => c.d.classList.contains("open")).length, all = n === cells.length; msg.innerHTML = n ? `<b>${n} / ${cells.length}</b> 欄` : "答えてからタップ";
-    g.append(B(all ? "全部隠す" : "全部開く", () => { cells.forEach(c => c.d.classList.toggle("open", !all)); if (!all) $("#kimari").open = true; bar() }, all ? "" : "main"), next) }
+    g.append(B(all ? "全部隠す" : "全部開く", () => { cells.forEach(c => c.d.classList.toggle("open", !all)); if (!all) { $("#kimari").open = true; trackPractice("open_all") } bar() }, all ? "" : "main"), next) }
   if (mode === "write") { const sh = app.classList.contains("shown"); app.classList.toggle("scroll", tool === "scroll"); msg.textContent = penSeen ? "ペンで書く。指はスクロール" : "";
     g.append(B("ペン", () => { tool = "pen"; bar() }, "", tool === "pen"), B("消しゴム", () => { tool = "erase"; bar() }, "", tool === "erase"), B("スクロール", () => { tool = "scroll"; bar() }, "", tool === "scroll"),
       B("戻す", () => { strokes.pop(); redraw() }), B("全消し", () => { strokes = []; redraw() }),
-      B(sh ? "答えを隠す" : "答えを重ねる", () => { app.classList.toggle("shown"); if (!sh) $("#kimari").open = true; bar() }, "main"), next) }
+      B(sh ? "答えを隠す" : "答えを重ねる", () => { app.classList.toggle("shown"); if (!sh) { $("#kimari").open = true; trackPractice("show_answer") } bar() }, "main"), next) }
   if (mode === "type") { msg.innerHTML = checked ? `<b>${checked.ok} / ${checked.n}</b> 欄が一致` : "空ける欄は空のまま";
     g.append(B("やり直す", () => { cells.forEach(c => { c.ta.value = ""; c.ta.style.height = "auto"; c.d.classList.remove("ok", "ng") }); checked = null; save(); bar() }), B("答え合わせ", check, "main"), next) }
   r.append(msg, g) }

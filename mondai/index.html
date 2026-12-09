@@ -99,6 +99,33 @@
     </script>
   </main>
   <script>
+  // PDF を開いたときの計測（種別・年度ごと。ホーム画面版の x-safari 遷移より前に送る）
+  (function(){
+    document.addEventListener("click", function(e){
+      var a = e.target.closest && e.target.closest('a[href$=".pdf"]');
+      if (!a) return;
+      try {
+        var href = a.getAttribute("href") || "";
+        var file = href.split("/").pop();
+        var year = href.indexOf("/") >= 0 ? href.split("/")[0] : (file === "gensen.pdf" ? "gensen" : "");
+        var kind = file === "gensen.pdf" ? "gensen"
+          : file === "mohan.pdf" ? "mohan"
+          : file === "kaito_a4.pdf" ? "kaito_a4"
+          : file === "kaito.pdf" ? "kaito" : "mondai";
+        if (typeof window.gtag === "function") {
+          window.gtag("event", "pdf_open", {
+            pdf_kind: kind,
+            year: year,
+            file_name: href,
+            standalone: window.navigator.standalone === true ? 1 : 0,
+            transport_type: "beacon"
+          });
+        }
+      } catch (err) {
+        // 計測の失敗で PDF を開く動作を止めない
+      }
+    }, true);
+  })();
   // iPhone・iPad のホーム画面から開いたとき（standalone）はタブもアドレスバーも無く、PDF が同じ窓に開くと印刷も戻るのもしにくい。
   // x-safari-https:// で Safari そのものを開く（iOS 17 以降）。開かなかったとき（古い iOS）は今までどおり同じ窓で開く。
   // www 付きの住所（scope の外）で開く案は実機で効かなかった（2026-12-08 X で「閉じれない」の報告）
