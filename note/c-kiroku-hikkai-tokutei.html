@@ -43,4 +43,5 @@ async function sendRep(e){e.preventDefault();const f=e.target,st=f.querySelector
 b.disabled=true;st.textContent='送信中…';
 try{await fetch('https://script.google.com/macros/s/AKfycbykTsPoM-VFHtSWZUmS-TTqZyi7gtJd637B94mw5i_rDgeNtd6_XCRLLTQQ7Z6Fj_x9/exec',{method:'POST',mode:'no-cors',body:new URLSearchParams({questionId:'note:c-kiroku-hikkai-tokutei',comment:c.slice(0,500)})});st.textContent='報告しました。ありがとうございます。';f.c.value='';}
 catch{st.textContent='送信できませんでした';b.disabled=false}return false}
-</script></body></html>
+</script>  <script src="../site-nav.js" defer></script>
+</body></html>

@@ -2,7 +2,7 @@
 // ページ本体は「まずネットワーク、だめならキャッシュ」。更新がすぐ届く。
 // 問題データ・解説・資料は「まずキャッシュ、裏で更新」。2回目以降は即表示になる。
 // CACHE_VERSION を上げると古いキャッシュを捨てて入れ替わる。
-const CACHE_VERSION = "v136-20261209a";
+const CACHE_VERSION = "v137-20261209b";
 const SHELL_CACHE = `shell-${CACHE_VERSION}`;
 const DATA_CACHE = `data-${CACHE_VERSION}`;
 const FONT_CACHE = "fonts-v1";   // 書体は版に紐づけず、取れたものを残す
@@ -116,6 +116,22 @@ self.addEventListener("fetch", event => {
           .catch(() => hit || Response.error());
         return hit || network;
       }))
+    );
+    return;
+  }
+
+  // 共通回遊フッター（site-nav.js）は 1 ファイル差し替えで全ページへ届くようネットワーク優先
+  if (url.pathname.endsWith("/site-nav.js")) {
+    event.respondWith(
+      fetch(request)
+        .then(response => {
+          if (response.ok) {
+            const copy = response.clone();
+            caches.open(SHELL_CACHE).then(cache => cache.put(request, copy));
+          }
+          return response;
+        })
+        .catch(() => caches.match(request))
     );
     return;
   }
