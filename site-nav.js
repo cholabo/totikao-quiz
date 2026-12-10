@@ -47,26 +47,46 @@
   ];
 
   // 各ページ固有の CSS 変数（style.css / keisan / kyokasho / shinsei / sokuryo）に自動で馴染ませる
+  // ※各ページの素のタグセレクタ（kyokasho の li + li や p 等）が漏れないよう詳細度高めでリセットする
   const css = `
-.cl-nav{box-sizing:border-box;max-width:820px;margin:28px auto 0;padding:18px 16px 36px;border-top:1px solid var(--line,#d5e0e5);color:var(--ink,#1e2c34);font-family:var(--font-body,var(--sans,"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic UI",sans-serif));font-size:14px;line-height:1.5;text-align:left}
+.cl-nav{box-sizing:border-box;width:100%;max-width:820px;flex-shrink:0;margin:28px auto 0;padding:18px 0 36px;border-top:1px solid var(--line,#d5e0e5);color:var(--ink,#1e2c34);font-family:var(--font-body,var(--sans,"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic UI",sans-serif));font-size:14px;line-height:1.5;text-align:left}
+.cl-nav.cl-nav-pad{padding-left:16px;padding-right:16px}
 .cl-nav *{box-sizing:border-box}
-.cl-nav-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 12px;margin:0 0 12px}
-.cl-nav-title{margin:0;font-size:.98rem;font-weight:700;letter-spacing:.04em;color:var(--ink,#1e2c34)}
-.cl-nav-badge{font-size:.76rem;color:var(--muted,var(--sub,#61747f))}
-.cl-nav-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;list-style:none;margin:0;padding:0}
-@media (min-width:640px){.cl-nav-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media (min-width:840px){.cl-nav-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.cl-nav-item a{display:flex;flex-direction:column;gap:2px;height:100%;padding:9px 10px;border:1px solid var(--line,#d5e0e5);border-radius:9px;background:var(--surface,var(--sheet,#fff));color:var(--ink,#1e2c34);text-decoration:none;transition:border-color .15s}
-.cl-nav-item a:hover{border-color:var(--primary,var(--green,var(--accent,#0b6e9e)))}
-.cl-nav-item a[aria-current="true"]{border-color:var(--primary,var(--green,var(--accent,#0b6e9e)));opacity:.78}
-.cl-nav-name{font-weight:700;font-size:.86rem;line-height:1.35;color:var(--ink,#1e2c34)}
-.cl-nav-sub{font-size:.74rem;line-height:1.35;color:var(--muted,var(--sub,#61747f))}
-.cl-nav-foot{display:flex;flex-wrap:wrap;gap:6px 14px;margin:14px 0 0;padding:0;list-style:none;font-size:.78rem;color:var(--muted,var(--sub,#61747f))}
-.cl-nav-foot a{color:var(--muted,var(--sub,#61747f));text-decoration:none}
-.cl-nav-foot a:hover{color:var(--primary,var(--green,var(--accent,#0b6e9e)));text-decoration:underline}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .cl-nav-item a{background:var(--surface,var(--sheet,#121b21))}}
+.cl-nav ul,.cl-nav li,.cl-nav li+li{border:0;margin:0;padding:0;list-style:none;background:none}
+.cl-nav .cl-nav-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 12px;margin:0 0 12px}
+.cl-nav .cl-nav-title{margin:0;font-size:.98rem;font-weight:700;letter-spacing:.04em;color:var(--ink,#1e2c34)}
+.cl-nav .cl-nav-badge{font-size:.76rem;color:var(--muted,var(--sub,#61747f))}
+.cl-nav .cl-nav-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;list-style:none;margin:0;padding:0}
+@media (min-width:640px){.cl-nav .cl-nav-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:840px){.cl-nav .cl-nav-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.cl-nav .cl-nav-item a{display:flex;flex-direction:column;gap:2px;height:100%;padding:9px 10px;border:1px solid var(--line,#d5e0e5);border-radius:9px;background:var(--surface,var(--sheet,var(--bg,#fff)));color:var(--ink,#1e2c34);text-decoration:none;transition:border-color .15s}
+.cl-nav .cl-nav-item a:hover{border-color:var(--primary,var(--green,var(--accent,#0b6e9e)))}
+.cl-nav .cl-nav-item a[aria-current="true"]{border-color:var(--primary,var(--green,var(--accent,#0b6e9e)));opacity:.78}
+.cl-nav .cl-nav-name{font-weight:700;font-size:.86rem;line-height:1.35;color:var(--ink,#1e2c34)}
+.cl-nav .cl-nav-sub{font-size:.74rem;line-height:1.35;color:var(--muted,var(--sub,#61747f))}
+.cl-nav .cl-nav-foot{display:flex;flex-wrap:wrap;gap:6px 14px;margin:14px 0 0;padding:0;list-style:none;font-size:.78rem;line-height:1.6;color:var(--muted,var(--sub,#61747f))}
+.cl-nav .cl-nav-foot a{color:var(--muted,var(--sub,#61747f));text-decoration:none}
+.cl-nav .cl-nav-foot a:hover{color:var(--primary,var(--green,var(--accent,#0b6e9e)));text-decoration:underline}
+@media (max-width:520px){
+  .cl-nav{margin-top:22px;padding-top:16px;padding-bottom:28px}
+  .cl-nav .cl-nav-grid{gap:7px}
+  .cl-nav .cl-nav-item a{padding:8px 9px}
+  .cl-nav .cl-nav-name{font-size:13px}
+  .cl-nav .cl-nav-sub{font-size:11.5px}
+  .cl-nav .cl-nav-foot{gap:8px 14px;font-size:12.5px}
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .cl-nav .cl-nav-item a{background:var(--surface,var(--sheet,var(--bg,#121b21)))}}
 @media print{.cl-nav{display:none}}
 `;
+
+  // style.css / sokuryo/style.css は body { display: flex; justify-content: center; align-items: flex-start; }（横並び）のため、
+  // body 末尾にそのまま追加すると <main> と横に並んで崩れる。横 flex のページは縦 flex＋中央揃えに切り替える。
+  const bodyStyle = window.getComputedStyle ? window.getComputedStyle(document.body) : null;
+  if (bodyStyle && (bodyStyle.display === "flex" || bodyStyle.display === "inline-flex") && bodyStyle.flexDirection.indexOf("row") === 0) {
+    document.body.style.flexDirection = "column";
+    document.body.style.alignItems = "center";
+    document.body.style.justifyContent = "flex-start";
+  }
 
   const style = document.createElement("style");
   style.textContent = css;
@@ -75,6 +95,9 @@
   const aside = document.createElement("aside");
   aside.id = "cholabo-nav";
   aside.className = "cl-nav";
+  // body に左右余白が無いページ（kyokasho 各章・keisan 等）ではフッター側に左右余白を付ける
+  const bodyPadL = bodyStyle ? parseFloat(bodyStyle.paddingLeft) || 0 : 0;
+  if (bodyPadL < 4) aside.classList.add("cl-nav-pad");
   aside.setAttribute("aria-label", "ちょらぼの無料教材");
 
   const listHtml = ITEMS.map(it => {

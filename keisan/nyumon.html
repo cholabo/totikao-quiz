@@ -56,6 +56,11 @@ ol.q>li{margin:10px 0}
 .keys td:first-child{overflow-wrap:anywhere}
 .keys tr.eq td{background:var(--code)}
 .keys td.note{color:var(--sub);font-size:15px}
+/* スマホ幅（12/9 管理人「改行がひどい。字が少し小さくなってもよいのでスマホで読める構成に」）: 字と余白を詰め、電卓の表は キー → 画面・意味 の順に縦へ並べる */
+@media (max-width:560px){body{font-size:15px;line-height:1.75}main{padding:16px 10px 80px}h1{font-size:23px}h2{font-size:20px;margin-top:44px}h3{font-size:17px}
+.box{padding:10px 10px;border-left-width:4px;margin:14px 0}details{padding:6px 8px}.stage{padding-left:8px !important;border-left-width:3px !important}.steps>li{padding-left:1.9em}
+kbd{font-size:12px;padding:0 3px;min-width:1.5em;margin:1px 0}table{font-size:14px}th,td{padding:3px 6px}code{font-size:13.5px}.f{font-size:17px}.chk,.keys td.note,.fx{font-size:13.5px}
+.keys tr{display:flex;flex-wrap:wrap;align-items:baseline;padding:3px 0}.keys td{padding:1px 4px}.keys td:first-child,.keys td.note{flex:0 0 100%}.keys td.scr{flex:0 1 auto;font-size:13.5px;max-width:100%}.keys td.scr+td{flex:1 1 9em;color:var(--sub);font-size:13px}}
 .yomi{font-size:11px;color:var(--sub);font-weight:normal;font-style:normal;margin:0 1px}
 .fname{display:inline-block;font:bold 13px/1.4 sans-serif;color:var(--accent);border:1px solid var(--accent);border-radius:4px;padding:0 6px;margin-bottom:4px}
 .flist{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}
