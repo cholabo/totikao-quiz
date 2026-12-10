@@ -48,7 +48,7 @@
         <div id="install-app" hidden></div>
         </div>
         <h1 class="wordmark">土地家屋調査士過去問</h1>
-        <p class="subtitle">択一 肢別◯✕ 2,188肢｜記述 申請書ドリル｜読みもの</p>
+        <p class="subtitle">無料・登録不要｜択一 2,188肢・記述・過去問PDF</p>
       </div>
     </div>
 
@@ -76,30 +76,14 @@
     <!-- ハブ（案 2026-09-24）。択一の出題モードの下に、記述・読みもの・動画・データベースを同じ形の入口で並べる。
          色は持たせず、群ごとに小見出し。準備中のものは薄く出して押せない -->
     <nav id="hub" class="hub" aria-label="コンテンツ">
-      <!-- 質問 AI（テスト版、2026-11-27）。ログインして申し込んだ先着のテスターだけが使える。正本は experiments/kijutsu_ai/qa_kijutsu/web/tutor.html -->
-      <!-- 12/2 お試しの 2 つを並べる。質問 AI は期間限定、教科書（仮）は民法 総則だけ。生成は build/kyokasho_app.py → app/kyokasho/ -->
-      <section class="hub-group">
-        <h2 class="db-heading">お試し中</h2>
-        <div class="db-grid">
-          <a class="db-btn" href="tutor.html">
-            <span class="db-btn-mark" aria-hidden="true">問</span>
-            <span class="db-btn-name">質問 AI</span>
-            <span class="db-btn-sub">12/10まで</span>
-          </a>
-          <a class="db-btn" href="kyokasho/">
-            <span class="db-btn-mark" aria-hidden="true">教</span>
-            <span class="db-btn-name">教科書(仮)</span>
-            <span class="db-btn-sub">民法 総則</span>
-          </a>
-        </div>
-      </section>
+      <!-- 2026-12-10: 質問 AI（テスト版）の終了にあわせ「お試し中」を外し、記述 → 読みもの・動画（4枚）→ 資料（2枚）の欠けなし 2 列に整理 -->
       <section class="hub-group">
         <h2 class="db-heading">記述</h2>
         <div class="db-grid">
           <a class="db-btn" href="shinsei/">
             <span class="db-btn-mark" aria-hidden="true">申</span>
             <span class="db-btn-name">申請書ドリル</span>
-            <span class="db-btn-sub">事例 → 申請書 36件</span>
+            <span class="db-btn-sub">基本59型＋過去問42</span>
           </a>
           <!-- 座標計算（電卓の使い方・入門・応用編・ドリル）。生成は textbook/tools/keisan/export_app.py -->
           <a class="db-btn" href="keisan/">
@@ -112,16 +96,22 @@
       <section class="hub-group">
         <h2 class="db-heading">読みもの・動画</h2>
         <div class="db-grid">
-          <!-- 読みものは記事が 1 本なので、一覧（blog/）を挟まず記事へ直接（2026-11-13）。記事が増えたら blog/ に戻す -->
-          <a class="db-btn" href="blog/deru-jun/">
-            <span class="db-btn-mark" aria-hidden="true">読</span>
-            <span class="db-btn-name">出る順</span>
-            <span class="db-btn-sub">よく出る結論の順位</span>
+          <!-- 教科書（仮）は民法 総則だけお試し公開中。生成は build/kyokasho_app.py → app/kyokasho/ -->
+          <a class="db-btn" href="kyokasho/">
+            <span class="db-btn-mark" aria-hidden="true">教</span>
+            <span class="db-btn-name">教科書(仮)</span>
+            <span class="db-btn-sub">民法 総則・お試し</span>
           </a>
           <a class="db-btn" href="note/map.html">
             <span class="db-btn-mark" aria-hidden="true">図</span>
             <span class="db-btn-name">出題マップ</span>
             <span class="db-btn-sub">問われ方×登記の種類</span>
+          </a>
+          <!-- 読みものは記事が 1 本なので、一覧（blog/）を挟まず記事へ直接（2026-11-13）。記事が増えたら blog/ に戻す -->
+          <a class="db-btn" href="blog/deru-jun/">
+            <span class="db-btn-mark" aria-hidden="true">読</span>
+            <span class="db-btn-name">出る順</span>
+            <span class="db-btn-sub">よく出る結論の順位</span>
           </a>
           <!-- 聞き流し動画（2026-10-09 公開）。一覧は build/gen_douga.js で作る -->
           <a class="db-btn" href="douga/">
@@ -137,8 +127,8 @@
           <!-- 過去問ダウンロード（2026-09-26 公開）。H17〜R8 の問題・答案用紙 PDF。2026-12-08 厳選テーマ別の印刷用 PDF（mondai/gensen/）も -->
           <a class="db-btn" href="mondai/">
             <span class="db-btn-mark" aria-hidden="true">刷</span>
-            <span class="db-btn-name">過去問ダウンロード</span>
-            <span class="db-btn-sub">過去問集・問題・答案用紙 PDF</span>
+            <span class="db-btn-name">過去問 PDF</span>
+            <span class="db-btn-sub">22年分・印刷用過去問集</span>
           </a>
           <!-- 条文・通達等・判例の 3 つを 1 つに（2026-11-13）。入口は shiryo.html。件数は中身とずれるので書かない。
                年度別の過去問（kakomon/）は検索から来る人の玄関なので、ボタンをやめてフッターの文字リンクに -->
@@ -157,6 +147,7 @@
     <section id="updates" class="updates" aria-label="更新情報">
       <h2 class="updates-heading">更新</h2>
       <ul class="updates-list">
+        <li><time datetime="2026-12-10">12/10</time>トップの入口を整理、質問 AI（テスト版）の公開を終了</li>
         <li><time datetime="2026-12-09">12/9</time>各ページ下部に他教材への一覧を追加、申請書・PDF 等の計測を追加</li>
         <li><time datetime="2026-12-08">12/8</time>厳選テーマ別の印刷用 PDF（過去問集）を公開、座標計算の F-570X のキーを修正</li>
         <li><time datetime="2026-12-07">12/7</time>H18-14-オ など 5 肢を修正、質問 AI 調整、アイコン変更、プライバシー追記</li>
