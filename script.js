@@ -1393,8 +1393,9 @@ const qaEsc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt
 // 本文を段落に分け、[ID] をリンクに。「参照:」の行は小さく最後に
 function qaRender(answer, refs) {
   const urlOf = id => { const r = (refs || []).find(x => x.id === id); return r && r.url ? r.url : null; };
+  // 規定なしの ID（規定なし1・規定なし:no-…）は利用者には意味が無いので「規定なし」とだけ出す（中身は title に残す）
   // ノートの ID は「ノート:分筆×申請人」だが、× が誤りの印に見えるので表示は「ノート「分筆／申請人」」にする。通達の見出しは長いので括弧と空白以降を落とす
-  const shortId = id => id.startsWith("ノート:") ? "ノート「" + id.slice(4).replace("×", "／") + "」" : id.startsWith("用語:") ? "用語「" + id.slice(3) + "」" : (id.length > 24 ? id.replace(/（[^）]*）/g, "").replace(/[\s　].*$/, "") : id);
+  const shortId = id => id.startsWith("規定なし") ? "規定なし" : id.startsWith("ノート:") ? "ノート「" + id.slice(4).replace("×", "／") + "」" : id.startsWith("用語:") ? "用語「" + id.slice(3) + "」" : (id.length > 24 ? id.replace(/（[^）]*）/g, "").replace(/[\s　].*$/, "") : id);
   const link = (m, id) => { const u = urlOf(id); return u ? `<a class="qa-ref" href="${qaEsc(u)}" target="_blank" rel="noopener" title="${qaEsc(id)}">${qaEsc(shortId(id))}</a>` : `<span class="qa-ref" title="${qaEsc(id)}">${qaEsc(shortId(id))}</span>`; };
   // [用語:〇〇] は飛び先が無いので消す（「参照」の行からも。用語だけの参照行なら行ごと）
   const cleaned = String(answer || "").replace(/\[用語:[^\[\]\n]{1,40}\]/g, "").replace(/^(参照[:：])\s*(?:,\s*)+/mg, "$1 ").replace(/,\s*(?=,|$)/mg, "").replace(/^参照[:：]\s*$/mg, "");
