@@ -110,6 +110,7 @@ function showItem(group, i) {
     const read = readOf();
     read[group.id] = [...new Set([...(read[group.id] || []), it.label])];
     store.set("yasashii.read", read);
+    if (window.CholaboNow) window.CholaboNow.ping();   // いま解いている人数
     try {
       if (typeof window.gtag === "function") {
         window.gtag("event", "yasashii_answer", {

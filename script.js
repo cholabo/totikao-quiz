@@ -288,6 +288,7 @@ function sendQuizAnswerEvent(question, result, selectedAnswer, previousState, ne
 }
 
 function recordQuestionAnswer(question, result, selectedAnswer) {
+  if (window.CholaboNow) window.CholaboNow.ping();   // いま解いている人数
   const previousState = getQuestionState(question);
   const nextState = setQuestionResult(question, result);
   sendQuizAnswerEvent(question, result, selectedAnswer, previousState, nextState);

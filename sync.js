@@ -255,6 +255,19 @@
     if (clearLocal) for (const k of Object.keys(snapshot())) put(k, null);
   }
 
+  // ---- いま解いている人数（アプリと合算。2026-12-16）。答えたという合図だけを、多くて 1 分に 1 回送る。番号は開いている間だけのもので、どの問題か・正誤・ログインは付けない ----
+  const NOW_SID = Array.from(crypto.getRandomValues(new Uint8Array(8)), b => b.toString(16).padStart(2, "0")).join("");
+  let nowAt = 0;
+  window.CholaboNow = {
+    ping() {
+      if (Date.now() - nowAt < 60000) return;
+      nowAt = Date.now();
+      try {
+        fetch(ENDPOINT + "/now", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ sid: NOW_SID, src: "hp" }) }).catch(() => {});
+      } catch { /* 人数の失敗は、解くことに響かせない */ }
+    },
+  };
+
   window.CholaboSync = {
     enabled: ENABLED,
     googleClientId: GOOGLE_CLIENT_ID,
