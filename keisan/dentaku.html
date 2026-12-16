@@ -1,11 +1,11 @@
 <!doctype html><html lang="ja"><head><meta charset="utf-8">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-C34PHRSJN4"></script>
 <script>window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag("js", new Date());gtag("config", "G-C34PHRSJN4");</script>
-<meta name="description" content="座標計算で使う Canon F-789SG のキーの場所（写真）、複素数モードの設定、点を 80＋60i の形で入れる方法、メモリの決まり。">
+<meta name="description" content="座標計算で使う Canon F-570X（F-789SG 切替対応）の最初の 4 ステップ初期設定、実機写真つきキー一覧、座標入力、20 メモリと Recall 一覧確認。">
 <link rel="canonical" href="https://cholabo.jp/keisan/dentaku.html">
-<meta property="og:type" content="website"><meta property="og:site_name" content="ちょらぼ"><meta property="og:title" content="電卓の使い方（Canon F-789SG）｜土地家屋調査士 記述式の座標計算"><meta property="og:description" content="座標計算で使う Canon F-789SG のキーの場所（写真）、複素数モードの設定、点を 80＋60i の形で入れる方法、メモリの決まり。"><meta property="og:url" content="https://cholabo.jp/keisan/dentaku.html"><meta property="og:image" content="https://cholabo.jp/ogimage.png"><meta property="og:locale" content="ja_JP"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://cholabo.jp/ogimage.png">
+<meta property="og:type" content="website"><meta property="og:site_name" content="ちょらぼ"><meta property="og:title" content="電卓の使い方（Canon F-570X / F-789SG）｜土地家屋調査士 記述式の座標計算"><meta property="og:description" content="座標計算で使う Canon F-570X（F-789SG 切替対応）の最初の 4 ステップ初期設定、実機写真つきキー一覧、座標入力、20 メモリと Recall 一覧確認。"><meta property="og:url" content="https://cholabo.jp/keisan/dentaku.html"><meta property="og:image" content="https://cholabo.jp/ogimage.png"><meta property="og:locale" content="ja_JP"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://cholabo.jp/ogimage.png">
 <link rel="icon" href="../favicon.ico" type="image/x-icon">
-<meta name="viewport" content="width=device-width, initial-scale=1"><title>電卓の使い方（Canon F-789SG）｜土地家屋調査士 記述式の座標計算</title>
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>電卓の使い方（Canon F-570X / F-789SG）｜土地家屋調査士 記述式の座標計算</title>
 <!-- 生成物。textbook/tools/keisan/build_dentaku.py で書き出す -->
 <style>
 :root{--bg:#fdfcf9;--ink:#222;--sub:#666;--line:#ddd;--accent:#2f6fb3;--accent2:#c0392b;--accent3:#2e8b57;--pt:#fff6d6;--ptl:#e6c75a;--ex:#eef4fb;--exl:#9cbbe0;--ng:#fdecea;--ngl:#e3a39b;--code:#f1f1f1}
@@ -87,11 +87,19 @@ svg .hgn,svg .tgn{fill:var(--accent3)}
 svg .hln,svg .tln,svg .hax0{fill:var(--ink)}
 svg .area{fill:var(--accent);fill-opacity:.18;stroke:var(--accent);stroke-width:1.5}
 svg .area2{fill:var(--accent2);fill-opacity:.15;stroke:var(--accent2);stroke-width:1}
-.c570{display:none}
-html[data-calc="570"] .c570{display:inline}
-html[data-calc="570"] .c789{display:none}
-.only570{display:none}
-html[data-calc="570"] .only570{display:table-row}
+.c789,.b789{display:none}
+.c570{display:inline}
+.b570{display:block}
+html[data-calc="789"] .c789{display:inline}
+html[data-calc="789"] .b789{display:block}
+html[data-calc="789"] .c570,html[data-calc="789"] .b570{display:none}
+.only789{display:none}
+.only570{display:table-row}
+html[data-calc="789"] .only789{display:table-row}
+html[data-calc="789"] .only570{display:none}
+.recall-row td{background:var(--pt)}
+.kg{display:inline-flex;align-items:baseline;white-space:nowrap;gap:2px;margin-right:3px}
+.knote{font-size:11px;color:var(--sub);margin-left:1px}
 .calcbar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:6px 0;margin:0 0 8px;font-size:14px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .calcbar button{font:inherit;padding:3px 12px;border:1px solid var(--accent);border-radius:16px;background:var(--bg);color:var(--accent);cursor:pointer}
 .calcbar button[aria-pressed="true"]{background:var(--accent);color:var(--bg)}
@@ -104,71 +112,121 @@ h2,h3,.toc{scroll-margin-top:64px}
 .kfoot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:48px 0 24px;padding-top:12px;border-top:1px solid var(--line)}
 .kfoot a{text-decoration:none;color:var(--accent);font-weight:bold}
 h2 .totop{float:right;font-size:13px;font-weight:normal;text-decoration:none;color:var(--sub);margin-top:6px}
-</style><script src="/sync.js?v=1.2"></script></head><body><main><nav class="knav" aria-label="座標計算の教材"><a href="../index.html">‹ トップ</a><span class="sep">|</span><a href="index.html">座標計算</a><span class="sep">›</span><a href="dentaku.html" aria-current="page">電卓の使い方</a><a href="nyumon.html">入門</a><a href="oyo.html">応用編</a><a href="drill.html">ドリル</a></nav><h1>電卓の使い方</h1>
-<p class="lead"><a href="nyumon.html">座標計算 入門</a>の前に読むページです。この本の押し方は Canon F-789SG で書いています。使うキーの場所、最初の設定、点の入れ方、メモリの決まり、電卓の表の読み方をまとめました。</p>
-<div class="toc" id="top"><b>もくじ</b><ol><li><a href="#keys">使うキー</a></li><li><a href="#setup">最初の設定</a></li><li><a href="#point">点の入れ方</a></li><li><a href="#mem">メモリの決まり</a></li><li><a href="#table">電卓の表の読み方</a></li></ol></div>
+</style><script src="/sync.js?v=1.2"></script></head><body><main><nav class="knav" aria-label="座標計算の教材"><a href="../index.html">‹ トップ</a><span class="sep">|</span><a href="index.html">座標計算</a><span class="sep">›</span><a href="dentaku.html" aria-current="page">電卓の使い方</a><a href="nyumon.html">入門</a><a href="oyo.html">応用編</a><a href="drill.html">ドリル</a></nav><div class="calcbar"><span>電卓：</span><button type="button" data-c="570" aria-pressed="true">Canon F-570X</button><button type="button" data-c="789" aria-pressed="false">Canon F-789SG</button><span class="sub" style="color:var(--sub)">表のキーが、選んだ電卓の押し方に変わります</span></div><h1>電卓の使い方</h1>
+<p class="lead"><a href="nyumon.html">座標計算 入門</a>の前に読むページです。<b>Canon F-570X</b> を基本に解説しています（上のボタンで <b>Canon F-789SG</b> にも切り替えられます）。最初に必要な初期設定、キーの位置、座標の入れ方、メモリのルール、操作表の読み方をまとめました。</p>
+<div class="toc" id="top"><b>もくじ</b><ol><li><a href="#setup">最初の設定（初期化〜複素数・小数出力）</a></li><li><a href="#keys">よく使うキーの位置</a></li><li><a href="#point">点の入れ方</a></li><li><a href="#mem">メモリのルールと Recall 確認</a></li><li><a href="#table">操作表の読み方と注意点</a></li></ol></div>
 
-<h2 id="keys"><a class="totop" href="#top">もくじ ↑</a>使うキー</h2>
-<div class="fig"><svg viewBox="0 0 600 1168" width="600" style="max-width:100%;height:auto" role="img" aria-label="Canon F-789SG のキーと番号"><image href="img/f789sg_keys.jpg" x="0" y="0" width="600" height="1168"/><circle cx="31" cy="345" r="12" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="31" y="350" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">1</text><circle cx="31" cy="425" r="12" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="31" y="430" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">2</text><circle cx="411" cy="348" r="12" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="411" y="353" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">3</text><circle cx="269" cy="425" r="12" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="269" y="430" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">4</text><circle cx="408" cy="506" r="12" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="408" y="511" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">5</text><circle cx="508" cy="506" r="12" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="508" y="511" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">6</text><circle cx="124" cy="580" r="12" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="124" y="585" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">7</text><circle cx="314" cy="580" r="12" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="314" y="585" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">8</text><circle cx="27" cy="661" r="12" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="27" y="666" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">9</text><circle cx="124" cy="661" r="12" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="124" y="666" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">10</text><circle cx="411" cy="661" r="12" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="411" y="666" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">11</text><circle cx="27" cy="741" r="12" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="27" y="746" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">12</text><circle cx="124" cy="741" r="12" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="124" y="746" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">13</text><circle cx="266" cy="741" r="12" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="266" y="746" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">14</text><circle cx="379" cy="832" r="12" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="379" y="837" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">15</text><circle cx="492" cy="832" r="12" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="492" y="837" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">16</text><circle cx="379" cy="1106" r="12" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="379" y="1111" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">17</text><circle cx="492" cy="1106" r="12" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="492" y="1111" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">18</text><circle cx="382" cy="741" r="12" style="fill:#1f6fd1;stroke:#fff;stroke-width:2"/><text x="382" y="746" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">X</text><circle cx="479" cy="741" r="12" style="fill:#1f6fd1;stroke:#fff;stroke-width:2"/><text x="479" y="746" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">Y</text><circle cx="576" cy="741" r="12" style="fill:#1f6fd1;stroke:#fff;stroke-width:2"/><text x="576" y="746" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">Z</text></svg><div class="cap">Canon F-789SG。赤い番号は下の表のキー。青い丸は X・Y・Z（M）のメモリのキー。数字キーの横の手書き（G〜P）は、点の名前とメモリの対応のメモ</div></div>
-<table><tr><th>番号</th><th>キー</th><th>使い方</th></tr><tr><td>1</td><td>Shift</td><td>キーの<b>上に茶色で書いてある機能</b>を使う（例：<kbd>Shift</kbd> <kbd>RCL</kbd> で STO）</td></tr><tr><td>2</td><td>Apps</td><td>Arg<span class="yomi">（アーギュメント）</span>（向き）・Real<span class="yomi">（リアル）</span>・Imag<span class="yomi">（イマジナリー）</span>・Conjg<span class="yomi">（コンジュゲート）</span>（面積）などを出す。押したあと番号を選ぶ</td></tr><tr><td>3</td><td>MODE</td><td>最初の設定（複素数モード・角度の単位）</td></tr><tr><td>4</td><td>◀ ▶</td><td>式の中でカーソルを動かす（打ち間違いを直す）</td></tr><tr><td>5</td><td>∫</td><td>∠<span class="yomi">（かく）</span>（かく）を打つ（複素数モードでは、このキーだけで ∠ が出る）。「距離 ∠ 向き」で、その向きにその距離だけ進む矢印を作る</td></tr><tr><td>6</td><td>ENG</td><td>i（アイ）を打つ（このキーだけで i が出る）。座標の Y の方の目印</td></tr><tr><td>7</td><td>√<span class="yomi">（ルート）</span></td><td>ルート</td></tr><tr><td>8</td><td>x²</td><td>2 乗</td></tr><tr><td>9</td><td>(−)</td><td>マイナスの数を打つ（引き算の − とは別のキー）</td></tr><tr><td>10</td><td>°′″</td><td>度・分・秒を打つ。答えのあとに押すと度分秒に直す</td></tr><tr><td>11</td><td>sin cos tan</td><td>三角比</td></tr><tr><td>12</td><td>RCL（上に STO）</td><td><kbd>Shift</kbd> <kbd>RCL</kbd>（STO）でメモリに<b>しまう</b>。<kbd>RCL</kbd> で式の中にメモリを<b>呼ぶ</b></td></tr><tr><td>13</td><td>Abs<span class="yomi">（アブソリュート）</span></td><td>長さ（距離）</td></tr><tr><td>14</td><td>( )</td><td>かっこ</td></tr><tr><td>15</td><td>DEL</td><td>1 文字消す</td></tr><tr><td>16</td><td>CA</td><td>全部消す</td></tr><tr><td>17</td><td>Ans<span class="yomi">（アンサー）</span></td><td>さっきの答え</td></tr><tr><td>18</td><td>=</td><td>計算する</td></tr></table>
-<p>小さく書いてある機能は、<b>上に茶色で書いてあるものは <kbd>Shift</kbd> を押してから</b>そのキーを押します。</p>
+<h2 id="setup"><a class="totop" href="#top">もくじ ↑</a>最初の設定（最初に 1 回だけ）</h2>
+<p>購入直後の電卓は通常計算モード・分数出力になっているため、座標計算を始める前に次の 4 ステップを設定します。電源を切っても設定は残るので、最初に 1 回行えば十分です。</p>
 
-<h2 id="setup"><a class="totop" href="#top">もくじ ↑</a>最初の設定（1 回だけ）</h2>
+<div class="b570">
 <table class="keys">
-<tr><th>押すキー</th><th>何のため</th></tr>
-<tr><td><kbd>MODE</kbd> <kbd>2</kbd></td><td>「複素数モード」にする（画面の上に CPLX と出る）</td></tr>
-<tr><td><kbd>Shift</kbd> <kbd>MODE</kbd> <kbd>3</kbd></td><td>角度の単位を「度」にする（画面の上に D と出る）</td></tr>
-<tr><td><kbd>Shift</kbd> <kbd>MODE</kbd> <kbd>2</kbd></td><td>表示を「1 行」にする（画面の上に LINE と出る）。買ったときの設定のままだと、答えが 1200/11 のような分数で出ます。この設定で 109.0909091 のように小数で出ます</td></tr>
+<tr><th>押すキー（Canon F-570X）</th><th>画面表示</th><th>何のため</th></tr>
+<tr><td><span class="kg"><kbd>Shift</kbd><kbd>9</kbd><span class="knote">Clear</span></span> <kbd>3</kbd> <kbd>=</kbd> <kbd>CA</kbd></td><td class="scr">Clear? → 3:All → 0</td><td><b>① 初期化（リセット）</b>。不要な設定や古いメモリを消去</td></tr>
+<tr><td><span class="kg"><kbd>Mode</kbd><kbd>2</kbd></span></td><td class="scr">上部に <i>i</i> が点灯</td><td><b>② 複素数モード</b>にする（Complex）</td></tr>
+<tr><td><span class="kg"><kbd>Shift</kbd><kbd>Mode</kbd><span class="knote">Setup</span></span> <kbd>1</kbd> <kbd>4</kbd></td><td class="scr">上部の Math が消える</td><td><b>③ ライン入力・小数出力</b>（LineI/DecimalO）。分数ではなく小数で答えを出す</td></tr>
+<tr><td><span class="kg"><kbd>Shift</kbd><kbd>Mode</kbd><span class="knote">Setup</span></span> <kbd>2</kbd> <kbd>1</kbd></td><td class="scr">上部に D が点灯</td><td><b>④ 角度の単位を「度」</b>に確認（Degree）</td></tr>
 </table>
+<div class="box point"><b>設定完了の確認</b>画面の一番上に <b>D</b>（度）と <b><i>i</i><span class="yomi">（アイ）</span></b>（複素数）が表示され、<b>Math</b> が消えていれば準備完了です。複素数モードのまま通常の四則演算や床面積計算も行えます。</div>
+</div>
+
+<div class="b789">
+<table class="keys">
+<tr><th>押すキー（Canon F-789SG）</th><th>画面表示</th><th>何のため</th></tr>
+<tr><td><span class="kg"><kbd>Shift</kbd><kbd>9</kbd><span class="knote">CLR</span></span> <kbd>3</kbd> <kbd>=</kbd> <kbd>CA</kbd></td><td class="scr">Reset All → 0</td><td><b>① 初期化（リセット）</b>。不要な設定や古いメモリを消去</td></tr>
+<tr><td><span class="kg"><kbd>MODE</kbd><kbd>2</kbd></span></td><td class="scr">上部に CPLX</td><td><b>② 複素数モード</b>にする</td></tr>
+<tr><td><span class="kg"><kbd>Shift</kbd><kbd>MODE</kbd><kbd>2</kbd></span></td><td class="scr">上部に LINE</td><td><b>③ 1 行表示</b>にする（分数ではなく小数で答えを出す）</td></tr>
+<tr><td><span class="kg"><kbd>Shift</kbd><kbd>MODE</kbd><kbd>3</kbd></span></td><td class="scr">上部に D</td><td><b>④ 角度の単位を「度」</b>にする</td></tr>
+</table>
+</div>
+
+<h2 id="keys"><a class="totop" href="#top">もくじ ↑</a>よく使うキーの位置</h2>
+<div class="b570">
+<p>キーの上部に小さく印刷された機能は、<b>紫色は <kbd>Shift</kbd></b>、<b>緑色は <kbd>Alpha</kbd></b> を先に押してから該当キーを押します。</p>
+<div class="fig"><svg viewBox="0 0 600 1243" width="600" style="max-width:100%;height:auto" role="img" aria-label="Canon F-570X のキーと番号"><image href="img/f570x_keys.jpg" x="0" y="0" width="600" height="1243"/><circle cx="41" cy="389" r="13" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="41" y="394" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">1</text><circle cx="133" cy="389" r="13" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="133" y="394" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">2</text><circle cx="461" cy="396" r="13" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="461" y="401" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">3</text><circle cx="28" cy="469" r="13" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="28" y="474" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">4</text><circle cx="233" cy="450" r="13" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="233" y="455" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">5</text><circle cx="553" cy="488" r="13" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="553" y="493" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">6</text><circle cx="220" cy="640" r="13" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="220" y="645" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">7</text><circle cx="308" cy="640" r="13" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="308" y="645" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">8</text><circle cx="32" cy="744" r="13" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="32" y="749" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">9</text><circle cx="123" cy="744" r="13" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="123" y="749" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">10</text><circle cx="216" cy="744" r="13" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="216" y="749" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">11</text><circle cx="429" cy="761" r="13" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="429" y="766" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">12</text><circle cx="30" cy="824" r="13" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="30" y="829" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">13</text><circle cx="122" cy="824" r="13" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="122" y="829" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">14</text><circle cx="289" cy="835" r="13" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="289" y="840" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">15</text><circle cx="456" cy="824" r="13" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="456" y="829" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">16</text><circle cx="318" cy="913" r="13" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="318" y="918" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">17</text><circle cx="456" cy="923" r="13" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="456" y="928" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">18</text><circle cx="365" cy="1199" r="13" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="365" y="1204" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">19</text><circle cx="544" cy="1199" r="13" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="544" y="1204" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">20</text></svg><div class="cap">Canon F-570X。赤い番号が下の表のキーに対応しています</div></div>
+<table><tr><th>番号</th><th>キー</th><th>使い方</th></tr><tr><td>1</td><td>Shift</td><td>キーの上の<b>紫色の機能</b>を使う（Setup・∠<span class="yomi">（かく）</span>・Clear など）</td></tr><tr><td>2</td><td>Alpha</td><td>キーの上の<b>緑色のメモリ（A〜F・Y・Z）</b>や数字メモリ（0〜9）を式の中で呼び出す</td></tr><tr><td>3</td><td>Mode（上:Setup）</td><td>計算モード切替（<kbd>Mode</kbd> <kbd>2</kbd> で複素数）。<kbd>Shift</kbd> と併用で本体設定</td></tr><tr><td>4</td><td>Apps</td><td>Arg<span class="yomi">（アーギュメント）</span>（方向角）・Conjg<span class="yomi">（コンジュゲート）</span>（面積）・Real<span class="yomi">（リアル）</span>（交点）を出す。押したあと番号を選ぶ</td></tr><tr><td>5</td><td>▲ ▼ ◀ ▶</td><td>式の修正（◀ ▶）や、前の計算履歴の呼び出し（▲ ▼）</td></tr><tr><td>6</td><td>x（独立キー）</td><td>メモリ X を 1 回で呼び出す（Alpha 不要）</td></tr><tr><td>7</td><td>√<span class="yomi">（ルート）</span></td><td>ルート（平方根）</td></tr><tr><td>8</td><td>x²</td><td>2 乗</td></tr><tr><td>9</td><td>(−)（上:A）</td><td>マイナスの符号（引き算の − とは別）。メモリ A のキー</td></tr><tr><td>10</td><td>°′″（上:B）</td><td>度・分・秒の入力と変換。メモリ B のキー</td></tr><tr><td>11</td><td>Abs<span class="yomi">（アブソリュート）</span>（上:C）</td><td>絶対値（2 点間の距離）。メモリ C のキー</td></tr><tr><td>12</td><td>sin / cos / tan</td><td>三角比。それぞれメモリ D・E・F のキーを兼ねる</td></tr><tr><td>13</td><td>STO（上:Recall）</td><td>値をメモリに<b>保存</b>（Shift 不要）。<kbd>Shift</kbd> <kbd>STO</kbd> で<b>全メモリ一覧を表示</b></td></tr><tr><td>14</td><td>Eng（上:∠ / i）</td><td>複素数モードで単体押し＝<b>i</b>、<kbd>Shift</kbd> <kbd>Eng</kbd>＝<b>∠</b></td></tr><tr><td>15</td><td>( )（上:x / y）</td><td>かっこ。右かっこの上がメモリ Y</td></tr><tr><td>16</td><td>F⇔D（上:z）</td><td>分数と小数の変換。メモリ Z のキー</td></tr><tr><td>17</td><td>9（上:Clear）</td><td><kbd>Shift</kbd> <kbd>9</kbd> で初期化やメモリ一括消去</td></tr><tr><td>18</td><td>DEL / CA</td><td>DEL は 1 文字削除、CA は式を消去（履歴は残る）</td></tr><tr><td>19</td><td>Ans<span class="yomi">（アンサー）</span></td><td>直前の計算結果（18 桁保持）を呼び出す</td></tr><tr><td>20</td><td>=</td><td>計算を実行する</td></tr></table>
+</div>
+<div class="b789">
+<p>キーの上に茶色で印刷された機能は、<b><kbd>Shift</kbd> を押してから</b>該当キーを押します。</p>
+<div class="fig"><svg viewBox="0 0 600 1168" width="600" style="max-width:100%;height:auto" role="img" aria-label="Canon F-789SG のキーと番号"><image href="img/f789sg_keys.jpg" x="0" y="0" width="600" height="1168"/><circle cx="31" cy="345" r="12" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="31" y="350" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">1</text><circle cx="31" cy="425" r="12" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="31" y="430" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">2</text><circle cx="411" cy="348" r="12" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="411" y="353" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">3</text><circle cx="269" cy="425" r="12" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="269" y="430" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">4</text><circle cx="408" cy="506" r="12" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="408" y="511" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">5</text><circle cx="508" cy="506" r="12" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="508" y="511" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">6</text><circle cx="124" cy="580" r="12" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="124" y="585" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">7</text><circle cx="314" cy="580" r="12" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="314" y="585" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">8</text><circle cx="27" cy="661" r="12" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="27" y="666" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">9</text><circle cx="124" cy="661" r="12" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="124" y="666" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">10</text><circle cx="411" cy="661" r="12" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="411" y="666" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">11</text><circle cx="27" cy="741" r="12" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="27" y="746" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">12</text><circle cx="124" cy="741" r="12" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="124" y="746" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">13</text><circle cx="266" cy="741" r="12" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="266" y="746" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">14</text><circle cx="379" cy="832" r="12" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="379" y="837" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">15</text><circle cx="492" cy="832" r="12" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="492" y="837" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">16</text><circle cx="379" cy="1106" r="12" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="379" y="1111" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">17</text><circle cx="492" cy="1106" r="12" style="fill:#c0392b;stroke:#fff;stroke-width:2"/><text x="492" y="1111" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">18</text><circle cx="382" cy="741" r="12" style="fill:#1f6fd1;stroke:#fff;stroke-width:2"/><text x="382" y="746" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">X</text><circle cx="479" cy="741" r="12" style="fill:#1f6fd1;stroke:#fff;stroke-width:2"/><text x="479" y="746" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">Y</text><circle cx="576" cy="741" r="12" style="fill:#1f6fd1;stroke:#fff;stroke-width:2"/><text x="576" y="746" text-anchor="middle" style="fill:#fff;font:bold 13px sans-serif">Z</text></svg><div class="cap">Canon F-789SG。赤い番号は下の表のキー、青い丸は X・Y・Z（M）のメモリです</div></div>
+<table><tr><th>番号</th><th>キー</th><th>使い方</th></tr><tr><td>1</td><td>Shift</td><td>キーの<b>上に茶色で書いてある機能</b>を使う（例：<kbd>Shift</kbd> <kbd>RCL</kbd> で STO）</td></tr><tr><td>2</td><td>Apps</td><td>Arg（向き）・Real・Conjg（面積）などを出す。押したあと番号を選ぶ</td></tr><tr><td>3</td><td>MODE</td><td>最初の設定（複素数モード・角度の単位）</td></tr><tr><td>4</td><td>◀ ▶</td><td>式の中でカーソルを動かす（打ち間違いを直す）</td></tr><tr><td>5</td><td>∫</td><td>∠（かく）を打つ（複素数モードでは、このキーだけで ∠ が出る）</td></tr><tr><td>6</td><td>ENG</td><td>i（アイ）を打つ（このキーだけで i が出る）</td></tr><tr><td>7</td><td>√</td><td>ルート</td></tr><tr><td>8</td><td>x²</td><td>2 乗</td></tr><tr><td>9</td><td>(−)</td><td>マイナスの符号（引き算の − とは別のキー）</td></tr><tr><td>10</td><td>°′″</td><td>度・分・秒を打つ。答えのあとに押すと度分秒に変換</td></tr><tr><td>11</td><td>sin cos tan</td><td>三角比</td></tr><tr><td>12</td><td>RCL（上に STO）</td><td><kbd>Shift</kbd> <kbd>RCL</kbd>（STO）でメモリに<b>保存</b>。<kbd>RCL</kbd> で式の中にメモリを<b>呼び出す</b></td></tr><tr><td>13</td><td>Abs</td><td>長さ（距離）</td></tr><tr><td>14</td><td>( )</td><td>かっこ</td></tr><tr><td>15</td><td>DEL</td><td>1 文字消す</td></tr><tr><td>16</td><td>CA</td><td>全部消す</td></tr><tr><td>17</td><td>Ans</td><td>直前の答え</td></tr><tr><td>18</td><td>=</td><td>計算する</td></tr></table>
+</div>
 
 <h2 id="point"><a class="totop" href="#top">もくじ ↑</a>点の入れ方</h2>
-<p>土地の点には、X と Y の 2 つの数（座標）があります。この電卓では、その 2 つを<b>くっつけて 1 つの数</b>として入れます。</p>
-<div class="f">点 A（X ＝ 80、Y ＝ 60）　→　80 ＋ 60<i><ruby>i<rt>アイ</rt></ruby></i></div>
+<p>土地の点には、X 座標（北）と Y 座標（東）の 2 つの数値があります。複素数モードでは、Y 座標に目印の <b><i>i</i></b>（<span class="c570"><span class="kg"><kbd>Eng</kbd><span class="knote">i</span></span></span><span class="c789"><kbd>ENG</kbd></span> キー）を付けて <b>1 つの数</b>として入力します。</p>
+<div class="f">点 A（X ＝ 80.00、Y ＝ 60.00）　→　80 ＋ 60<i>i</i></div>
 <div class="fig"><svg viewBox="8 12 282 277" width="282"><line class="ax0" x1="40.0" y1="260.0" x2="40.0" y2="40.0"/><polygon class="hax0" points="40.0,40.0 44.5,50.0 35.5,50.0"/><line class="ax0" x1="40.0" y1="260.0" x2="227.0" y2="260.0"/><polygon class="hax0" points="227.0,260.0 217.0,264.5 217.0,255.5"/><line class="dh" x1="172.0" y1="84.0" x2="172.0" y2="260.0"/><line class="dh" x1="172.0" y1="84.0" x2="40.0" y2="84.0"/><circle class="dot" cx="172.0" cy="84.0" r="4"/><text x="231.3" y="89.0" text-anchor="middle">A（80 ＋ 60<tspan font-style="italic">i</tspan>）</text><text x="40.0" y="33.0" text-anchor="middle">X（北）</text><text x="258.1" y="265.0" text-anchor="middle">Y（東）</text><text x="70.5" y="79.0" text-anchor="middle">X ＝ 80</text><text x="172.0" y="279.0" text-anchor="middle">Y ＝ 60</text></svg><div class="cap">図0　点 A（X＝80、Y＝60）は、電卓では 80 ＋ 60<i>i</i> と 1 つの数で入れる</div></div>
-<p><i>i</i> は「ここが Y ですよ」という<b>目印</b>だと思ってください。<i>i</i> の付いていない方が X、<i>i</i> の付いている方が Y です。これを数学では「複素数」と呼びますが、高校で習っていなくても大丈夫です。この本では、<b>点を 1 つの数で持つための入れ物</b>としてだけ使います。</p>
+<p><i>i</i> の付かない数値（X）を<b>実部</b>、<i>i</i> の付く数値（Y）を<b>虚部</b>と呼びます。高校で複素数を習っていなくても問題ありません。この教材では「座標を 1 つの数にまとめる入れ物」として使います。</p>
 <table>
-<tr><th>呼び名</th><th>意味</th><th>80 ＋ 60<i>i</i> なら</th></tr>
-<tr><td>実部（じつぶ）</td><td><i>i</i> の付いていない方 ＝ <b>X</b></td><td>80</td></tr>
-<tr><td>虚部（きょぶ）</td><td><i>i</i> の付いている方 ＝ <b>Y</b></td><td>60</td></tr>
+<tr><th>呼び名</th><th>意味</th><th>80 ＋ 60<i>i</i> の場合</th></tr>
+<tr><td>実部（じつぶ）</td><td><i>i</i> の付いていない数値 ＝ <b>X 座標</b></td><td>80</td></tr>
+<tr><td>虚部（きょぶ）</td><td><i>i</i> の付いている数値 ＝ <b>Y 座標</b></td><td>60</td></tr>
 </table>
 
-<h2 id="mem"><a class="totop" href="#top">もくじ ↑</a>メモリの決まり</h2>
-<p>メモリは、<b>数を入れておく箱</b>です。A〜F・X・Y・M と、数字の 0〜9 の 19 個あります。点の座標を<b>点の名前のまま</b>しまうと、どれに何を入れたか迷いません。</p>
+<h2 id="mem"><a class="totop" href="#top">もくじ ↑</a>メモリのルールと Recall 確認</h2>
+<div class="b570">
+<p>F-570X には <b>20 個の変数メモリ（A〜F、X、Y、Z、M、0〜9）</b>があります。点の座標を点の名前のまま保存しておくと、どのメモリに何を入れたか迷いません。</p>
 <table class="keys">
-<tr><th>押すキー</th><th>画面</th><th>意味</th></tr>
-<tr><td>80 <kbd>+</kbd> 60 <kbd>ENG</kbd> <kbd>Shift</kbd> <kbd>RCL</kbd> <kbd>A</kbd></td><td class="scr">80+60<i>i</i>→A</td><td>点 A の座標を、メモリ A にしまう</td></tr>
-<tr><td><kbd>RCL</kbd> <kbd>A</kbd></td><td class="scr">A</td><td>式の中で、メモリ A を使う</td></tr>
-<tr><td>117.32 <kbd>+</kbd> 110 <kbd>ENG</kbd> <kbd>Shift</kbd> <kbd>RCL</kbd> <kbd>0</kbd></td><td class="scr">117.32+110<i>i</i>→<u>0</u></td><td>点 P の座標を、メモリ 0 にしまう</td></tr>
-<tr><td><kbd>RCL</kbd> <kbd>0</kbd></td><td class="scr"><u>0</u></td><td>式の中で、メモリ 0（P）を使う。画面では 0 に下線が付く</td></tr>
+<tr><th>押すキー（Canon F-570X）</th><th>画面</th><th>意味</th></tr>
+<tr><td>80 <kbd>+</kbd> 60 <span class="kg"><kbd>Eng</kbd><span class="knote">i</span></span> <span class="kg"><kbd>STO</kbd><kbd>A</kbd></span></td><td class="scr">80+60<i>i</i>→A</td><td>点 A の座標をメモリ A に保存（<kbd>=</kbd> は不要）</td></tr>
+<tr><td><span class="kg"><kbd>Alpha</kbd><kbd>A</kbd></span></td><td class="scr">A</td><td>式の中でメモリ A を呼び出す（X だけは独立 <kbd>x</kbd> キー単体）</td></tr>
+<tr><td>117.32 <kbd>+</kbd> 110 <span class="kg"><kbd>Eng</kbd><span class="knote">i</span></span> <span class="kg"><kbd>STO</kbd><kbd>0</kbd></span></td><td class="scr">117.32+110<i>i</i>→<u>0</u></td><td>点 P の座標を数字メモリ 0 に保存</td></tr>
+<tr><td><span class="kg"><kbd>Alpha</kbd><kbd>0</kbd></span></td><td class="scr"><u>0</u></td><td>式の中で数字メモリ 0（P）を呼び出す。画面では下線が付く</td></tr>
+<tr class="recall-row"><td><span class="kg"><kbd>Shift</kbd><kbd>STO</kbd><span class="knote">Recall</span></span> <kbd>▲</kbd> <kbd>▼</kbd></td><td class="scr">A=80+60<i>i</i> …（▼で <u>0</u>〜<u>9</u>）</td><td><b>全 20 メモリの中身を一覧で確認する</b></td></tr>
 </table>
+<div class="box point"><b>【重要】2 点以上連続で保存したら、必ず Recall で確認する</b>
+計算ミスの最多原因は、最初の座標登録での 1 桁打ち間違いです。座標を 2 点以上まとめて保存したら、<b><span class="kg"><kbd>Shift</kbd><kbd>STO</kbd></span>（Recall）</b>を押して一覧を表示し、問題表と一致しているか目視確認してから計算に進みましょう（数字メモリは <kbd>▼</kbd> で切り替えます）。</div>
 <div class="box point"><b>点とメモリの対応</b>
 <ul>
-<li>点 A〜F → メモリ A〜F</li>
-<li>点 G〜P → 数字のメモリ 1〜9・0（<b>P ＝ 0</b>）。数字キーの横に G〜P と書いておくと迷わない（上の写真）</li>
-<li>X・Y は交点の公式で「傾き ＋ <i>i</i>」をしまうのに使う（点 X・Y はほとんど出ない）</li>
-<li>Z のメモリはこの電卓に無い。<b>M+ キーの横に「Z」と書き込んで、メモリ M を Z として使う</b>（上の写真の M+ の右上の手書き）</li>
-<li>Q・R・S が出たときは、その問題で空いている 9・8・7 を使う（Q ＝ 9 など）</li>
+<li>点 A〜F → メモリ A〜F（押すキーは下の早見）</li>
+<li>点 G〜P → 数字メモリ 1〜9・0（<b>P ＝ 0</b>）</li>
+<li>X・Y → 交点の公式の「傾き ＋ <i>i</i>」や基準点 T1・T2 に使う（X の呼び出しは独立 <kbd>x</kbd> キー 1 回）</li>
+<li>Z → 補助点や基準点にそのまま使える（<kbd>F⇔D</kbd> キーの上）</li>
+<li>Q・R・S が出たときは、空いている 9・8・7 を使う</li>
 </ul></div>
-<p>しまうとき（<kbd>Shift</kbd> <kbd>RCL</kbd> のあと）も、呼ぶとき（<kbd>RCL</kbd> のあと）も、押すのはその文字が<b>右上に書いてあるキー</b>です。</p>
-<p><b>文字のメモリ</b>（RCL のあとに押すキー）</p><ul style="list-style:none;padding:0;margin:8px 0 16px;display:flex;flex-wrap:wrap;gap:6px 14px"><li>A → <kbd>(−)</kbd></li><li>B → <kbd>°′″</kbd></li><li>C → <kbd>hyp</kbd></li><li>D → <kbd>sin</kbd></li><li>E → <kbd>cos</kbd></li><li>F → <kbd>tan</kbd></li><li>X → <kbd>)</kbd></li><li>Y → <kbd>F↔D</kbd></li><li>M → <kbd>M+</kbd></li></ul>
-<div class="box point"><b>X・Y・Z の場所</b>X は <kbd>)</kbd>、Y は <kbd>F↔D</kbd> の右上に小さく書いてあります（写真の青い丸）。Z のメモリは無いので、M（<kbd>M+</kbd> の右上）を Z として使います。M のままだと、数字の 7（点 M）と紛らわしいので、<kbd>M+</kbd> の横に「Z」と書いておきます。
-<table class="keys">
-<tr><th>押すキー</th><th>画面</th><th>意味</th></tr>
-<tr><td>0.5 <kbd>+</kbd> <kbd>ENG</kbd> <kbd>Shift</kbd> <kbd>RCL</kbd> <kbd>X</kbd></td><td class="scr">0.5+<i>i</i>→X</td><td>交点の公式の「傾き ＋ <i>i</i>」を、メモリ X にしまう（押すのは <kbd>)</kbd>）</td></tr>
-<tr><td><kbd>RCL</kbd> <kbd>X</kbd></td><td class="scr">X</td><td>式の中で、メモリ X を使う</td></tr>
-<tr><td><kbd>Shift</kbd> <kbd>RCL</kbd> <kbd>M</kbd></td><td class="scr">…→M</td><td>メモリ M（Z）にしまう（押すのは <kbd>M+</kbd>）</td></tr>
-</table></div>
+<p><b>文字のメモリ</b>（<kbd>Alpha</kbd> のあとに押すキー。X だけは独立 <kbd>x</kbd> キー単体）</p><ul style="list-style:none;padding:0;margin:8px 0 16px;display:flex;flex-wrap:wrap;gap:6px 14px"><li>A → <kbd>(−)</kbd></li><li>B → <kbd>°′″</kbd></li><li>C → <kbd>Abs</kbd></li><li>D → <kbd>sin</kbd></li><li>E → <kbd>cos</kbd></li><li>F → <kbd>tan</kbd></li><li>X → <kbd>独立 x キー</kbd></li><li>Y → <kbd>)</kbd></li><li>Z → <kbd>F⇔D</kbd></li><li>M → <kbd>M+</kbd></li></ul>
 <p><b>数字のメモリ</b>（点 G〜P）</p><ul style="list-style:none;padding:0;margin:8px 0 16px;display:flex;flex-wrap:wrap;gap:6px 14px"><li>G → <kbd>1</kbd></li><li>H → <kbd>2</kbd></li><li>I → <kbd>3</kbd></li><li>J → <kbd>4</kbd></li><li>K → <kbd>5</kbd></li><li>L → <kbd>6</kbd></li><li>M → <kbd>7</kbd></li><li>N → <kbd>8</kbd></li><li>O → <kbd>9</kbd></li><li>P → <kbd>0</kbd></li></ul>
+</div>
 
-<h2 id="table"><a class="totop" href="#top">もくじ ↑</a>電卓の表の読み方</h2>
-<div class="box point"><b>表の見方</b>式を打つと、画面の上の行に式が出ます。<kbd>=</kbd> を押すと下の行に答えが出て、<b>式は上の行にそのまま残ります</b>。表では、この「式」と「答え」を 2 行に分けて書いています。「画面」の欄は、その時点で電卓に見えているものです。式のいちばん最後の <kbd>)</kbd> は打たなくても同じ答えになります（表では、式の形を分かりやすくするために書いています）。<b>答えが出たら、上の行の式が思ったとおりかも見る</b>癖をつけてください。</div>
-<div class="box point"><b>最後の桁のずれ</b><b>計算が何段も続くと、表の数の最後の 2〜3 桁が、自分の電卓とずれることがあります</b>（この表はパソコンで計算していて、電卓の中で持っている桁数とちがうため）。小数第 4 位くらいまで合っていれば、打ち方は合っています。答え（小数第 2 位）は変わりません。</div>
-<div class="box ng"><b>打ち間違えたとき</b>
+<div class="b789">
+<p>F-789SG には <b>19 個の変数メモリ（A〜F、X、Y、M、0〜9）</b>があります。保存は <kbd>Shift</kbd> <kbd>RCL</kbd>（STO）、呼び出しは <kbd>RCL</kbd> を使います。</p>
+<table class="keys">
+<tr><th>押すキー（Canon F-789SG）</th><th>画面</th><th>意味</th></tr>
+<tr><td>80 <kbd>+</kbd> 60 <kbd>ENG</kbd> <span class="kg"><kbd>Shift</kbd><kbd>RCL</kbd></span> <kbd>A</kbd></td><td class="scr">80+60<i>i</i>→A</td><td>点 A の座標をメモリ A に保存</td></tr>
+<tr><td><span class="kg"><kbd>RCL</kbd><kbd>A</kbd></span></td><td class="scr">A</td><td>式の中でメモリ A を呼び出す</td></tr>
+<tr><td>117.32 <kbd>+</kbd> 110 <kbd>ENG</kbd> <span class="kg"><kbd>Shift</kbd><kbd>RCL</kbd></span> <kbd>0</kbd></td><td class="scr">117.32+110<i>i</i>→<u>0</u></td><td>点 P の座標を数字メモリ 0 に保存</td></tr>
+<tr><td><span class="kg"><kbd>RCL</kbd><kbd>0</kbd></span></td><td class="scr"><u>0</u></td><td>式の中で数字メモリ 0（P）を呼び出す。画面では下線が付く</td></tr>
+</table>
+<div class="box point"><b>点とメモリの対応（F-789SG）</b>
 <ul>
-<li>式は、<kbd>=</kbd> を押す前でも後でも、<kbd>◀</kbd> <kbd>▶</kbd> でカーソルを動かして直せます。直したら、もう一度 <kbd>=</kbd>。最初から打ち直す必要はありません。</li>
-<li>この本の表の「画面」の数字と、自分の電卓の数字を 1 行ずつ比べてください。<b>合っている行までは正しく、最初にずれた行に打ち間違いがあります</b>。</li>
+<li>点 A〜F → メモリ A〜F、点 G〜P → 数字メモリ 1〜9・0（<b>P ＝ 0</b>）</li>
+<li>X（<kbd>)</kbd>）・Y（<kbd>F↔D</kbd>）は交点の公式の「傾き ＋ <i>i</i>」に使う</li>
+<li>Z のメモリは無いため、<b><kbd>M+</kbd>（メモリ M）を Z として使う</b></li>
+<li>Q・R・S が出たときは、空いている 9・8・7 を使う</li>
 </ul></div>
+<p><b>文字のメモリ</b>（<kbd>RCL</kbd> のあとに押すキー）</p><ul style="list-style:none;padding:0;margin:8px 0 16px;display:flex;flex-wrap:wrap;gap:6px 14px"><li>A → <kbd>(−)</kbd></li><li>B → <kbd>°′″</kbd></li><li>C → <kbd>hyp</kbd></li><li>D → <kbd>sin</kbd></li><li>E → <kbd>cos</kbd></li><li>F → <kbd>tan</kbd></li><li>X → <kbd>)</kbd></li><li>Y → <kbd>F↔D</kbd></li><li>M → <kbd>M+</kbd></li></ul>
+<p><b>数字のメモリ</b>（点 G〜P）</p><ul style="list-style:none;padding:0;margin:8px 0 16px;display:flex;flex-wrap:wrap;gap:6px 14px"><li>G → <kbd>1</kbd></li><li>H → <kbd>2</kbd></li><li>I → <kbd>3</kbd></li><li>J → <kbd>4</kbd></li><li>K → <kbd>5</kbd></li><li>L → <kbd>6</kbd></li><li>M → <kbd>7</kbd></li><li>N → <kbd>8</kbd></li><li>O → <kbd>9</kbd></li><li>P → <kbd>0</kbd></li></ul>
+</div>
+
+<h2 id="table"><a class="totop" href="#top">もくじ ↑</a>操作表の読み方と注意点</h2>
+<div class="box point"><b>操作表の見方</b>
+<ul>
+<li>式を打つと画面の上段に式が入り、<kbd>=</kbd> を押すと下段右寄せで答えが出ます（複素数は X と Y の 2 行表示）。</li>
+<li>式のいちばん最後の <kbd>)</kbd> や変数の前の <kbd>×</kbd> は省略できます（表では構造が分かりやすいよう記載しています）。</li>
+<li>長い計算では電卓の内部桁数の違いにより、表示の末尾 1〜2 桁が表とずれることがあります。小数第 4 位付近まで合っていれば正しく打てており、最終的な答え（小数第 2 位）は変わりません。</li>
+</ul></div>
+
+<div class="box ng"><b>打ち間違えたときの直し方と F-570X の注意点</b>
+<ul>
+<li><b>直前の式を直す</b>：<kbd>=</kbd> を押す前でも後でも、<kbd>◀</kbd> <kbd>▶</kbd> でカーソルを動かして修正し、もう一度 <kbd>=</kbd> を押せば最初から打ち直す必要はありません。</li>
+<li class="b570"><b>前の計算をさかのぼる</b>：F-570X は複素数モードでも <kbd>▲</kbd> <kbd>▼</kbd> で計算履歴を呼び出せます。</li>
+<li class="b570"><b>数字メモリの <kbd>Alpha</kbd> 押し忘れに注意</b>：メモリ 5（<u>5</u>）のつもりで <kbd>Alpha</kbd> を押し忘れてただの 5 を打っても、電卓はエラーを出さず数値の 5 として計算してしまいます。画面の数字に<b>下線が付いているか</b>必ず確認してください。</li>
+<li class="b570"><b>画面を消すときは <kbd>CA</kbd> を使う</b>：<kbd>ON</kbd> や電源オフでは計算履歴が消えます（メモリ内容は残ります）。</li>
+<li class="b570"><b>複素数モードでは √ の中が負でもエラーにならない</b>：距離や面積を出しているのに答えに <i>i</i> が付いたら、入力ミスや引き算の順番違いの合図です。</li>
+<li class="b570"><b>優先順位</b>：<code>∠</code> や省略した <code>×</code> は <code>÷</code> より先に計算されます。<code>10÷sin(30)∠45</code> のような式では、長さの側をかっこで囲んで <code>(10÷sin(30))∠45</code> と打ちます。</li>
+</ul></div>
+
 <p>準備ができたら、<a href="nyumon.html">座標計算 入門</a>へ進んでください。</p>
 <div class="kfoot"><a href="index.html">‹ 座標計算のはじめに</a><a href="nyumon.html">入門 ›</a></div></main><script>(function(){var r=document.documentElement;function set(c){r.setAttribute('data-calc',c);document.querySelectorAll('.calcbar button').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-c')===c?'true':'false')});try{localStorage.setItem('keisan-calc',c)}catch(e){}}
-var c='789';try{c=localStorage.getItem('keisan-calc')||'789'}catch(e){}set(c);document.querySelectorAll('.calcbar button').forEach(function(b){b.addEventListener('click',function(){set(b.getAttribute('data-c'))})})})();</script>  <script src="../site-nav.js" defer></script>
+var c='570';try{c=localStorage.getItem('keisan-calc')||'570'}catch(e){}set(c);document.querySelectorAll('.calcbar button').forEach(function(b){b.addEventListener('click',function(){set(b.getAttribute('data-c'))})})})();</script>  <script src="../site-nav.js" defer></script>
 </body></html>
