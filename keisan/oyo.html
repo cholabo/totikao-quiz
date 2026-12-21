@@ -54,7 +54,7 @@ ol.q>li{margin:10px 0}
 /* スマホ幅（12/9 管理人「改行がひどい。字が少し小さくなってもよいのでスマホで読める構成に」）: 字と余白を詰め、電卓の表は キー → 画面・意味 の順に縦へ並べる */
 @media (max-width:560px){body{font-size:15px;line-height:1.75}main{padding:16px 10px 80px}h1{font-size:23px}h2{font-size:20px;margin-top:44px}h3{font-size:17px}
 .box{padding:10px 10px;border-left-width:4px;margin:14px 0}details{padding:6px 8px}.stage{padding-left:8px !important;border-left-width:3px !important}.steps>li{padding-left:1.9em}
-kbd{font-size:12px;padding:0 3px;min-width:1.5em;margin:1px 0}table{font-size:14px}th,td{padding:3px 6px}code{font-size:13.5px}.f{font-size:17px}.chk,.keys td.note,.fx{font-size:13.5px}
+kbd{font-size:12px;padding:0 3px;min-width:1.5em;margin:1px 0}table{font-size:14px}th,td{padding:3px 6px}code{font-size:13.5px}.f{font-size:17px}.keys td.note,.fx{font-size:13.5px}
 .keys tr{display:flex;flex-wrap:wrap;align-items:baseline;padding:3px 0}.keys td{padding:1px 4px}.keys td:first-child,.keys td.note{flex:0 0 100%}.keys td.scr{flex:0 1 auto;font-size:13.5px;max-width:100%}.keys td.scr+td{flex:1 1 9em;color:var(--sub);font-size:13px}}
 .yomi{font-size:11px;color:var(--sub);font-weight:normal;font-style:normal;margin:0 1px}
 .fname{display:inline-block;font:bold 13px/1.4 sans-serif;color:var(--accent);border:1px solid var(--accent);border-radius:4px;padding:0 6px;margin-bottom:4px}
@@ -65,9 +65,6 @@ kbd{font-size:12px;padding:0 3px;min-width:1.5em;margin:1px 0}table{font-size:14
 .fc{font-weight:normal;font-size:13px;color:var(--sub)}
 .fx{margin:4px 0;font-size:15px}
 .fu{font-size:13px;color:var(--sub)}
-.miss{margin:14px 0 20px}
-.miss>b{display:block;margin-bottom:2px;color:var(--accent2)}
-.chk{font-size:15px;margin-top:4px}
 ruby{position:relative;display:inline}
 ruby rt{position:absolute;left:50%;transform:translateX(-50%);top:-0.85em;display:block;white-space:nowrap;font-size:10px;line-height:1;color:var(--sub);font-weight:normal;font-style:normal;letter-spacing:0;font-family:sans-serif}
 svg text{font:13px sans-serif;fill:var(--ink)}
@@ -172,7 +169,6 @@ h2 .totop{float:right;font-size:13px;font-weight:normal;text-decoration:none;col
 <p><b>答え</b>　P（30.00, 52.00）</p>
 <p><b>検算</b>　A と B の X 座標がともに 30.00 なので P の X 座標も 30.00 になり、Y 座標の差が AP : PB ＝ 12 : 20 ＝ 90 : 150 に内分されている。</p></div>
 
-<p class="chk"><b>合わないときに見る順番</b>：① <i>t</i> の分子が出発点 A 側の比 <i>m</i>（または S₁）、分母が全体の和 <i>m</i> ＋ <i>n</i>（または S₁ ＋ S₂）になっているか → ② B − A を（ ）で囲んだか → ③ 出発点（＋ の前）が A か</p>
 <div class="box point"><b>練習</b><a href="drill.html#point_by_ratio">ドリル「比で内分する」</a>で、数字のちがう問題を解きます。式の形はこの節の例題と同じです。</div><h2 id="setback"><a class="totop" href="#top">もくじ ↑</a>2 後退線パターン（セットバック）</h2><div class="box point"><b>このパターンで使う公式</b><a href="nyumon.html#s3-2">移動の公式</a>・<a href="nyumon.html#s4-5">交点の公式</a>（どれも入門の公式です）<br>流れ：後退量（引き算）→ 後退線の上の点 M（移動）→ 両側の筆界との交点 P・Q（交点 2 回）</div>
 <h3>これは何？</h3>
 <p>幅の狭い道路に面した土地では、<b>道路の中心線から決まった距離だけ下がった線</b>までを道路にする、という扱いがあります。多いのは中心線から 2 m（道路の幅を 4 m にする）ですが、幅を 6 m にする指定がある所では 3 m になります。試験では「道路中心線から 2.00 m 後退した線で分筆する」のように、<b>問題文に距離が書いてある</b>ので、その数字を使います。この下がった線が<b>後退線</b>です。</p>
@@ -230,7 +226,6 @@ h2 .totop{float:right;font-size:13px;font-weight:normal;text-decoration:none;col
 <tr class="eq"><td><kbd>=</kbd></td><td class="scr">93.09631649</td><td>Q の Y</td></tr>
 </table></div>
 <p><b>答え</b>　P （118.69, 100.20）　Q （124.66, 93.10）</p><p><b>検算</b>　P が A と D のあいだにあるか（−90° を逆にすると、土地の外に出る）</p>
-<p class="chk"><b>合わないときに見る順番</b>：① 後退量（中心線からの距離 − 幅員 ÷ 2）→ ② ＋90° と −90° の取り違え（P が土地の外に出ていないか）→ ③ 交点の公式の、メモリ X は後退線（AB の傾き）、A のところは M か</p>
 <div class="box point"><b>練習</b><a href="drill.html#setback">ドリル「道路の後退線」</a>で、数字のちがう問題を解きます。式の形はこの節の例題と同じです。</div>
 <h2 id="sumikiri"><a class="totop" href="#top">もくじ ↑</a>3 隅切りパターン</h2><div class="box point"><b>このパターンで使う公式</b><a href="nyumon.html#s2-6">方向角の公式</a>・<a href="nyumon.html#s1-5">正弦定理</a>・<a href="nyumon.html#s3-2">移動の公式</a>（O が無いときは<a href="nyumon.html#s4-5">交点の公式</a>も）（どれも入門の公式です）<br>流れ：角 θ<span class="yomi">（シータ）</span>（方向角の差）→ 剪除長（正弦定理）→ P・Q（移動）</div>
 <h3>これは何？</h3>
@@ -333,7 +328,6 @@ h2 .totop{float:right;font-size:13px;font-weight:normal;text-decoration:none;col
 <tr class="eq"><td><kbd>=</kbd></td><td class="scr">236.7071536+351.7224502<i>i</i></td><td>Q</td></tr>
 </table></div>
 <p><b>答え</b>　P （238.56, 350.97）　Q （236.71, 351.72）</p><p><b>検算</b>　Abs(P − Q) が 2.00 に戻るか（1.996）</p>
-<p class="chk"><b>合わないときに見る順番</b>：① Abs(P − Q) が隅切長に戻るか → ② 角 θ（180° を超えたまま使っていないか）→ ③ 正弦定理の sin の組み合わせ（剪除長の向かいは (180° − θ) ÷ 2、隅切長の向かいは θ）→ ④ O を丸めていないか</p>
 <div class="box point"><b>練習</b><a href="drill.html#sumikiri">ドリル「隅切り」</a>で、数字のちがう問題を解きます。式の形はこの節の例題と同じです。</div>
 <h2 id="foot"><a class="totop" href="#top">もくじ ↑</a>4 垂線パターン</h2><div class="box point"><b>このパターンで使う公式</b><a href="nyumon.html#s4-5">交点の公式</a>・<a href="nyumon.html#s2-6">距離の公式</a>（どれも入門の公式です）<br>流れ：垂線の向き（AB の方向角 ＋ 90°）→ P（交点）→ CP（距離）</div>
 <h3>これは何？</h3>
@@ -381,7 +375,6 @@ h2 .totop{float:right;font-size:13px;font-weight:normal;text-decoration:none;col
 <tr class="eq"><td><kbd>=</kbd></td><td class="scr">10.02220036</td><td>CP</td></tr>
 </table></div>
 <p><b>答え</b>　P （149.64, 158.98）　CP 10.02</p><p><b>検算</b>　Arg(C − P) と Arg(B − A) の差が 90° か</p>
-<p class="chk"><b>合わないときに見る順番</b>：① メモリ Y に「＋ 90」を入れ忘れていないか（入れ忘れると、AB と平行な線になって交点が出ない）→ ② 交点の公式の C のところが C か → ③ P を丸めてから CP を出したか</p>
 <div class="box point"><b>練習</b><a href="drill.html#foot">ドリル「垂線の足」</a>で、数字のちがう問題を解きます。式の形はこの節の例題と同じです。</div>
 <h2 id="extend"><a class="totop" href="#top">もくじ ↑</a>5 延長パターン</h2><div class="box point"><b>このパターンで使う公式</b><a href="nyumon.html#s4-5">交点の公式</a>・<a href="nyumon.html#s3-2">移動の公式</a>（どれも入門の公式です）<br>流れ：P（交点）→ C から P の向きのまま進んで Q（移動）</div>
 <h3>これは何？</h3>
@@ -424,7 +417,6 @@ h2 .totop{float:right;font-size:13px;font-weight:normal;text-decoration:none;col
 <tr class="eq"><td><kbd>=</kbd></td><td class="scr">182.2416567+121.0081446<i>i</i></td><td>Q</td></tr>
 </table></div>
 <p><b>答え</b>　P （177.44, 116.48）　Q （182.24, 121.01）</p><p><b>検算</b>　Abs(Q − C) が Abs(P − C) ＋ 6.60 になるか</p>
-<p class="chk"><b>合わないときに見る順番</b>：① Arg の引き算の順番（Q が C の側に出ていないか）→ ② P を丸めてメモリ 0（P）に入れ直したか</p>
 <div class="box point"><b>練習</b><a href="drill.html#extend">ドリル「交点から先へ延ばす」</a>で、数字のちがう問題を解きます。式の形はこの節の例題と同じです。</div>
 <h2 id="dist"><a class="totop" href="#top">もくじ ↑</a>6 復元パターン（地積測量図の距離）</h2><div class="box point"><b>このパターンで使う公式</b><a href="nyumon.html#s3-2">移動の公式</a>・<a href="nyumon.html#s2-6">距離の公式</a>（どれも入門の公式です）<br>流れ：起点と向きを読む → 起点から辺長だけ進む（移動）→ 必要なら新しい辺長（距離）</div>
 <h3>これは何？</h3>
@@ -477,11 +469,10 @@ h2 .totop{float:right;font-size:13px;font-weight:normal;text-decoration:none;col
 <tr class="eq"><td><kbd>=</kbd></td><td class="scr">15.63266132</td><td></td></tr>
 </table></div>
 <p><b>答え</b>　P （79.56, 93.47）　Q （80.57, 109.07）　PQ 15.63</p><p><b>検算</b>　地積測量図に PQ の辺長が書いてあれば、それと突き合わせる</p>
-<p class="chk"><b>合わないときに見る順番</b>：① 起点（どの点から測った長さか）→ ② Arg の引き算の順（起点が後ろ）→ ③ P・Q を丸めてから辺長を出したか</p>
 <div class="box point"><b>練習</b><a href="drill.html#point_by_distance">ドリル「地積測量図の距離で点を復元」</a>で、数字のちがう問題を解きます。式の形はこの節の例題と同じです。</div>
 <h2 id="area"><a class="totop" href="#top">もくじ ↑</a>7 面積の近道パターン（台形・三角形）</h2><div class="box point"><b>このパターンで使う公式</b><a href="nyumon.html#s5-1">Conjg<span class="yomi">（コンジュゲート）</span> の公式</a>（検算に）（どれも入門の公式です）<br>流れ：X（か Y）が同じ組を探す → 長さと高さを引き算で読む → 台形・三角形の面積</div>
 <h3>これは何？</h3>
-<p>面積は、入門の Conjg の公式でどんな形でも出せます。ただ、<b>辺が真東西や真南北を向いている</b>ときは、台形・三角形の公式の方が速く、打ち間違いも少なくなります。</p>
+<p>面積は、入門の Conjg の公式でどんな形でも出せます。ただ、<b>辺が真東西や真南北を向いている</b>ときは、台形・三角形の公式の方が速いです。</p>
 <h3>試験でどう出るか</h3>
 <ul>
 <li>座標の表に、<b>X が同じ点の組</b>（または Y が同じ組）がある。区画整理された土地や、真北に合わせた土地に多い。</li>
@@ -525,7 +516,6 @@ h2 .totop{float:right;font-size:13px;font-weight:normal;text-decoration:none;col
 <tr class="eq"><td><kbd>=</kbd></td><td class="scr">39.7743</td><td>面積</td></tr>
 </table></div>
 <p><b>答え</b>　面積 39.7743 ㎡</p><p><b>検算</b>　Conjg で同じ値か</p>
-<p class="chk"><b>合わないときに見る順番</b>：① 長さに使ったのが Y の差、高さが X の差か（逆にしていないか）→ ② 台形の ÷ 2 を忘れていないか</p>
 <div class="box point"><b>練習</b><a href="drill.html#area_shortcut">ドリル「台形・三角形で速く求積」</a>で、数字のちがう問題を解きます。式の形はこの節の例題と同じです。</div>
 <h2 id="split_pt"><a class="totop" href="#top">もくじ ↑</a>8 一点分割パターン（一点からの線で分ける）</h2><div class="box point"><b>このパターンで使う公式</b><a href="nyumon.html#s5-1">Conjg の公式</a>・<a href="nyumon.html#s3-2">移動の公式</a>（内分パターン）（どれも入門の公式です）<br>流れ：全体や動かない三角形の面積 → 動く三角形に要る面積 → 内分パターンで P</div>
 <h3>これは何？</h3>
@@ -599,7 +589,6 @@ h2 .totop{float:right;font-size:13px;font-weight:normal;text-decoration:none;col
 <tr class="eq"><td><kbd>=</kbd></td><td class="scr">199.6528485+209.1788035<i>i</i></td><td>P</td></tr>
 </table></div>
 <p><b>答え</b>　P （199.65, 209.18）</p><p><b>検算</b>　丸めた P でア（A・B・C・P）を出して半分 142.5769 付近か（142.608）</p>
-<p class="chk"><b>合わないときに見る順番</b>：① 要る面積（欲しい面積 − 動かない三角形）→ ② 内分の出発点と面積が合っているか（B から測るなら、× のうしろは B を含む三角形 △ABP の面積）→ ③ 丸めた P で面積を出し直して、欲しい面積の近くか</p>
 <div class="box point"><b>練習</b><a href="drill.html#split_point">ドリル「一点からの線で面積を分ける」</a>で、数字のちがう問題を解きます。式の形はこの節の例題と同じです。</div>
 <h2 id="axis"><a class="totop" href="#top">もくじ ↑</a>9 軸平行パターン（X か Y が同じ）</h2><div class="box point"><b>このパターンで使う公式</b><a href="nyumon.html#s4-5">交点の公式</a>（2 行目だけ）（どれも入門の公式です）<br>流れ：X（か Y）が同じ組に気づく → 分かっている座標はそのまま使う → 残りだけ計算</div>
 <h3>これは何？</h3>
@@ -641,7 +630,6 @@ h2 .totop{float:right;font-size:13px;font-weight:normal;text-decoration:none;col
 <tr><td colspan="3" class="note">（計算なし）</td></tr>
 </table></div>
 <p><b>答え</b>　P （289.12, 297.37）</p><p><b>検算</b>　P が B と C のあいだにあるか（Y が B と C の Y のあいだか）</p>
-<p class="chk"><b>合わないときに見る順番</b>：① 同じなのは X か Y か（取り違えていないか）→ ② 2 行目の「傾き ＋ <i>i</i>」は、真東西でない方の線か</p>
 <div class="box point"><b>練習</b><a href="drill.html#axis_parallel">ドリル「X か Y が同じ点に気づく」</a>で、数字のちがう問題を解きます。式の形はこの節の例題と同じです。</div>
 <h2 id="split_par"><a class="totop" href="#top">もくじ ↑</a>10 平行分割パターン（平行線で分ける）</h2><div class="box point"><b>このパターンで使う公式</b><a href="nyumon.html#s2-6">距離の公式</a>・<a href="nyumon.html#s3-2">移動の公式</a>（台形なら<a href="nyumon.html#s2-6">方向角の公式</a>も）（どれも入門の公式です）<br>流れ：アの形（長方形か台形か）→ 高さ h → P・Q（移動）</div>
 <h3>これは何？</h3>
@@ -724,7 +712,6 @@ h2 .totop{float:right;font-size:13px;font-weight:normal;text-decoration:none;col
 <tr class="eq"><td><kbd>=</kbd></td><td class="scr">122.2100796+95.39006612<i>i</i></td><td>Q</td></tr>
 </table></div>
 <p><b>答え</b>　P （107.94, 99.43）　Q （122.21, 95.39）</p><p><b>検算</b>　A・B・Q・P の面積を Conjg で出して 79.59 付近か（79.574）。PQ と AB が平行（Arg が同じ）か</p>
-<p class="chk"><b>合わないときに見る順番</b>：① 長方形か台形か（両側が直角か）→ ② 解の公式の ± は − の方か → ③ h を辺に沿った長さ（÷ sin）に直したか → ④ 丸めた P・Q で面積を出し直して、欲しい面積の近くか</p>
 <div class="box point"><b>練習</b><a href="drill.html#split_parallel">ドリル「平行線で指定の面積に分ける」</a>で、数字のちがう問題を解きます。式の形はこの節の例題と同じです。</div>
 <h2 id="triangle"><a class="totop" href="#top">もくじ ↑</a>11 三角形パターン</h2><div class="box point"><b>このパターンで使う公式</b><a href="nyumon.html#s1-5">正弦定理</a>・<a href="nyumon.html#s3-2">移動の公式</a>（二等辺なら三平方）（どれも入門の公式です）<br>流れ：分かっている辺と角を図に書く → 足りない辺（三平方か正弦定理）→ P（移動）</div>
 <h3>これは何？</h3>
@@ -776,7 +763,6 @@ h2 .totop{float:right;font-size:13px;font-weight:normal;text-decoration:none;col
 <tr class="eq"><td><kbd>=</kbd></td><td class="scr">108.3701713+120.1373088<i>i</i></td><td>P</td></tr>
 </table></div>
 <p><b>答え</b>　P （108.37, 120.14）</p><p><b>検算</b>　Abs(P − B) を出して、正弦定理の BP ＝ AB × sin∠A ÷ sin∠P と同じか</p>
-<p class="chk"><b>合わないときに見る順番</b>：① 正弦定理の sin の組み合わせ（辺とその向かいの角）→ ② ∠A を足すか引くか（P が右か左か）→ ③ Abs(P − B) も問題文の条件に合うか</p>
 <div class="box point"><b>練習</b><a href="drill.html#triangle">ドリル「三角形（三平方・正弦定理）」</a>で、数字のちがう問題を解きます。式の形はこの節の例題と同じです。</div>
 <h2 id="transform"><a class="totop" href="#top">もくじ ↑</a>12 座標変換パターン</h2><div class="box point"><b>このパターンで使う公式</b><a href="nyumon.html#s2-6">距離の公式</a>・<a href="nyumon.html#s2-6">方向角の公式</a>・<a href="nyumon.html#s3-2">移動の公式</a>（どれも入門の公式です）<br>流れ：向きが同じか確かめる → 同じなら平行移動、ちがえば角のずれを移す</div>
 <h3>これは何？</h3>
@@ -833,7 +819,6 @@ h2 .totop{float:right;font-size:13px;font-weight:normal;text-decoration:none;col
 <tr class="eq"><td><kbd>=</kbd></td><td class="scr">488.4191416+500.7148935<i>i</i></td><td>P</td></tr>
 </table></div>
 <p><b>答え</b>　P （488.42, 500.71）</p><p><b>検算</b>　同じやり方で P′ の代わりに B′ を入れると、B に戻るか</p>
-<p class="chk"><b>合わないときに見る順番</b>：① 向きが同じか（Arg を両方出して比べたか）→ ② θ の引き算の順（P′ の向き − B′ の向き）→ ③ 同じやり方で B′ を入れると B に戻るか</p>
 <div class="box point"><b>練習</b><a href="drill.html#transform">ドリル「任意座標から公共座標へ」</a>で、数字のちがう問題を解きます。式の形はこの節の例題と同じです。</div>
 <h2 id="trav"><a class="totop" href="#top">もくじ ↑</a>13 トラバースパターン</h2><div class="box point"><b>このパターンで使う公式</b><a href="nyumon.html#s3-3">放射の公式</a>（何回も）（どれも入門の公式です）<br>流れ：放射でつないで 403 を計算 → 正しい 403 とのずれ（補正量）→ 補正量を配る</div>
 <h3>これは何？</h3>
@@ -877,7 +862,7 @@ h2 .totop{float:right;font-size:13px;font-weight:normal;text-decoration:none;col
 <tr><td><span class="c570"><span class="kg"><kbd>Alpha</kbd><kbd>A</kbd></span></span><span class="c789"><span class="kg"><kbd>RCL</kbd><kbd>A</kbd></span></span> <kbd>+</kbd> <span class="c570"><span class="kg"><kbd>Alpha</kbd><kbd>D</kbd></span></span><span class="c789"><span class="kg"><kbd>RCL</kbd><kbd>D</kbd></span></span> <kbd>×</kbd> 1 <kbd>÷</kbd> 2</td><td class="scr">A+D×1÷2</td><td>式を確認</td></tr>
 <tr class="eq"><td><kbd>=</kbd></td><td class="scr">93.37873249+118.8451626<i>i</i></td><td>T1</td></tr>
 </table></div>
-<p><b>答え</b>　T1 （93.38, 118.85）</p><p><b>検算</b>　補正量は数 cm 程度か（大きすぎたら、観測角の足し方や後視点の取り違えを疑う）</p>
+<p><b>答え</b>　T1 （93.38, 118.85）</p><p><b>検算</b>　補正量は数 cm 程度か</p>
 <div class="box ex"><b>例題 2　コンパス法</b>402 → T1 → T2 → 403 の結合トラバース。402 から 401 への方向角は 157°16′38″。403 のずれ（閉合差）を<b>コンパス法</b>で配り、T1・T2 の座標を求めよ。
 <table><tr><th>点</th><th>X 座標</th><th>Y 座標</th></tr><tr><td>402</td><td>101.42</td><td>101.02</td></tr><tr><td>403</td><td>70.52</td><td>146.31</td></tr></table>
 <div class="fig"><svg viewBox="-4 8 308 210" width="308"><line class="ln" x1="36.0" y1="36.0" x2="136.1" y2="69.7"/><line class="ln" x1="136.1" y1="69.7" x2="182.6" y2="157.0"/><line class="ln" x1="182.6" y1="157.0" x2="264.0" y2="191.6"/><line class="dh" x1="36.0" y1="36.0" x2="55.3" y2="82.1"/><polygon class="hdh" points="55.3,82.1 47.3,74.6 55.6,71.2"/><circle class="dot" cx="36.0" cy="36.0" r="4"/><circle class="dot2" cx="136.1" cy="69.7" r="4"/><circle class="dot2" cx="182.6" cy="157.0" r="4"/><circle class="dot" cx="264.0" cy="191.6" r="4"/><text x="15.7" y="29.5" text-anchor="middle">402</text><text class="unk" x="133.3" y="58.1" text-anchor="middle">T1</text><text class="unk" x="185.4" y="178.6" text-anchor="middle">T2</text><text x="284.3" y="208.1" text-anchor="middle">403</text><text x="60.7" y="100.0" text-anchor="middle">401 の向き</text></svg><div class="cap">赤い点が求める点</div></div>
@@ -911,7 +896,6 @@ h2 .totop{float:right;font-size:13px;font-weight:normal;text-decoration:none;col
 <tr class="eq"><td><kbd>=</kbd></td><td class="scr">77.38950116+130.1449156<i>i</i></td><td>T2</td></tr>
 </table></div>
 <p><b>答え</b>　T1 （94.72, 120.91）　T2 （77.39, 130.14）</p><p><b>検算</b>　均等法とくらべて、遠くの点ほど補正が大きくなっているか</p>
-<p class="chk"><b>合わないときに見る順番</b>：① 補正量が数 cm 程度か（大きすぎたら、後視点の取り違えや観測角の足し方）→ ② 補正量の引き算の順（正しい − 計算）→ ③ 途中の点を丸めていないか</p>
 <div class="box point"><b>練習</b><a href="drill.html#traverse_equal">ドリル「結合トラバース（均等法）」</a>と<a href="drill.html#traverse_compass">「（コンパス法）」</a>で、数字のちがう問題を解きます。式の形はこの節の例題と同じです。</div>
 <h2 id="patterns"><a class="totop" href="#top">もくじ ↑</a>パターン一覧</h2><p>公式は入門の<a href="nyumon.html#c6">公式一覧</a>のものだけです。パターンは、その公式を使う順番です。</p><table><tr><th>パターン</th><th>流れ</th><th>使う公式</th><th>練習</th></tr><tr><td><a href="#ratio">内分</a></td><td>比・面積比から媒介変数 t を出す → P ＝ A ＋ t(B − A)</td><td>移動</td><td><a href="drill.html#point_by_ratio">ドリル</a></td></tr><tr><td><a href="#setback">後退線</a></td><td>後退量 → 後退線の上の点 M → 交点 2 回</td><td>移動・交点</td><td><a href="drill.html#setback">ドリル</a></td></tr><tr><td><a href="#sumikiri">隅切り</a></td><td>角 θ → 剪除長（正弦定理）→ P・Q</td><td>方向角・正弦定理・移動（交点）</td><td><a href="drill.html#sumikiri">ドリル</a></td></tr><tr><td><a href="#foot">垂線</a></td><td>向きは AB ＋ 90° → 交点 → 距離</td><td>交点・距離</td><td><a href="drill.html#foot">ドリル</a></td></tr><tr><td><a href="#extend">延長</a></td><td>交点 → 同じ向きに進む</td><td>交点・移動</td><td><a href="drill.html#extend">ドリル</a></td></tr><tr><td><a href="#dist">復元</a></td><td>起点と向き → 辺長だけ進む → 新しい辺長</td><td>移動・距離</td><td><a href="drill.html#point_by_distance">ドリル</a></td></tr><tr><td><a href="#area">面積の近道</a></td><td>X が同じ組 → 長さは Y の差、高さは X の差 → 台形・三角形</td><td>Conjg（検算）</td><td><a href="drill.html#area_shortcut">ドリル</a></td></tr><tr><td><a href="#split_pt">一点分割</a></td><td>動かない三角形を引く → 動く三角形に要る面積 → 内分</td><td>Conjg・移動</td><td><a href="drill.html#split_point">ドリル</a></td></tr><tr><td><a href="#axis">軸平行</a></td><td>X（か Y）が同じ組 → 分かっている座標はそのまま → 残りだけ計算</td><td>交点（2 行目）</td><td><a href="drill.html#axis_parallel">ドリル</a></td></tr><tr><td><a href="#split_par">平行分割</a></td><td>長方形なら h ＝ 面積 ÷ AB、台形なら二次方程式 → P・Q</td><td>距離・移動・方向角</td><td><a href="drill.html#split_parallel">ドリル</a></td></tr><tr><td><a href="#triangle">三角形</a></td><td>二等辺なら三平方、2 角なら正弦定理 → P</td><td>正弦定理・移動</td><td><a href="drill.html#triangle">ドリル</a></td></tr><tr><td><a href="#transform">座標変換</a></td><td>向きが同じなら平行移動、ちがえば角のずれを移す</td><td>距離・方向角・移動</td><td><a href="drill.html#transform">ドリル</a></td></tr><tr><td><a href="#trav">トラバース</a></td><td>放射でつなぐ → 補正量 → 均等法かコンパス法で配る</td><td>放射</td><td><a href="drill.html#traverse_equal">ドリル</a></td></tr></table><div class="kfoot"><a href="nyumon.html">‹ 入門</a><a href="drill.html">ドリル ›</a></div></main><script>(function(){var r=document.documentElement;function set(c){r.setAttribute('data-calc',c);document.querySelectorAll('.calcbar button').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-c')===c?'true':'false')});try{localStorage.setItem('keisan-calc',c)}catch(e){}}
 var c='570';try{c=localStorage.getItem('keisan-calc')||'570'}catch(e){}set(c);document.querySelectorAll('.calcbar button').forEach(function(b){b.addEventListener('click',function(){set(b.getAttribute('data-c'))})})})();</script><script>(function(){var seen={},list=Array.prototype.filter.call(document.querySelectorAll('details'),function(d){var s=d.querySelector('summary');return s&&/^答え/.test(s.textContent.trim())});document.addEventListener('toggle',function(e){var d=e.target;if(d.tagName!=='DETAILS'||!d.open)return;try{var i=list.indexOf(d);if(i<0||seen[i])return;seen[i]=1;if(typeof window.gtag==='function')window.gtag('event','keisan_answer_open',{page:'oyo',question_no:i+1})}catch(x){}},true)})();</script>  <script src="../site-nav.js" defer></script>
