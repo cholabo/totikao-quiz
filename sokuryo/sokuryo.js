@@ -22,7 +22,7 @@ const SK_MODE_KEY = "sk.quizMode";         // "year" | "chapter" 最後に使っ
 const SK_YEAR_START_KEY = "sk.yearModeStartLabel";
 const SK_YEAR_RESUME_KEY = "sk.yearModeResumeLabel";
 const SK_YEAR_PASS_KEY = "sk.yearModePassCount";
-const SK_QUESTIONS_URL = "questions.json?v=20261120a";
+const SK_QUESTIONS_URL = "questions.json?v=20261222a";
 
 const CHAPTER_ORDER = ["測量に関する法規", "多角測量", "GNSS測量", "水準測量", "地形測量",
   "写真測量", "三次元点群測量", "地図編集", "応用測量"];
@@ -254,7 +254,7 @@ if (document.getElementById("quiz-container")) {
   function loadExplanations(year) {
     if (!year) return Promise.resolve(null);
     if (!explanationCache.has(year)) {
-      explanationCache.set(year, fetch(`data/exp-${year}.json?v=20261120a`)
+      explanationCache.set(year, fetch(`data/exp-${year}.json?v=20261222a`)
         .then(res => (res.ok ? res.json() : null))
         .catch(() => null)
         .then(map => { if (!map) explanationCache.delete(year); return map; }));
