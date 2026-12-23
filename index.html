@@ -58,6 +58,7 @@
         <span class="dash-cap">/ <span id="dash-total">2,188</span> 完了</span>
       </div>
       <p class="dash-sub" id="dash-sub">進捗を読み込み中...</p>
+      <button type="button" id="utsusu-btn" hidden style="font:inherit;font-size:.86rem;color:inherit;background:none;border:0;padding:8px 0 0;text-decoration:underline;text-underline-offset:4px;cursor:pointer">この記録をアプリに移す ›</button>
     </div>
 
     <!-- 2026-10-22: 「過去問を解く」で開く形を試したが、タップが増えるので元の並びに戻した（管理人）。
@@ -147,7 +148,7 @@
     <section id="updates" class="updates" aria-label="更新情報">
       <h2 class="updates-heading">更新</h2>
       <ul class="updates-list">
-        <li><time datetime="2026-12-23">12/23</time>記述の模範解答 44 問と、択一の解説 88 肢ほか・過去問ノートを点検して修正</li>
+        <li><time datetime="2026-12-23">12/23</time>記述の模範解答 44 問、択一の解説 88 肢ほかを点検して修正、プライバシーに追記</li>
         <li><time datetime="2026-12-22">12/22</time>択一の解説 236 肢ほか、イージーモード・過去問ノート・測量士補の解説も点検して修正</li>
         <li><time datetime="2026-12-21">12/21</time>座標計算から「合わないときに見る順番」を外しました（PDF は 385 ページ）</li>
         <li><time datetime="2026-12-17">12/17</time>座標計算の印刷用 PDF（117 問）を公開、電卓ページにキーのシールの例、プライバシーに追記</li>
@@ -227,6 +228,19 @@
       const draw = () => { a.textContent = S.signedIn() ? "同期 ✓" : "ログイン"; a.title = S.signedIn() ? "ログイン中。ほかの端末と同期しています" : "ログインすると端末をまたいで続きから解けます"; };
       a.hidden = false; draw();
       window.addEventListener("cholabo-sync", draw);
+    })();
+    // 択一の記録をアプリに移す番号（2026-12-23）。窓の中身は utsusu.js（押したときに読む）。
+    // false のあいだは入口を出さない。true にするのは、サーバー（/hikitsugi）と、番号を入れられる版のアプリが出てから。手元（localhost）と ?utsusu=1（公開前の確かめ・ストアの審査用）では出る
+    const UTSUSU_ON = false;
+    (function () {
+      const b = document.getElementById("utsusu-btn");
+      if (!UTSUSU_ON && location.hostname !== "localhost" && !new URLSearchParams(location.search).has("utsusu")) return;
+      if (!Object.values(loadLearningState()).some(s => s && s.lastResult)) return;   // まだ解いていない人には出さない
+      b.hidden = false;
+      b.addEventListener("click", () => {
+        if (window.Utsusu) return window.Utsusu.open();
+        const s = document.createElement("script"); s.src = "utsusu.js?v=1.0"; s.onload = () => window.Utsusu.open(); s.onerror = () => { s.remove(); alert("読み込めませんでした。通信を確かめてください。"); }; document.head.append(s);
+      });
     })();
     let restartLabel = "";
     let resumeAction = null;
