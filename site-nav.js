@@ -41,7 +41,7 @@
     { href: "kyokasho/",       key: "kyokasho/",       name: "教科書（仮）",        sub: "民法 総則" },
     { href: "note/map.html",   key: "note/map.html",   name: "出題マップ・ノート",  sub: "問われ方×登記の種類" },
     { href: "shiryo.html",     key: "shiryo.html",     name: "条文・通達・判例",    sub: "解説の根拠の原文" },
-    { href: "douga/",          key: "douga/",          name: "聞き流し動画",        sub: "YouTube 全23回" },
+    { href: "douga/",          key: "douga/",          name: "動画",                sub: "座標計算・聞き流し" },
     { href: "blog/deru-jun/",  key: "blog/deru-jun/",  name: "出る順",              sub: "頻出結論ランキング" },
     { href: "sokuryo/",        key: "sokuryo/",        name: "測量士補",            sub: "一問一答・計算165問" }
   ];
