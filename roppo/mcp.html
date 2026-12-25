@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-C34PHRSJN4"></script>
+  <script>
+    window["ga-disable-G-C34PHRSJN4"] = location.hostname !== "cholabo.jp"; // 手元で開いたときは送らない
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag("js", new Date());
+    gtag("config", "G-C34PHRSJN4", { page_title: "自分の AI に調査士六法をつなぐ｜ちょらぼ", page_location: location.origin + location.pathname + location.search });
+  </script>
+  <title>自分の AI に調査士六法をつなぐ｜ちょらぼ</title>
+  <meta name="description" content="Claude などの AI に調査士六法をつなぐ方法。条文・先例・通達・択一の過去問を、AI が番号つきで調べて答えます。無料・ログイン不要。">
+  <link rel="canonical" href="https://cholabo.jp/roppo/mcp.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ちょらぼ">
+  <meta property="og:title" content="自分の AI に調査士六法をつなぐ｜ちょらぼ">
+  <meta property="og:description" content="Claude などの AI に調査士六法をつなぐ方法。条文・先例・通達・択一の過去問を、AI が番号つきで調べて答えます。無料・ログイン不要。">
+  <meta property="og:url" content="https://cholabo.jp/roppo/mcp.html">
+  <meta property="og:image" content="https://cholabo.jp/ogimage.png">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://cholabo.jp/ogimage.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='4' width='56' height='56' rx='12' fill='%23ffffff' stroke='%23ce4a2f' stroke-width='5'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-size='34' font-family='serif' font-weight='bold' fill='%23ce4a2f'%3E%E6%B3%95%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./style.css?v=d455860109">
+  <style>
+    .guide { max-width: 760px; margin: 0 auto; padding: 18px 14px 40px; }
+    .guide h1 { margin: 4px 0 10px; font-size: 1.4rem; line-height: 1.45; }
+    .guide h2 { margin: 30px 0 10px; font-size: 1.1rem; line-height: 1.5; }
+    .guide h3 { margin: 18px 0 6px; font-size: 1rem; }
+    .guide p { margin: 0 0 10px; }
+    .guide ul, .guide ol { margin: 0 0 10px; padding-left: 1.4em; }
+    .guide li { margin: 0 0 7px; }
+    .guide a { text-decoration: underline; text-underline-offset: 3px; }
+    .url-box { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 8px 0 6px; padding: 10px 12px; border: 1px solid var(--line-strong); border-radius: var(--radius-sm); background: var(--surface); }
+    .url-box code { flex: 1 1 260px; min-width: 0; overflow-wrap: anywhere; font-family: var(--font-mono); font-size: 0.86rem; }
+    .guide .examples { list-style: none; padding: 0; }
+    .guide .examples li { display: flex; align-items: center; gap: 10px; margin: 0; padding: 8px 0; border-bottom: 1px solid var(--line); }
+    .examples span { flex: 1; min-width: 0; }
+    .copy { flex: none; min-height: 40px; padding: 0 12px; border: 1px solid var(--line-strong); border-radius: var(--radius-sm); background: var(--surface); color: var(--ink); font-size: 0.84rem; cursor: pointer; }
+    .copy:hover { background: var(--soft); }
+  </style>
+</head>
+<body class="at-home">
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="./index.html" class="brand" aria-label="調査士六法へ">
+        <span class="brand-mark" aria-hidden="true">法</span>
+        <span class="site-title">調査士六法<span class="beta-badge">試作版</span></span>
+      </a>
+    </div>
+  </header>
+
+  <main class="guide">
+    <h1>自分の AI に調査士六法をつなぐ</h1>
+    <p>ふだん使っている AI に調査士六法をつなぐと、質問したときに、AI が条文・先例・過去問を探して、番号つきで答えます。無料で、ちょらぼへの登録やログインは要りません。</p>
+
+    <h2 id="claude">Claude につなぐ</h2>
+    <p>はじめに 1 回だけ、Chrome などのブラウザで行います。Claude のアプリの「設定」には、追加のボタンが見当たりません（2026年12月、パソコンのアプリ）。ブラウザで足すと、同じアカウントのアプリでも使えます。無料のプランでも、この方法でつなげるものを 1 つまで足せます。</p>
+    <ol>
+      <li>下の URL をコピーします。
+        <div class="url-box"><code id="mcpUrl">https://cholabo-roppo-mcp.cholabo.workers.dev/mcp</code><button type="button" class="copy" data-copy="mcpUrl">コピー</button></div>
+      </li>
+      <li><a href="https://claude.ai/customize/connectors" target="_blank" rel="noopener noreferrer">Claude のコネクタの画面</a>を開き、「追加」から「カスタムコネクタを追加」を選びます。</li>
+      <li>コピーした URL を貼って進みます。名前は「調査士六法」など、分かるものにします。サインインの方法を聞かれたら、「サインインなし」を選びます。</li>
+      <li>「追加」を押すと、つながります。</li>
+      <li>新しいチャットを開き、入力欄の「＋」から、調査士六法がオンになっているのを確かめて質問します。</li>
+    </ol>
+    <p class="muted small">会社や学校の Claude（Team・Enterprise）では、管理者の方が足す決まりになっています。画面の言葉は変わることがあります。</p>
+
+    <h2 id="chatgpt">ChatGPT につなぐ</h2>
+    <p>ブラウザ版の ChatGPT の「プラグイン」の画面で、「＋」から同じ URL を足せます。認証は「なし」を選びます。ただし、URL で足せるのは一部の契約だけです。OpenAI の案内では、Business・Enterprise・Edu が対象です（2026年12月）。</p>
+
+    <h2 id="rei">質問の例</h2>
+    <ul class="examples">
+      <li><span>墓地と境内地は、地目をどう分ける？先例も教えて</span><button type="button" class="copy">コピー</button></li>
+      <li><span>R5-8-ウ が◯になる理由を、根拠の原文つきで説明して</span><button type="button" class="copy">コピー</button></li>
+      <li><span>床面積の過去問を 5 問、1 問ずつ出して。答えたら正誤と根拠を教えて</span><button type="button" class="copy">コピー</button></li>
+      <li><span>附属建物だけを取り壊したとき、建物図面の添付は省略できる？根拠の先例も教えて</span><button type="button" class="copy">コピー</button></li>
+      <li><span>昭和52年12月7日民三第5941号の先例は、今も同じ扱い？</span><button type="button" class="copy">コピー</button></li>
+      <li><span>分筆の登記の申請情報と添付情報を、不動産登記令の別表から出して</span><button type="button" class="copy">コピー</button></li>
+    </ul>
+    <p>六法を見ずに答えたようなら、「調査士六法で調べて」と付け足してください。</p>
+
+    <h2 id="nakami">入っているもの</h2>
+    <ul>
+      <li>不動産登記法・不動産登記令・不動産登記規則・土地家屋調査士法・民法など、法令 32 本と、不動産登記事務取扱手続準則</li>
+      <li>通達・先例・登記記録例・判例。先例には、今の法令や後の先例と違う所があれば「今の扱い」の注を付けています</li>
+      <li>土地家屋調査士試験の択一の過去問（平成 17 年度〜令和 8 年度）。問題文・正誤・根拠の番号までです。解説は、AI が示すリンクから過去問のページで読めます</li>
+    </ul>
+
+    <h2 id="chuui">使うときに</h2>
+    <ul>
+      <li>六法から取るのは、条文・先例・過去問です。説明の文は、お使いの AI が書きます。AI は間違えることがあるので、大事な所は、答えに出てくる番号を<a href="./index.html">調査士六法</a>で開いて、原文を確かめてください。</li>
+      <li>AI が「見つからない」と答えたものは、この六法に入っていないだけのことがあります。</li>
+      <li>個別の案件の判断は、登記所や土地家屋調査士に確認してください。</li>
+      <li>試作版です。中身や URL を変えることや、止めることがあります。</li>
+    </ul>
+
+    <h2 id="privacy">情報の扱い</h2>
+    <ul>
+      <li>六法に届くのは、お使いの AI が探すために送ってくる言葉や番号です。返事を作るためだけに使い、保存しません。チャットの全体は届きません。</li>
+      <li>残す記録は、どの機能が使われたか・つないだ AI の種類・うまく返せたか・かかった時間だけです。使われた数を知るためのもので、3 か月ほどで消えます。だれが使ったかは分かりません。</li>
+      <li>短い時間に大量に呼ばれるのを防ぐため、接続元の IP アドレスを回数の確認にだけ使います。保存はしません。</li>
+      <li>サーバーは Cloudflare を使っています。預かった情報を売ったり、ほかの目的に使ったりすることはありません。</li>
+      <li>チャットの内容の扱いは、お使いの AI の会社の決まりによります。</li>
+    </ul>
+    <p>サイト全体のことは<a href="../privacy.html">アクセス解析とプライバシーについて</a>にあります。</p>
+
+    <h2 id="renraku">誤りを見つけたら</h2>
+    <p>条文・先例・過去問の誤りや、つながらないときは、X の <a href="https://x.com/ryota_totikao" target="_blank" rel="noopener noreferrer">@ryota_totikao</a> へお知らせください。</p>
+  </main>
+
+  <footer class="site-footer">
+    <a href="./index.html">調査士六法</a>　/　<a href="../index.html">ちょらぼのトップ</a>　/　<a href="../about.html">このサイトについて・免責事項</a>
+  </footer>
+
+  <script>
+    document.addEventListener("click", async (e) => {
+      const b = e.target.closest(".copy");
+      if (!b) return;
+      const src = b.dataset.copy ? document.getElementById(b.dataset.copy) : b.previousElementSibling;
+      try {
+        await navigator.clipboard.writeText(src.textContent.trim());
+        b.textContent = "コピーしました";
+      } catch {
+        getSelection().selectAllChildren(src);
+        b.textContent = "選びました";
+      }
+      setTimeout(() => { b.textContent = "コピー"; }, 1800);
+    });
+  </script>
+  <script src="../site-nav.js" defer></script>
+</body>
+</html>
