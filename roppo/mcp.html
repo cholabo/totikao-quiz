@@ -90,6 +90,7 @@
       <li>通達・先例・登記記録例・判例。先例には、今の法令や後の先例と違う所があれば「今の扱い」の注を付けています</li>
       <li>土地家屋調査士試験の択一の過去問（平成 17 年度〜令和 8 年度）。問題文・正誤・根拠の番号までです。解説は、AI が示すリンクから過去問のページで読めます</li>
     </ul>
+    <p class="muted small">法令は e-Gov 法令検索のデータ、過去問は法務省が公表している試験問題を加工したものです。くわしくは<a href="../about.html">このサイトについて</a>にあります。</p>
 
     <h2 id="chuui">使うときに</h2>
     <ul>
@@ -106,11 +107,28 @@
       <li>短い時間に大量に呼ばれるのを防ぐため、接続元の IP アドレスを回数の確認にだけ使います。保存はしません。</li>
       <li>サーバーは Cloudflare を使っています。預かった情報を売ったり、ほかの目的に使ったりすることはありません。</li>
       <li>チャットの内容の扱いは、お使いの AI の会社の決まりによります。</li>
+      <li>情報の扱いについての問い合わせも、下の「うまくいかないとき・誤りを見つけたら」の連絡先へどうぞ。</li>
     </ul>
     <p>サイト全体のことは<a href="../privacy.html">アクセス解析とプライバシーについて</a>にあります。</p>
 
-    <h2 id="renraku">誤りを見つけたら</h2>
+    <h2 id="renraku">うまくいかないとき・誤りを見つけたら</h2>
+    <ul>
+      <li>つながらないときは、URL の最後が <code>/mcp</code> になっているか、サインインの方法が「なし」になっているかを確かめてください。</li>
+      <li>「見つからない」と返るときは、「合筆 制限」のように短い言葉に分けて聞き直してみてください。</li>
+      <li>「アクセスが集中しています」と返るときは、1 分ほど待ってからもう一度お試しください。</li>
+    </ul>
     <p>条文・先例・過去問の誤りや、つながらないときは、X の <a href="https://x.com/ryota_totikao" target="_blank" rel="noopener noreferrer">@ryota_totikao</a> へお知らせください。</p>
+
+    <section lang="en">
+      <h2 id="english">In English</h2>
+      <p>This is a free, read-only MCP server for people studying for or working in Japan's land and house investigator (土地家屋調査士) profession. It searches Japanese real-estate registration law, official circulars and past exam questions, and returns the original text with its reference number. The content is in Japanese. No account or sign-in is needed.</p>
+      <ul>
+        <li>Setup: add <code>https://cholabo-roppo-mcp.cholabo.workers.dev/mcp</code> as a custom connector and choose “No sign-in”.</li>
+        <li>It provides reference text for study and research. It does not give legal advice on individual cases.</li>
+        <li>Search terms are used only to build the response and are not stored. We keep only which tool was used, the type of AI client, whether the call succeeded and how long it took, for about three months. The server runs on Cloudflare.</li>
+        <li>Contact: <a href="https://x.com/ryota_totikao" target="_blank" rel="noopener noreferrer">@ryota_totikao</a> on X.</li>
+      </ul>
+    </section>
   </main>
 
   <footer class="site-footer">
