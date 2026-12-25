@@ -20,6 +20,7 @@
     if (p.startsWith("/kyokasho/")) return "kyokasho/";
     if (p.startsWith("/note/")) return "note/map.html";
     if (p.startsWith("/jobun/") || p.startsWith("/hanrei/") || p === "/shiryo.html" || p === "/sources.html") return "shiryo.html";
+    if (p.startsWith("/roppo/")) return "roppo/";
     if (p.startsWith("/douga/")) return "douga/";
     if (p.startsWith("/blog/")) return "blog/deru-jun/";
     if (p.startsWith("/sokuryo/")) return "sokuryo/";
@@ -40,6 +41,7 @@
     { href: "keisan/",         key: "keisan/",         name: "座標計算",            sub: "記述・電卓入門〜ドリル" },
     { href: "kyokasho/",       key: "kyokasho/",       name: "教科書（仮）",        sub: "民法 総則" },
     { href: "note/map.html",   key: "note/map.html",   name: "出題マップ・ノート",  sub: "問われ方×登記の種類" },
+    { href: "roppo/",          key: "roppo/",          name: "調査士六法",          sub: "条文・先例をまとめて検索" },
     { href: "shiryo.html",     key: "shiryo.html",     name: "条文・通達・判例",    sub: "解説の根拠の原文" },
     { href: "douga/",          key: "douga/",          name: "動画",                sub: "座標計算・聞き流し" },
     { href: "blog/deru-jun/",  key: "blog/deru-jun/",  name: "出る順",              sub: "頻出結論ランキング" },

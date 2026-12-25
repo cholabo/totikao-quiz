@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ja" data-edition="site">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-C34PHRSJN4"></script>
+  <script>
+    window["ga-disable-G-C34PHRSJN4"] = location.hostname !== "cholabo.jp"; // 手元で開いたときは送らない
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag("js", new Date());
+    gtag("config", "G-C34PHRSJN4", { page_title: "調査士六法｜ちょらぼ", page_location: location.origin + location.pathname + location.search });
+  </script>
+  <title>調査士六法｜ちょらぼ</title>
+  <meta name="description" content="土地家屋調査士の実務と受験のための Web 六法。不動産登記法・規則・準則・通達・先例・記録例・判例をまとめて検索し、関係する条文どうしをたどれます。">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://cholabo.jp/roppo/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ちょらぼ">
+  <meta property="og:title" content="調査士六法｜ちょらぼ">
+  <meta property="og:description" content="土地家屋調査士の実務と受験のための Web 六法。不動産登記法・規則・準則・通達・先例・記録例・判例をまとめて検索し、関係する条文どうしをたどれます。">
+  <meta property="og:url" content="https://cholabo.jp/roppo/">
+  <meta property="og:image" content="https://cholabo.jp/ogimage.png">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://cholabo.jp/ogimage.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='4' width='56' height='56' rx='12' fill='%23ffffff' stroke='%23ce4a2f' stroke-width='5'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-size='34' font-family='serif' font-weight='bold' fill='%23ce4a2f'%3E%E6%B3%95%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./style.css?v=e027320415">
+</head>
+<body class="at-home">
+  <header class="site-header">
+    <div class="header-inner">
+      <button type="button" id="backBtn" class="head-btn back-btn" aria-label="戻る">←</button>
+      <a href="#" id="brandHomeLink" class="brand" aria-label="調査士六法の最初の画面へ">
+        <span class="brand-mark" aria-hidden="true">法</span>
+        <h1 class="site-title">調査士六法<span class="beta-badge">試作版</span></h1>
+      </a>
+      <form id="searchForm" class="search-bar" role="search">
+        <label for="searchInput" class="sr-only">法令・通達・先例・記録例・判例をまとめて検索</label>
+        <input type="search" id="searchInput" class="search-input" placeholder="例：不登法39、合筆できない" autocomplete="off" enterkeyhint="search">
+        <button type="button" id="searchClearBtn" class="clear-btn hidden" aria-label="検索の言葉を消す">×</button>
+      </form>
+      <button type="button" id="menuBtn" class="head-btn menu-btn" aria-label="メニュー" aria-expanded="false" aria-controls="headerNav">☰</button>
+      <nav id="headerNav" class="header-nav" aria-label="メニュー">
+        <button type="button" class="nav-btn header-view-btn" data-view="tables">早見表</button>
+        <button type="button" class="nav-btn header-view-btn" data-view="mcp">収録データ</button>
+        <button type="button" class="nav-btn" id="themeToggleBtn">明るさを切り替える</button>
+      </nav>
+    </div>
+  </header>
+
+  <div id="loadingBanner" class="wait" role="status" aria-live="polite"><span class="spinner" aria-hidden="true"></span>読み込んでいます…</div>
+  <div id="errorBanner" class="error-banner hidden" role="alert"></div>
+
+  <main class="app-main">
+    <section id="panel-search" class="tab-panel active" aria-label="一覧と本文">
+      <div id="searchTwoPane" class="two-pane">
+        <div id="leftPane" class="pane-list" aria-live="polite"></div>
+        <div class="pane-detail"><article id="searchDetail" class="detail-card"></article></div>
+      </div>
+    </section>
+
+    <section id="panel-tables" class="tab-panel" aria-label="早見表">
+      <h2 class="view-title">早見表</h2>
+      <div class="chips-row subtabs" role="group" aria-label="早見表の種類">
+        <button type="button" class="chip subtab-btn" data-subtab="chimoku">地目</button>
+        <button type="button" class="chip subtab-btn" data-subtab="building">建物</button>
+        <button type="button" class="chip subtab-btn" data-subtab="tolerance">誤差の限度・図面</button>
+        <button type="button" class="chip subtab-btn" data-subtab="attachments">添付情報</button>
+        <button type="button" class="chip subtab-btn" data-subtab="converter">換算</button>
+      </div>
+      <div id="subtabContent"></div>
+    </section>
+
+    <section id="panel-mcp" class="tab-panel" aria-label="収録データ">
+      <h2 class="view-title">収録データ</h2>
+      <div id="mcpContent"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    法令は e-Gov 法令検索のデータをもとにしています。各法令の版は「収録データ」にあります。正確な内容は官報や e-Gov 法令検索で確かめてください。<br>
+    <a href="../index.html">ちょらぼのトップ</a>　/　<a href="../about.html">このサイトについて・免責事項</a>　/　<a href="../privacy.html">プライバシー</a>
+  </footer>
+  <noscript><p>この六法は JavaScript を使って表示します。</p></noscript>
+
+  <script type="module" src="./app.js?v=e027320415"></script>
+</body>
+</html>
