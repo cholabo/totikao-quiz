@@ -4,11 +4,11 @@ import {
   getArticleBundle,
   checkAttachments,
   resolveItemFromShard,
-} from './search.js?v=e027320415';
+} from './search.js?v=d455860109';
 
 // この 2 行と import の行は build/pack_site.py がサイト用に書き換える
 const DIST_BASE = './dist';
-const DATA_VERSION = 'e027320415';
+const DATA_VERSION = 'd455860109';
 const IS_SITE = document.documentElement.dataset.edition === 'site';
 const BASE_TITLE = document.title;
 const PAGE_SIZE = 30;
