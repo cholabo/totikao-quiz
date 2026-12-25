@@ -4,7 +4,7 @@
 // 記録は「どこまで読んだか」だけ（localStorage。正誤・ブックマーク・復習は付けない。管理人 11/10）。
 
 const YS_DATA = "data/yasashii/";
-const YS_V = "?v=20261222a";
+const YS_V = "?v=20261225a";
 const store = {
   get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* 保存できなくても読める */ } },
