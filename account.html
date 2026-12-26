@@ -163,7 +163,7 @@
       s.src = "https://accounts.google.com/gsi/client"; s.async = true;
       s.onload = () => {
         google.accounts.id.initialize({ client_id: S.googleClientId, callback: r => done(S.loginWithGoogle(r.credential)), ux_mode: "popup" });
-        google.accounts.id.renderButton($("g-btn"), { theme: "outline", size: "large", text: "signin_with", shape: "pill", locale: "ja", width: 280 });
+        google.accounts.id.renderButton($("g-btn"), { theme: "outline", size: "large", text: "signin_with", shape: "pill", locale: "ja", width: Math.min(280, $("g-btn").clientWidth || 280) });
       };
       s.onerror = () => { $("out-msg").textContent = "Google のログインを読み込めませんでした。通信を確かめてください。"; };
       document.head.appendChild(s);

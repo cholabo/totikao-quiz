@@ -82,13 +82,12 @@
 `;
 
   // style.css / sokuryo/style.css は body { display: flex; justify-content: center; align-items: flex-start; }（横並び）のため、
-  // body 末尾にそのまま追加すると <main> と横に並んで崩れる。横 flex のページは縦 flex＋中央揃えに切り替える。
-  const bodyStyle = window.getComputedStyle ? window.getComputedStyle(document.body) : null;
-  if (bodyStyle && (bodyStyle.display === "flex" || bodyStyle.display === "inline-flex") && bodyStyle.flexDirection.indexOf("row") === 0) {
-    document.body.style.flexDirection = "column";
-    document.body.style.alignItems = "center";
-    document.body.style.justifyContent = "flex-start";
-  }
+  // body 末尾にそのまま追加すると <main> と横に並んで崩れる。縦 flex＋中央揃えに切り替える。
+  // 今の見た目を測ってから切り替えてはいけない。iPhone の Safari では、CSS が届く前にこのスクリプトが動くことがあり、
+  // 「横並びではない」と読み違えて崩れる（2026-12-27）。flex でないページでは、この 3 つは何も起こさない。
+  document.body.style.flexDirection = "column";
+  document.body.style.alignItems = "center";
+  document.body.style.justifyContent = "flex-start";
 
   const style = document.createElement("style");
   style.textContent = css;
@@ -98,8 +97,12 @@
   aside.id = "cholabo-nav";
   aside.className = "cl-nav";
   // body に左右余白が無いページ（kyokasho 各章・keisan 等）ではフッター側に左右余白を付ける
-  const bodyPadL = bodyStyle ? parseFloat(bodyStyle.paddingLeft) || 0 : 0;
-  if (bodyPadL < 4) aside.classList.add("cl-nav-pad");
+  // CSS が後から届いたときのために、読み込みが終わったところで測り直す
+  function fitPad() {
+    aside.classList.toggle("cl-nav-pad", (parseFloat(getComputedStyle(document.body).paddingLeft) || 0) < 4);
+  }
+  fitPad();
+  if (document.readyState !== "complete") window.addEventListener("load", fitPad);
   aside.setAttribute("aria-label", "ちょらぼの無料教材");
 
   const listHtml = ITEMS.map(it => {

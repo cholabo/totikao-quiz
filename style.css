@@ -1411,6 +1411,7 @@ footer a {
 /* ===== questions.json から生成する年度別・問題別の検索用ページ ===== */
 .seo-page {
   max-width: 880px;
+  overflow-wrap: break-word; /* 長い URL や番号が狭い画面で右にはみ出さないように */
 }
 
 .breadcrumbs ol {
