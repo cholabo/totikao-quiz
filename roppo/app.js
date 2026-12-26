@@ -4,11 +4,11 @@ import {
   getArticleBundle,
   checkAttachments,
   resolveItemFromShard,
-} from './search.js?v=d455860109';
+} from './search.js?v=bfd9a54b9f';
 
 // この 2 行と import の行は build/pack_site.py がサイト用に書き換える
 const DIST_BASE = './dist';
-const DATA_VERSION = 'd455860109';
+const DATA_VERSION = 'bfd9a54b9f';
 const IS_SITE = document.documentElement.dataset.edition === 'site';
 const BASE_TITLE = document.title;
 const PAGE_SIZE = 30;
@@ -590,6 +590,10 @@ function renderHome() {
       <summary class="block-head">${CATEGORY_META.peripheral}<span class="row-meta">${others.length}本</span></summary>
       ${others.join('')}
     </details>
+    <a class="block row ai-link" href="./mcp.html">
+      <span class="row-main"><span class="row-name">自分の AI につなぐ</span><span class="row-note">Claude などの AI が、この六法の条文・先例・過去問を調べて答えます。</span></span>
+      <span class="ai-link-arrow" aria-hidden="true">→</span>
+    </a>
   `;
 }
 

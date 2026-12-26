@@ -556,6 +556,30 @@ textarea {
   border-top: none;
 }
 
+/* 最初の画面のいちばん下に置く、つなぎ方のページへの入口 */
+.ai-link {
+  padding: 16px 14px;
+  border: 1px solid var(--primary);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.ai-link .row-name {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--primary-deep);
+}
+
+.ai-link .row-note {
+  font-size: 0.88rem;
+}
+
+.ai-link-arrow {
+  flex-shrink: 0;
+  font-size: 1.2rem;
+  color: var(--primary-deep);
+}
+
 .home-intro {
   padding: 4px 4px 12px;
 }
