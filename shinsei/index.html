@@ -23,14 +23,14 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://cholabo.jp/ogimage.png">
   <link rel="icon" href="../favicon.ico" type="image/x-icon" />
-  <meta name="theme-color" content="#eff3f4" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0b1116" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#151412" media="(prefers-color-scheme: dark)">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
   <style>
-  :root { --bg: #eff3f4; --surface: #ffffff; --ink: #1e2c34; --muted: #61747f; --line: #d5e0e5; --soft: #f3f7f9; --primary: #0b6e9e; --seal: #ce4a2f; --seal-soft: #fbeae6; --focus: #f0b429;
+  :root { --bg: #ffffff; --surface: #ffffff; --ink: #1d1c19; --muted: #5f5d57; --line: #d6d3cb; --soft: #f6f4ef; --primary: #1d1c19; --seal: #c83822; --seal-soft: #fbeae6; --focus: #f0b429;
     --font-display: "Shippori Mincho", "Yu Mincho", "Hiragino Mincho ProN", serif; --font-body: "Zen Kaku Gothic New", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", Meiryo, sans-serif }
-  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #0b1116; --surface: #121b21; --ink: #c8d6dd; --muted: #7b8f9a; --line: #21303a; --soft: #16222a; --primary: #4e9ec7; --seal: #d1785a; --seal-soft: #281812; color-scheme: dark } }
-  :root[data-theme="dark"] { --bg: #0b1116; --surface: #121b21; --ink: #c8d6dd; --muted: #7b8f9a; --line: #21303a; --soft: #16222a; --primary: #4e9ec7; --seal: #d1785a; --seal-soft: #281812; color-scheme: dark }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #151412; --surface: #1e1c19; --ink: #e6e1d6; --muted: #a19c90; --line: #3a3731; --soft: #242220; --primary: #e6e1d6; --seal: #dd6a51; --seal-soft: #2c1a15; color-scheme: dark } }
+  :root[data-theme="dark"] { --bg: #151412; --surface: #1e1c19; --ink: #e6e1d6; --muted: #a19c90; --line: #3a3731; --soft: #242220; --primary: #e6e1d6; --seal: #dd6a51; --seal-soft: #2c1a15; color-scheme: dark }
   * { box-sizing: border-box }
   body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 15px; line-height: 1.6; padding: 10px max(16px, env(safe-area-inset-right, 0px)) 40px max(16px, env(safe-area-inset-left, 0px)) }
   .wrap { max-width: 860px; margin: 0 auto; display: grid; gap: 14px }
@@ -38,10 +38,10 @@
   header a { color: var(--ink); text-decoration: none; font-size: .86rem }
   h1 { font-family: var(--font-display); font-size: 1.3rem; margin: 0; letter-spacing: .04em }
   .lead { margin: 0; color: var(--muted); font-size: .86rem }
-  .pdf { display: flex; align-items: center; gap: 4px 12px; padding: 11px 14px; border: 1.5px solid var(--primary); border-radius: 10px; background: var(--surface); color: var(--ink); text-decoration: none; line-height: 1.4 }
+  .pdf { display: flex; align-items: center; gap: 4px 12px; padding: 11px 14px; border: 1.5px solid var(--primary); border-radius: 3px; background: var(--surface); color: var(--ink); text-decoration: none; line-height: 1.4 }
   .pdf b { color: var(--primary); white-space: nowrap } .pdf span { flex: 1; font-size: .82rem; color: var(--muted) } .pdf i { color: var(--primary); font-style: normal }
   .pdf:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px }
-  section { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 12px 12px 10px }
+  section { background: var(--surface); border: 1px solid var(--line); border-radius: 3px; padding: 12px 12px 10px }
   h2 { font-family: var(--font-display); font-size: 1.05rem; margin: 0 0 2px }
   h2 + p { margin: 0 0 6px; color: var(--muted); font-size: .8rem }
   h3 { font-size: .76rem; letter-spacing: .1em; color: var(--muted); margin: 10px 0 4px; font-weight: 700 }
@@ -57,6 +57,16 @@
   ul.toc a.on::after { content: "★"; color: var(--seal); flex: none }
   .howto { display: block; width: 100%; max-width: 560px; height: auto }
   .sh-list { font-size: .8rem; color: var(--muted) } .sh-list a { color: var(--muted) } .sh-list h3 { margin: 8px 0 2px } .sh-list ul { margin: 0; padding-left: 1.2em }
+  /* 構成もトップにそろえる（2026-12-28）。上の帯は site-nav.js が入れる */
+  html { --obi: 1; padding-top: 58px } @media print { html { padding-top: 0 } }
+  body { padding: 4px 20px 40px } header a[aria-label="トップへ"] { display: none } .wrap { gap: 16px }
+  h1 { font-size: 26px; letter-spacing: .02em; line-height: 1.42 } .lead { font-size: .95rem; margin-top: -8px }
+  section { background: none; border: 0; border-radius: 0; padding: 22px 0 0 }
+  h2 { font-size: 21px } h2 + p { margin-bottom: 0; padding-bottom: 10px; border-bottom: 2px solid var(--ink); font-size: .86rem }
+  h3 { font-size: .92rem; letter-spacing: .02em; color: var(--ink); margin: 20px 0 2px } h2 small, h3 small { font-family: var(--font-body); font-size: .8rem }
+  ul.toc a { font-size: .95rem; padding: 10px 0 } .pdf { padding: 14px 16px }
+  ul.toc a:hover .nm { text-decoration: underline; text-decoration-color: var(--seal); text-decoration-thickness: 2px; text-underline-offset: 5px }
+  @media (min-width: 800px) { h1 { font-size: 36px } h2 { font-size: 26px } section { padding-top: 34px } }
   [hidden] { display: none !important }
   </style>
 <script src="/sync.js?v=1.3"></script></head>

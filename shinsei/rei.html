@@ -23,29 +23,29 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://cholabo.jp/ogimage.png">
   <link rel="icon" href="../favicon.ico" type="image/x-icon" />
-  <meta name="theme-color" content="#eff3f4" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0b1116" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#151412" media="(prefers-color-scheme: dark)">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
 <style>
 /* 配置: 上に張り付く事例パネル（略図＋3 行）、その下に答案用紙。広い画面では左に事例、右に用紙。下の帯に使い方ごとの操作。 */
 :root {
-  --bg: #eff3f4; --surface: #ffffff; --ink: #1e2c34; --muted: #61747f; --line: #d5e0e5; --soft: #f3f7f9;
-  --rule: #6f838d; --primary: #0b6e9e; --on-primary: #ffffff;
+  --bg: #ffffff; --surface: #ffffff; --ink: #1d1c19; --muted: #5f5d57; --line: #d6d3cb; --soft: #f6f4ef;
+  --rule: #8a867c; --primary: #1d1c19; --on-primary: #ffffff;
   --correct: #1f7a44; --correct-soft: #e4f2e8; --wrong: #b9423c; --wrong-soft: #f8e9e7;
-  --seal: #ce4a2f; --seal-soft: #fbeae6; --focus: #f0b429; --pen: #17324a; --grid: rgba(11,110,158,.07);
+  --seal: #c83822; --seal-soft: #fbeae6; --focus: #f0b429; --pen: #17324a; --grid: rgba(29,28,25,.07);
   --font-display: "Shippori Mincho", "Yu Mincho", "Hiragino Mincho ProN", serif;
   --font-body: "Zen Kaku Gothic New", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", Meiryo, sans-serif;
 }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
-  --bg: #0b1116; --surface: #121b21; --ink: #c8d6dd; --muted: #7b8f9a; --line: #21303a; --soft: #16222a;
-  --rule: #5d737f; --primary: #4e9ec7; --on-primary: #08131a;
+  --bg: #151412; --surface: #1e1c19; --ink: #e6e1d6; --muted: #a19c90; --line: #3a3731; --soft: #242220;
+  --rule: #6f6a5f; --primary: #e6e1d6; --on-primary: #151412;
   --correct: #4e9f6e; --correct-soft: #15281d; --wrong: #c4685f; --wrong-soft: #2d1d1a;
-  --seal: #d1785a; --seal-soft: #281812; --pen: #a9cbe0; --grid: rgba(78,158,199,.07); color-scheme: dark } }
+  --seal: #dd6a51; --seal-soft: #2c1a15; --pen: #a9cbe0; --grid: rgba(230,225,214,.06); color-scheme: dark } }
 :root[data-theme="dark"] {
-  --bg: #0b1116; --surface: #121b21; --ink: #c8d6dd; --muted: #7b8f9a; --line: #21303a; --soft: #16222a;
-  --rule: #5d737f; --primary: #4e9ec7; --on-primary: #08131a;
+  --bg: #151412; --surface: #1e1c19; --ink: #e6e1d6; --muted: #a19c90; --line: #3a3731; --soft: #242220;
+  --rule: #6f6a5f; --primary: #e6e1d6; --on-primary: #151412;
   --correct: #4e9f6e; --correct-soft: #15281d; --wrong: #c4685f; --wrong-soft: #2d1d1a;
-  --seal: #d1785a; --seal-soft: #281812; --pen: #a9cbe0; --grid: rgba(78,158,199,.07); color-scheme: dark }
+  --seal: #dd6a51; --seal-soft: #2c1a15; --pen: #a9cbe0; --grid: rgba(230,225,214,.06); color-scheme: dark }
 
 * { box-sizing: border-box }
 body { background: var(--bg); color: var(--ink); font-family: var(--font-body); font-size: 15px; line-height: 1.6;
@@ -58,12 +58,12 @@ button:focus-visible, select:focus-visible, textarea:focus-visible, .cell:focus-
 
 /* 見出しの行: 型の選択と使い方 */
 header.top { display: flex; align-items: center; gap: 8px; justify-content: space-between }
-.pick { flex: 1 1 auto; min-width: 0; max-width: 320px; font: inherit; font-weight: 700; font-size: .9rem; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 0 8px; height: 36px }
+.pick { flex: 1 1 auto; min-width: 0; max-width: 320px; font: inherit; font-weight: 700; font-size: .9rem; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 3px; padding: 0 8px; height: 36px }
 .back { font-size: 24px; line-height: 1; text-decoration: none; color: var(--ink); padding: 0 2px; flex: none }
-.bm { appearance: none; flex: none; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); color: var(--muted); font-size: 1.05rem; cursor: pointer; padding: 0 }
+.bm { appearance: none; flex: none; width: 36px; height: 36px; border: 1px solid var(--line); border-radius: 3px; background: var(--surface); color: var(--muted); font-size: 1.05rem; cursor: pointer; padding: 0 }
 .bm[aria-pressed="true"] { color: var(--seal); border-color: var(--seal) }
 [hidden] { display: none !important }
-.modes { display: grid; grid-template-columns: repeat(3, auto); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--surface); flex: none }
+.modes { display: grid; grid-template-columns: repeat(3, auto); border: 1px solid var(--line); border-radius: 3px; overflow: hidden; background: var(--surface); flex: none }
 .modes button { appearance: none; border: 0; background: none; color: var(--ink); font: inherit; font-weight: 700; font-size: .86rem; padding: 0 10px; cursor: pointer; border-left: 1px solid var(--line); height: 34px }
 .modes button:first-child { border-left: 0 }
 .modes button[aria-pressed="true"] { background: var(--primary); color: var(--on-primary) }
@@ -71,8 +71,8 @@ header.top { display: flex; align-items: center; gap: 8px; justify-content: spac
 .cols { display: grid; gap: 10px; min-width: 0 }
 
 /* 事例。解くあいだ上に張り付く */
-.jirei { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 4; background: var(--surface); border: 1px solid var(--line); border-radius: 0 0 10px 10px; padding: 6px 9px 7px; display: grid; gap: 5px; min-width: 0; box-shadow: 0 8px 14px -10px rgba(10, 30, 40, .45) }
-.fig { position: relative; background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px); background-size: 14px 14px; border-radius: 5px }
+.jirei { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 4; background: var(--surface); border: 1px solid var(--line); border-radius: 0 0 3px 3px; padding: 6px 9px 7px; display: grid; gap: 5px; min-width: 0; box-shadow: 0 8px 14px -10px rgba(10, 30, 40, .45) }
+.fig { position: relative; background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px); background-size: 14px 14px; border-radius: 3px }
 .fig svg { display: block; width: 100%; height: auto; max-width: 440px; margin: 0 auto }
 .kv { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 2px 7px; margin: 0; font-size: .84rem; line-height: 1.45; font-variant-numeric: tabular-nums }
 .kv dt { color: var(--muted); font-size: .68rem; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; align-self: start; margin-top: 2px; white-space: nowrap; min-width: 2.8em; text-align: center }
@@ -83,7 +83,7 @@ header.top { display: flex; align-items: center; gap: 8px; justify-content: spac
 .jirei { max-height: 46vh; overflow-y: auto; overscroll-behavior: contain }
 .cell { scroll-margin-top: 230px }
 @media (min-width: 1000px) { .cols { grid-template-columns: minmax(300px, 400px) minmax(0, 1fr); align-items: start }
-  .cols .jirei { top: calc(env(safe-area-inset-top, 0px) + 10px); border-radius: 10px; padding: 10px 12px; gap: 8px; max-height: calc(100vh - 110px) } .cols .kv { font-size: .92rem } .cols .cell { scroll-margin-top: 20px } }
+  .cols .jirei { top: calc(env(safe-area-inset-top, 0px) + 10px); border-radius: 3px; padding: 10px 12px; gap: 8px; max-height: calc(100vh - 110px) } .cols .kv { font-size: .92rem } .cols .cell { scroll-margin-top: 20px } }
 
 /* 答案用紙 */
 .sheetbox { min-width: 0; display: grid; gap: 10px }
@@ -117,7 +117,7 @@ table.dense td .cell::after { inset: 2px !important }
 .cell .ans.blank { color: var(--muted); font-family: var(--font-body); font-size: .76rem }
 [data-mode="look"] .cell { cursor: pointer }
 [data-mode="look"] .cell:not(.open) .ans { visibility: hidden }
-[data-mode="look"] .cell:not(.open)::after { content: ""; position: absolute; inset: 4px; border-radius: 4px; background: repeating-linear-gradient(135deg, var(--seal-soft) 0 6px, transparent 6px 12px); border: 1px dashed var(--seal) }
+[data-mode="look"] .cell:not(.open)::after { content: ""; position: absolute; inset: 4px; border-radius: 3px; background: repeating-linear-gradient(135deg, var(--seal-soft) 0 6px, transparent 6px 12px); border: 1px dashed var(--seal) }
 [data-mode="look"] .cell.open .ans { color: var(--seal) }
 [data-mode="write"] .cell { min-height: 4.6em }
 [data-mode="write"] td .cell { min-height: 5.4em }
@@ -140,13 +140,13 @@ canvas.ink { position: absolute; inset: 0; width: 100%; height: 100%; touch-acti
 [data-mode="type"] .cell.ok .mark { display: block; color: var(--correct) }
 [data-mode="type"] .cell.ng .mark { display: block; color: var(--wrong) }
 
-.kimari { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px }
+.kimari { background: var(--surface); border: 1px solid var(--line); border-radius: 3px; padding: 10px 14px }
 .kimari summary { cursor: pointer; font-weight: 700; font-size: .9rem }
 .kimari ul { margin: 8px 0 2px; padding-left: 1.15em; display: grid; gap: 4px; font-size: .9rem }
 
 .rep { font-size: .86rem; padding: 0 4px }
 .rep summary { cursor: pointer; color: var(--seal); font-weight: 700 }
-.rep textarea { display: block; width: 100%; margin: 6px 0; border: 1px solid var(--line); border-radius: 8px; padding: 6px; font: inherit; background: var(--surface); color: var(--ink) }
+.rep textarea { display: block; width: 100%; margin: 6px 0; border: 1px solid var(--line); border-radius: 3px; padding: 6px; font: inherit; background: var(--surface); color: var(--ink) }
 .rep .btn { height: 34px } .rep span { margin-left: 8px; color: var(--muted) }
 
 /* 下の帯 */
@@ -155,7 +155,7 @@ canvas.ink { position: absolute; inset: 0; width: 100%; height: 100%; touch-acti
 .bar .in { max-width: 1180px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 6px; align-items: center }
 .bar .msg { color: var(--muted); font-size: .8rem; flex: 1 1 90px; min-width: 0 }
 .bar .msg b { color: var(--ink) }
-.btn { appearance: none; font: inherit; font-weight: 500; font-size: .9rem; border: 1px solid var(--line); background: var(--soft); color: var(--ink); border-radius: 8px; padding: 0 11px; cursor: pointer; height: 40px }
+.btn { appearance: none; font: inherit; font-weight: 500; font-size: .9rem; border: 1px solid var(--line); background: var(--soft); color: var(--ink); border-radius: 3px; padding: 0 11px; cursor: pointer; height: 40px }
 .btn.main { background: var(--primary); border-color: var(--primary); color: var(--on-primary); font-weight: 700 }
 .btn[aria-pressed="true"] { border-color: var(--primary); color: var(--primary); background: var(--surface); box-shadow: inset 0 0 0 1px var(--primary) }
 .btn:disabled { opacity: .4; cursor: default }

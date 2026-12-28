@@ -19,46 +19,34 @@
 <meta property="og:image" content="https://cholabo.jp/ogimage.png">
 <meta property="og:locale" content="ja_JP">
   <meta name="description" content="測量士補試験の過去問（平成23年度〜令和8年度）を1肢ずつ◯✕で解く一問一答。年度順・分野別・今日の復習。">
-  <link rel="stylesheet" href="style.css?v=1.3">
-  <meta name="theme-color" content="#eff3f4" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0f171c" media="(prefers-color-scheme: dark)">
+  <link rel="stylesheet" href="style.css?v=1.4">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#151412" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="/favicon.ico" type="image/x-icon">
 <script src="/sync.js?v=1.3"></script></head>
 <body>
-  <main class="title-page">
-    <div class="hero">
-      <div class="hero-in">
-        <a href="/" style="position:absolute;top:10px;left:12px;z-index:2;font-size:.8rem;padding:4px 10px;border:1px solid currentColor;border-radius:999px;color:inherit;text-decoration:none;opacity:.85">調査士</a>
-        <!-- ログイン（調査士のトップと同じ）。sync.js は公開時に入るので、手元では出ない -->
-        <a id="acct-link" href="/account.html" hidden style="position:absolute;top:10px;right:12px;z-index:2;font-size:.8rem;padding:4px 10px;border:1px solid currentColor;border-radius:999px;color:inherit;text-decoration:none;opacity:.85">ログイン</a>
-        <div class="hanko" aria-hidden="true">測</div>
-        <h1 class="wordmark">測量士補 一問一答<span class="sk-wordmark-sub">（過去問 H23〜R8）</span></h1>
-        <p class="subtitle">肢別◯✕ <span id="hero-total">–</span>肢｜計算問題 165問</p>
-      </div>
-    </div>
+  <main class="sk-top">
+    <h1>測量士補<br>一問一答</h1>
+    <p class="sub">過去問 平成23年〜令和8年。肢別◯✕ <span id="hero-total">–</span> 肢と、計算問題 165 問。</p>
 
+    <!-- 続きからは記録があるときだけ出る。続きから・今日の復習は調査士アプリと同じ -->
+    <div class="tz">
+      <button id="resume-btn" class="go hidden" type="button">続きから</button>
+      <button id="review-btn" class="fuku" type="button">今日の復習</button>
+    </div>
     <div class="dash">
-      <div class="dash-top">
-        <span class="dash-big" id="dash-done">–</span>
-        <span class="dash-cap">/ <span id="dash-total">–</span> 解いた</span>
-      </div>
-      <p class="dash-sub" id="dash-sub">進捗を読み込み中...</p>
+      <p><b id="dash-done">–</b> / <span id="dash-total">–</span> 解いた</p>
+      <p id="dash-sub">進捗を読み込み中...</p>
+    </div>
+    <!-- 年度順は一覧（question-list.html）で肢を選んで始める -->
+    <div id="mode-select" class="modes">
+      <button id="start-normal-btn" type="button"><b>一問一答</b><span>年度順・計算以外</span></button>
+      <a id="start-keisan-btn" href="keisan/index.html"><b>計算問題</b><span>165 問・図つき解説</span></a>
     </div>
 
-    <!-- 並びは管理人の指示（11/25）: 計算以外の一問一答（年度順）→ 計算問題 → 続きから → 今日の復習 → 分野別は折りたたみ。
-         年度順は一覧（question-list.html）で肢を選んで始める。続きから・今日の復習は調査士アプリと同じ -->
-    <div id="mode-select">
-      <button id="start-normal-btn" class="mode-btn normal-mode" type="button">計算以外の一問一答</button>
-      <a id="start-keisan-btn" class="mode-btn theme-mode" href="keisan/index.html">計算問題</a>
-      <button id="resume-btn" class="mode-btn resume-mode hidden" type="button">続きから</button>
-      <button id="review-btn" class="mode-btn review-mode" type="button">今日の復習</button>
-    </div>
-
-    <details class="sk-fold">
-      <summary>分野別（計算以外）</summary>
-      <p class="sk-section-note">分野の中は年度の古い順に出ます。</p>
-      <div id="chapter-grid" class="db-grid sk-grid"></div>
-    </details>
+    <h2>分野別（計算以外）</h2>
+    <p class="sk-section-note">分野の中は年度の古い順に出ます。</p>
+    <div id="chapter-grid" class="db-grid sk-grid"></div>
 
     <footer>
       <p class="sk-credit">
@@ -72,13 +60,6 @@
 
   <script src="sokuryo.js?v=1.5"></script>
   <script>
-    (function () {
-      const S = window.CholaboSync, a = document.getElementById("acct-link");
-      if (!S || !S.enabled || !a) return;
-      const draw = () => { a.textContent = S.signedIn() ? "同期 ✓" : "ログイン"; a.title = S.signedIn() ? "ログイン中。ほかの端末と同期しています" : "ログインすると端末をまたいで続きから解けます"; };
-      a.hidden = false; draw();
-      window.addEventListener("cholabo-sync", draw);
-    })();
     (function () {
       const n = v => v.toLocaleString("ja-JP");
 

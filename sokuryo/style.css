@@ -4,27 +4,27 @@
    紙の地に墨で書き、藍を主役に、朱は印のように少しだけ使う。
    色は必ずここの変数を通す。個別の指定に直接書くと、暗い配色のときに片方だけ残って読めなくなる。 */
 :root {
-  --bg: #eff3f4;            /* 紙 */
+  --bg: #ffffff;            /* 紙 */
   --surface: #ffffff;
-  --ink: #1e2c34;           /* 墨 */
-  --muted: #61747f;
-  --line: #d5e0e5;
-  --soft: #f3f7f9;
-  --primary: #0b6e9e;       /* 藍 */
-  --primary-deep: #08557a;
+  --ink: #1d1c19;           /* 墨 */
+  --muted: #5f5d57;
+  --line: #d6d3cb;
+  --soft: #f6f4ef;
+  --primary: #1d1c19;       /* 藍 */
+  --primary-deep: #c83822;
   --on-primary: #ffffff;
   --correct: #1f7a44;
   --correct-soft: #e4f2e8;
   --wrong: #b9423c;
   --wrong-soft: #f8e9e7;
-  --seal: #ce4a2f;          /* 朱。印のように、ここぞという場所だけ */
+  --seal: #c83822;          /* 朱。印のように、ここぞという場所だけ */
   --seal-soft: #fbeae6;
   --focus: #f0b429;
-  --shadow: 0 1px 2px rgba(20, 40, 50, 0.06), 0 8px 24px rgba(20, 40, 50, 0.07);
+  --shadow: none;
   /* モードボタンの面。明るい地では色を塗り、暗い地では沈ませて枠と文字で見せる */
-  --btn-primary-bg: #0b6e9e;   --btn-primary-fg: #ffffff;   --btn-primary-line: transparent;
-  --btn-review-bg:  #1f7a44;   --btn-review-fg:  #ffffff;   --btn-review-line:  transparent;
-  --btn-ta-bg:      #ce4a2f;   --btn-ta-fg:      #ffffff;   --btn-ta-line:      transparent;
+  --btn-primary-bg: #1d1c19;   --btn-primary-fg: #ffffff;   --btn-primary-line: #1d1c19;
+  --btn-review-bg:  #ffffff;   --btn-review-fg:  #1d1c19;   --btn-review-line:  #1d1c19;
+  --btn-ta-bg:      #ffffff;   --btn-ta-fg:      #1d1c19;   --btn-ta-line:      #1d1c19;
   --font-display: "Shippori Mincho", "Yu Mincho", "Hiragino Mincho ProN", serif;
   --font-body: "Zen Kaku Gothic New", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", Meiryo, sans-serif;
 }
@@ -33,48 +33,48 @@
    同じ値を2箇所に書いているのは、OSの設定に従う場合と、明示的に暗いほうを選んだ場合の両方に効かせるため。 */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #0b1116;
-    --surface: #121b21;
-    --ink: #c8d6dd;
-    --muted: #7b8f9a;
-    --line: #21303a;
-    --soft: #16222a;
-    --primary: #4e9ec7;
-    --primary-deep: #6bb3d6;
-    --on-primary: #08131a;
+    --bg: #151412;
+    --surface: #1e1c19;
+    --ink: #e6e1d6;
+    --muted: #a19c90;
+    --line: #3a3731;
+    --soft: #242220;
+    --primary: #e6e1d6;
+    --primary-deep: #dd6a51;
+    --on-primary: #151412;
     --correct: #4e9f6e;
     --correct-soft: #15281d;
     --wrong: #c4685f;
     --wrong-soft: #2d1d1a;
-    --seal: #c4603f;
-    --seal-soft: #281812;
-    --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 24px rgba(0, 0, 0, 0.32);
-    --btn-primary-bg: #132c39;  --btn-primary-fg: #79b9db;  --btn-primary-line: #24506a;
-    --btn-review-bg:  #142a1e;  --btn-review-fg:  #6fb98c;  --btn-review-line:  #23543a;
-    --btn-ta-bg:      #2a1912;  --btn-ta-fg:      #d1785a;  --btn-ta-line:      #5a3122;
+    --seal: #dd6a51;
+    --seal-soft: #2c1a15;
+    --shadow: none;
+    --btn-primary-bg: #e6e1d6;  --btn-primary-fg: #151412;  --btn-primary-line: #e6e1d6;
+    --btn-review-bg:  #1e1c19;  --btn-review-fg:  #e6e1d6;  --btn-review-line:  #e6e1d6;
+    --btn-ta-bg:      #1e1c19;  --btn-ta-fg:      #e6e1d6;  --btn-ta-line:      #e6e1d6;
   }
 }
 
 :root[data-theme="dark"] {
-  --bg: #0b1116;
-  --surface: #121b21;
-  --ink: #c8d6dd;
-  --muted: #7b8f9a;
-  --line: #21303a;
-  --soft: #16222a;
-  --primary: #4e9ec7;
-  --primary-deep: #6bb3d6;
-  --on-primary: #08131a;
+  --bg: #151412;
+  --surface: #1e1c19;
+  --ink: #e6e1d6;
+  --muted: #a19c90;
+  --line: #3a3731;
+  --soft: #242220;
+  --primary: #e6e1d6;
+  --primary-deep: #dd6a51;
+  --on-primary: #151412;
   --correct: #4e9f6e;
   --correct-soft: #15281d;
   --wrong: #c4685f;
   --wrong-soft: #2d1d1a;
-  --seal: #c4603f;
-  --seal-soft: #281812;
-  --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 24px rgba(0, 0, 0, 0.32);
-  --btn-primary-bg: #132c39;  --btn-primary-fg: #79b9db;  --btn-primary-line: #24506a;
-  --btn-review-bg:  #142a1e;  --btn-review-fg:  #6fb98c;  --btn-review-line:  #23543a;
-  --btn-ta-bg:      #2a1912;  --btn-ta-fg:      #d1785a;  --btn-ta-line:      #5a3122;
+  --seal: #dd6a51;
+  --seal-soft: #2c1a15;
+  --shadow: none;
+  --btn-primary-bg: #e6e1d6;  --btn-primary-fg: #151412;  --btn-primary-line: #e6e1d6;
+  --btn-review-bg:  #1e1c19;  --btn-review-fg:  #e6e1d6;  --btn-review-line:  #e6e1d6;
+  --btn-ta-bg:      #1e1c19;  --btn-ta-fg:      #e6e1d6;  --btn-ta-line:      #e6e1d6;
 }
 
 body {
@@ -96,7 +96,7 @@ main {
   background: var(--surface);
   margin-top: 20px;
   padding: 30px 25px 40px;
-  border-radius: 18px;
+  border-radius: 3px;
   border: 1px solid var(--line);
   box-shadow: var(--shadow);
   width: 100%;
@@ -143,7 +143,7 @@ main {
   height: 52px;
   margin: 0 auto 14px;
   border: 2.5px solid var(--seal);
-  border-radius: 9px;
+  border-radius: 3px;
   color: var(--seal);
   display: grid;
   place-items: center;
@@ -176,7 +176,7 @@ main {
 .dash {
   background: var(--soft);
   border: 1px solid var(--line);
-  border-radius: 12px;
+  border-radius: 3px;
   padding: 14px 16px 12px;
   margin: 0 0 24px;
   text-align: left;
@@ -224,7 +224,7 @@ main {
   font-weight: 700;
   padding: 17px 0;
   border: 1.5px solid transparent;
-  border-radius: 12px;
+  border-radius: 3px;
   cursor: pointer;
   width: 100%;
   color: var(--on-primary);
@@ -327,7 +327,7 @@ main {
   min-width: 0;
   background: var(--surface);
   border: 1.5px solid var(--line);
-  border-radius: 12px;
+  border-radius: 3px;
   color: var(--primary);
   text-decoration: none;
   text-align: left;
@@ -346,7 +346,7 @@ main {
   display: grid;
   place-items: center;
   border: 2px solid var(--seal);
-  border-radius: 6px;
+  border-radius: 3px;
   color: var(--seal);
   font-family: var(--font-display);
   font-size: 15px;
@@ -375,7 +375,7 @@ main {
 .progress-panel {
   background: var(--soft);
   border: 1px solid var(--line);
-  border-radius: 10px;
+  border-radius: 3px;
   color: var(--muted);
   font-size: 0.9em;
   line-height: 1.7;
@@ -393,7 +393,7 @@ main {
   margin-bottom: 25px;
   padding: 10px;
   background: var(--seal-soft);
-  border-radius: 10px;
+  border-radius: 3px;
   border: 1px solid var(--seal);
   font-variant-numeric: tabular-nums;
 }
@@ -422,7 +422,7 @@ main {
 .q-card {
   background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: 14px;
+  border-radius: 3px;
   box-shadow: var(--shadow);
   padding: 22px 20px;
 }
@@ -466,7 +466,7 @@ main {
   top: calc(100% + 2px);
   z-index: 5;
   padding: 6px 12px;
-  border-radius: 8px;
+  border-radius: 3px;
   background: var(--ink);
   color: var(--surface);
   font-size: 0.78em;
@@ -517,7 +517,7 @@ main {
   height: auto;
   background: #fff;
   padding: 10px;
-  border-radius: 8px;
+  border-radius: 3px;
   border: 1px solid var(--line);
 }
 .q-figure figcaption {
@@ -566,7 +566,7 @@ main {
   display: block;
   padding: 10px 12px;
   border: 1px solid var(--line);
-  border-radius: 8px;
+  border-radius: 3px;
   text-decoration: none;
   color: var(--ink);
   font-size: 0.92em;
@@ -608,7 +608,7 @@ main {
   color: var(--muted);
   background: var(--soft);
   border: 1px solid var(--line);
-  border-radius: 8px;
+  border-radius: 3px;
   padding: 7px 10px;
   margin: 12px 0 0;
   text-align: left;
@@ -636,7 +636,7 @@ main {
   font-weight: 600;
   padding: 13px 0;
   border: 1.5px solid var(--line);
-  border-radius: 12px;
+  border-radius: 3px;
   background: var(--soft);
   color: var(--ink);
   cursor: pointer;
@@ -681,7 +681,7 @@ main {
   font-size: 0.95em;
   padding: 14px;
   border: 1.5px solid transparent;
-  border-radius: 12px;
+  border-radius: 3px;
   font-weight: 700;
   cursor: pointer;
   transition: transform 0.08s ease;
@@ -712,7 +712,7 @@ main {
   font-size: 0.95em;
   padding: 14px;
   border: 1.5px solid var(--btn-primary-line);
-  border-radius: 12px;
+  border-radius: 3px;
   font-weight: 700;
   cursor: pointer;
   background: var(--btn-primary-bg);
@@ -739,7 +739,7 @@ main {
   margin: 0 0 10px;
   padding: 11px;
   border: 1px solid var(--line);
-  border-radius: 10px;
+  border-radius: 3px;
   background: var(--soft);
   color: var(--muted);
   font: inherit;
@@ -757,7 +757,7 @@ main {
   font-size: 0.92em;
   padding: 13px;
   border: 1px solid var(--line);
-  border-radius: 12px;
+  border-radius: 3px;
   background: var(--surface);
   color: var(--muted);
   font-weight: 700;
@@ -793,7 +793,7 @@ main {
 /* 分野別の進み具合。出題を絞るためのものではなく、進みを眺めるためのもの */
 .topic-panel {
   border: 1px solid var(--line);
-  border-radius: 12px;
+  border-radius: 3px;
   padding: 14px 16px 12px;
   margin-bottom: 20px;
 }
@@ -832,7 +832,7 @@ main {
 .topic-bar {
   display: flex;
   height: 8px;
-  border-radius: 4px;
+  border-radius: 3px;
   background: var(--soft);
   border: 1px solid var(--line);
   overflow: hidden;
@@ -921,7 +921,7 @@ main {
 
 .question-group {
   border: 1px solid var(--line);
-  border-radius: 10px;
+  border-radius: 3px;
   padding: 10px;
 }
 
@@ -941,7 +941,7 @@ main {
 .question-link {
   align-items: center;
   border: 1px solid var(--line);
-  border-radius: 8px;
+  border-radius: 3px;
   cursor: pointer;
   display: inline-flex;
   font-family: inherit;
@@ -1060,7 +1060,7 @@ main {
 .feedback-form {
   background: var(--soft);
   border: 1px solid var(--line);
-  border-radius: 10px;
+  border-radius: 3px;
   padding: 12px;
   text-align: left;
 }
@@ -1076,7 +1076,7 @@ main {
 .feedback-form textarea {
   background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: 8px;
+  border-radius: 3px;
   box-sizing: border-box;
   color: var(--ink);
   font: inherit;
@@ -1107,7 +1107,7 @@ main {
   font-weight: 700;
   padding: 13px;
   border: 1.5px solid transparent;
-  border-radius: 12px;
+  border-radius: 3px;
   background: var(--primary);
   color: var(--on-primary);
   cursor: pointer;
@@ -1143,7 +1143,7 @@ main {
 .quiz-page #final-result-area {
   background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: 14px;
+  border-radius: 3px;
   box-shadow: var(--shadow);
   padding: 24px 20px 28px;
 }
@@ -1213,7 +1213,7 @@ main {
 .ta-wrong-card {
   background: var(--soft);
   border: 1px solid var(--line);
-  border-radius: 12px;
+  border-radius: 3px;
   padding: 14px;
 }
 
@@ -1266,7 +1266,7 @@ main {
 .ta-wrong-answers div {
   background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: 8px;
+  border-radius: 3px;
   padding: 9px 10px;
 }
 
@@ -1287,7 +1287,7 @@ main {
 .ta-all-correct {
   background: var(--correct-soft);
   border: 1px solid var(--correct);
-  border-radius: 10px;
+  border-radius: 3px;
   color: var(--correct);
   margin: 0;
   padding: 14px;
@@ -1341,7 +1341,7 @@ main {
   font-size: 1em;
   padding: 14px;
   border: 1.5px solid transparent;
-  border-radius: 12px;
+  border-radius: 3px;
   color: var(--on-primary);
   font-weight: 700;
   cursor: pointer;
@@ -1508,7 +1508,7 @@ footer a {
 .seo-question-list a {
   background: var(--soft);
   border: 1px solid var(--line);
-  border-radius: 10px;
+  border-radius: 3px;
   display: flex;
   gap: 8px;
   padding: 14px 16px;
@@ -1552,7 +1552,7 @@ footer a {
 .seo-context {
   background: var(--soft);
   border-left: 3px solid var(--primary);
-  border-radius: 8px;
+  border-radius: 3px;
   margin-bottom: 24px;
   padding: 14px 18px;
 }
@@ -1563,7 +1563,7 @@ footer a {
 
 .seo-choice-card {
   border: 1px solid var(--line);
-  border-radius: 12px;
+  border-radius: 3px;
   margin-bottom: 16px;
   padding: 18px;
 }
@@ -1587,7 +1587,7 @@ footer a {
 
 .seo-answer {
   background: var(--correct-soft);
-  border-radius: 7px;
+  border-radius: 3px;
   display: inline-block;
   margin-bottom: 4px;
   padding: 7px 12px;
@@ -1625,7 +1625,7 @@ footer a {
 .seo-exp-norule,
 .seo-exp-doctrine {
   border: 1.5px dashed var(--line);
-  border-radius: 10px;
+  border-radius: 3px;
   color: var(--muted);
   font-size: 0.9em;
   line-height: 1.85;
@@ -1636,7 +1636,7 @@ footer a {
 .seo-exp-norule::before {
   content: "規定なし";
   border: 1px solid var(--seal);
-  border-radius: 5px;
+  border-radius: 3px;
   color: var(--seal);
   display: inline-block;
   font-size: 0.74em;
@@ -1650,7 +1650,7 @@ footer a {
 .seo-exp-doctrine::before {
   content: "条文なし";
   border: 1px solid var(--muted);
-  border-radius: 5px;
+  border-radius: 3px;
   color: var(--muted);
   display: inline-block;
   font-size: 0.74em;
@@ -1663,7 +1663,7 @@ footer a {
 
 .seo-exp-sup {
   background: var(--seal-soft);
-  border-radius: 8px;
+  border-radius: 3px;
   color: var(--seal);
   font-size: 0.86em;
   line-height: 1.8;
@@ -1697,7 +1697,7 @@ footer a {
 .seo-ref {
   background: var(--soft);
   border: 1px solid var(--line);
-  border-radius: 8px;
+  border-radius: 3px;
   font-size: 0.82em;
   padding: 4px 11px;
   text-decoration: none;
@@ -1722,7 +1722,7 @@ footer a {
   color: var(--ink);
   background: var(--soft);
   border: 1px solid var(--line);
-  border-radius: 10px;
+  border-radius: 3px;
   padding: 12px 14px;
   margin: 0;
   line-height: 1.8;
@@ -1754,7 +1754,7 @@ footer a {
   color: var(--seal);
   background: var(--seal-soft);
   border: 1px solid var(--seal);
-  border-radius: 10px;
+  border-radius: 3px;
   padding: 10px 12px;
 }
 
@@ -1779,7 +1779,7 @@ footer a {
   color: var(--ink);
   background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: 10px;
+  border-radius: 3px;
   overflow-wrap: anywhere;
 }
 
@@ -1790,14 +1790,14 @@ footer a {
   color: var(--muted);
   background: var(--soft);
   border: 1px solid var(--line);
-  border-radius: 8px;
+  border-radius: 3px;
   padding: 8px 11px;
   margin: 10px 0 0;
 }
 
 .seo-topic-chip {
   border: 1px solid var(--line);
-  border-radius: 6px;
+  border-radius: 3px;
   color: var(--muted);
   font-size: 0.72em;
   letter-spacing: 0.08em;
@@ -1821,7 +1821,7 @@ footer a {
 
 .seo-primary-link,
 .seo-secondary-link {
-  border-radius: 10px;
+  border-radius: 3px;
   display: inline-block;
   font-weight: 700;
   padding: 12px 16px;
@@ -1863,7 +1863,7 @@ footer a {
 
 @media (max-width: 560px) {
   .seo-page {
-    border-radius: 12px;
+    border-radius: 3px;
     margin-top: 0;
     padding: 22px 16px 32px;
   }
@@ -1923,7 +1923,7 @@ footer a {
 .hub-jump a {
   background: var(--soft);
   border: 1px solid var(--line);
-  border-radius: 10px;
+  border-radius: 3px;
   box-sizing: border-box;
   display: block;
   height: 100%;
@@ -1995,7 +1995,7 @@ footer a {
 .hub-links a {
   background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: 8px;
+  border-radius: 3px;
   font-size: 0.9em;
   padding: 6px 10px;
   text-decoration: none;
@@ -2052,7 +2052,7 @@ footer a {
   text-align: left;
   background: var(--soft);
   border: 1px solid var(--line);
-  border-radius: 14px;
+  border-radius: 3px;
   padding: 18px 16px;
   margin: 4px 0 22px;
 }
@@ -2119,7 +2119,7 @@ footer a {
 figure.law {
   margin: 0;
   border: 1px solid var(--line);
-  border-radius: 10px;
+  border-radius: 3px;
   background: var(--surface);
   overflow: hidden;
 }
@@ -2154,7 +2154,7 @@ figure.law figcaption::before {
   height: 1.25rem;
   display: grid;
   place-items: center;
-  border-radius: 5px;
+  border-radius: 3px;
   flex: none;
 }
 
@@ -2177,7 +2177,7 @@ figure.law.case figcaption a:hover { opacity: 0.8; }
   font-size: 0.62em;
   letter-spacing: 0.08em;
   border: 1px solid var(--line);
-  border-radius: 5px;
+  border-radius: 3px;
   padding: 1px 6px;
   font-family: var(--font-body);
   font-weight: 400;
@@ -2223,7 +2223,7 @@ figure.law ul.law-branch {
 .exp-norule {
   margin: 12px 0 0;
   border: 1.5px dashed var(--line);
-  border-radius: 10px;
+  border-radius: 3px;
   padding: 10px 12px;
 }
 
@@ -2243,7 +2243,7 @@ figure.law ul.law-branch {
   letter-spacing: 0.08em;
   color: var(--seal);
   border: 1px solid var(--seal);
-  border-radius: 5px;
+  border-radius: 3px;
   padding: 1px 6px;
   vertical-align: 0.1em;
 }
@@ -2252,7 +2252,7 @@ figure.law ul.law-branch {
 .exp-doctrine {
   margin: 12px 0 0;
   border: 1.5px dashed var(--line);
-  border-radius: 10px;
+  border-radius: 3px;
   padding: 10px 12px;
   font-size: 0.86em;
   line-height: 1.85;
@@ -2268,7 +2268,7 @@ figure.law ul.law-branch {
   letter-spacing: 0.08em;
   color: var(--muted);
   border: 1px solid var(--muted);
-  border-radius: 5px;
+  border-radius: 3px;
   padding: 1px 6px;
   vertical-align: 0.1em;
 }
@@ -2287,7 +2287,7 @@ figure.law ul.law-branch {
   margin: 14px 0 0;
   padding: 10px 12px;
   background: var(--seal-soft);
-  border-radius: 8px;
+  border-radius: 3px;
   font-size: 0.82em;
   line-height: 1.75;
   color: var(--seal);
@@ -2341,7 +2341,7 @@ figure.law ul.law-branch {
   gap: 7px;
   border: 1px solid var(--line);
   background: var(--surface);
-  border-radius: 8px;
+  border-radius: 3px;
   padding: 5px 11px;
   font-size: 0.8em;
   line-height: 1.6;
@@ -2406,7 +2406,7 @@ figure.law ul.law-branch {
   padding: 11px 13px;
   background: var(--soft);
   border: 1px solid var(--line);
-  border-radius: 10px;
+  border-radius: 3px;
   font-size: 0.78em;
   line-height: 1.85;
   color: var(--muted);
@@ -2429,7 +2429,7 @@ figure.law ul.law-branch {
   font: inherit;
   padding: 12px 14px;
   border: 1.5px solid var(--line);
-  border-radius: 10px;
+  border-radius: 3px;
   background: var(--surface);
   color: var(--ink);
 }
@@ -2453,7 +2453,7 @@ figure.law ul.law-branch {
   width: auto;
   margin: 0;
   border: 1px solid var(--line);
-  border-radius: 20px;
+  border-radius: 3px;
   background: var(--surface);
   color: var(--muted);
   cursor: pointer;
@@ -2485,7 +2485,7 @@ figure.law ul.law-branch {
 .src-card {
   background: var(--soft);
   border: 1px solid var(--line);
-  border-radius: 14px;
+  border-radius: 3px;
   padding: 16px 16px 14px;
 }
 
@@ -2517,7 +2517,7 @@ figure.law ul.law-branch {
   letter-spacing: 0.04em;
   color: var(--muted);
   border: 1px solid var(--line);
-  border-radius: 4px;
+  border-radius: 3px;
   padding: 1px 5px;
 }
 
@@ -2577,7 +2577,7 @@ figure.law ul.law-branch {
 .src-row.is-hit,
 .src-row:target {
   background: var(--seal-soft);
-  border-radius: 8px;
+  border-radius: 3px;
   margin-left: -8px;
   margin-right: -8px;
   padding: 6px 8px;
@@ -2602,7 +2602,7 @@ figure.law ul.law-branch {
   gap: 9px;
   background: var(--soft);
   border: 1px solid var(--line);
-  border-radius: 10px;
+  border-radius: 3px;
   padding: 9px 12px;
 }
 
@@ -2645,7 +2645,7 @@ figure.law ul.law-branch {
   font-size: 0.72em;
   color: var(--muted);
   border: 1px solid var(--line);
-  border-radius: 4px;
+  border-radius: 3px;
   padding: 1px 5px;
   white-space: nowrap;
 }
@@ -2720,7 +2720,7 @@ figure.law ul.law-branch {
   padding: 11px 13px;
   background: var(--soft);
   border: 1px solid var(--line);
-  border-radius: 10px;
+  border-radius: 3px;
   line-height: 1.85;
 }
 .src-about strong { color: var(--ink); }
@@ -2748,7 +2748,7 @@ figure.law ul.law-branch {
 }
 .src-acc {
   border: 1px solid var(--line);
-  border-radius: 12px;
+  border-radius: 3px;
   background: var(--surface);
   overflow: hidden;
 }
@@ -2819,7 +2819,7 @@ a.exp-sib-l { text-decoration: underline; text-underline-offset: 2px; }
 .exp-sib-l { color: var(--muted, #667); font-size: 0.88em; white-space: nowrap; }
 .exp-link-list li { margin: 4px 0; line-height: 1.7; }
 .exp-link-s { display: block; font-weight: 600; }
-.exp-link-k { display: inline-block; font-size: 0.78em; font-weight: 600; color: var(--muted, #667); border: 1px solid var(--line); border-radius: 4px; padding: 0 5px; margin-right: 6px; vertical-align: 1px; }
+.exp-link-k { display: inline-block; font-size: 0.78em; font-weight: 600; color: var(--muted, #667); border: 1px solid var(--line); border-radius: 3px; padding: 0 5px; margin-right: 6px; vertical-align: 1px; }
 .exp-link-n { display: block; color: var(--muted, #667); font-size: 0.92em; }
 
 /* 解説を開いたときに、問題文のうち条文とずれている語だけ色を変える */
@@ -2835,15 +2835,15 @@ a.exp-sib-l { text-decoration: underline; text-underline-offset: 2px; }
 .qa-dock { position: fixed; left: 0; right: 0; bottom: 0; z-index: 30; background: var(--surface); border-top: 1px solid var(--line); box-shadow: 0 -4px 14px rgba(0,0,0,.08); padding: 6px 10px calc(8px + env(safe-area-inset-bottom)); text-align: left; }
 body.qa-open { padding-bottom: 92px; }
 .qa-dock .qa-form { display: flex; gap: 8px; align-items: flex-end; max-width: 720px; margin: 0 auto; }
-.qa-dock textarea { flex: 1; min-width: 0; background: var(--soft); border: 1px solid var(--line); border-radius: 12px; box-sizing: border-box; color: var(--ink); font: inherit; font-size: 16px; line-height: 1.5; padding: 9px 12px; resize: none; max-height: 7em; }
-.qa-dock .qa-form button { width: auto; min-height: 42px; margin: 0; padding: 6px 16px; font-size: 0.95em; border-radius: 12px; flex: 0 0 auto; }
+.qa-dock textarea { flex: 1; min-width: 0; background: var(--soft); border: 1px solid var(--line); border-radius: 3px; box-sizing: border-box; color: var(--ink); font: inherit; font-size: 16px; line-height: 1.5; padding: 9px 12px; resize: none; max-height: 7em; }
+.qa-dock .qa-form button { width: auto; min-height: 42px; margin: 0; padding: 6px 16px; font-size: 0.95em; border-radius: 3px; flex: 0 0 auto; }
 .qa-hints { display: flex; flex-wrap: wrap; gap: 6px; max-width: 720px; margin: 6px auto 0; }
 .qa-hint { width: auto; min-height: 0; margin: 0; padding: 3px 10px; font-size: 0.78em; line-height: 1.5; color: var(--muted); background: transparent; border: 1px solid var(--line, #ccc); border-radius: 999px; cursor: pointer; }
 .qa-hint:hover { color: var(--fg, inherit); }
 .qa-meta { margin: 3px 0 0; font-size: 0.74em; color: var(--muted); min-height: 1em; max-width: 720px; margin-left: auto; margin-right: auto; }
 .qa-status { margin: 0 0 4px; font-size: 0.84em; color: var(--muted); max-width: 720px; margin-left: auto; margin-right: auto; }
 .qa-status:empty { display: none; }
-.qa-sheet { max-width: 720px; margin: 0 auto 8px; max-height: 55vh; overflow-y: auto; -webkit-overflow-scrolling: touch; background: var(--soft); border: 1px solid var(--line); border-radius: 14px; padding: 10px 14px 8px; }
+.qa-sheet { max-width: 720px; margin: 0 auto 8px; max-height: 55vh; overflow-y: auto; -webkit-overflow-scrolling: touch; background: var(--soft); border: 1px solid var(--line); border-radius: 3px; padding: 10px 14px 8px; }
 .qa-sheet-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
 .qa-sheet-title { font-size: 0.8em; font-weight: 700; color: var(--muted); letter-spacing: .06em; }
 .qa-close { width: auto; min-height: 32px; margin: 0; padding: 0 10px; background: transparent; border: 0; color: var(--muted); font-size: 1.3em; line-height: 1; cursor: pointer; }
@@ -2857,7 +2857,7 @@ span.qa-ref { text-decoration: none; }
 .qa-vote-btn { width: auto; min-height: 32px; padding: 3px 12px; font-size: 0.85em; background: transparent; border: 1px solid var(--line); color: var(--muted); border-radius: 999px; margin: 0; }
 .qa-vote-btn:hover { background: var(--surface); color: var(--primary); transform: none; }
 .qa-note { margin: 6px 0 0; font-size: 0.74em; color: var(--muted); line-height: 1.6; }
-.qa-q { background: var(--surface); border-radius: 10px; padding: 5px 10px; font-weight: 700; white-space: pre-wrap; overflow-wrap: anywhere; }
+.qa-q { background: var(--surface); border-radius: 3px; padding: 5px 10px; font-weight: 700; white-space: pre-wrap; overflow-wrap: anywhere; }
 .qa-turn + .qa-turn { border-top: 1px solid var(--line); margin-top: 10px; padding-top: 10px; }
 /* 5 往復したら入力欄ごと閉じる（2026-11-06） */
 .qa-ended { display: none; max-width: 720px; margin: 4px auto 0; font-size: 0.86em; color: var(--muted); }
@@ -2873,7 +2873,7 @@ span.qa-ref { text-decoration: none; }
   text-align: left;
   background: none;
   border: 0;
-  border-radius: 8px;
+  border-radius: 3px;
   padding: 6px 4px;
   margin: 2px 0;
   cursor: pointer;
@@ -2888,7 +2888,7 @@ span.qa-ref { text-decoration: none; }
   padding: 14px 0;
   margin: -10px 0 22px;
   border: 1.5px solid var(--primary);
-  border-radius: 12px;
+  border-radius: 3px;
   background: var(--surface);
   color: var(--primary);
   cursor: pointer;
@@ -2933,12 +2933,12 @@ span.qa-ref { text-decoration: none; }
   margin: 0 0 16px;
   background: var(--soft);
   border: 1px solid var(--line);
-  border-radius: 12px;
+  border-radius: 3px;
 }
 .mode-switch a {
   text-align: center;
   padding: 9px 0;
-  border-radius: 9px;
+  border-radius: 3px;
   font-size: 0.92em;
   font-weight: 600;
   color: var(--muted);
@@ -3071,7 +3071,7 @@ body.no-scroll { overflow: hidden; }
 
 .sk-fig-src { display: block; margin: 4px 0 0; font-size: .75rem; color: var(--muted); text-align: center; }
 
-.sk-fold { margin: 18px 0 8px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); padding: 0 14px; }
+.sk-fold { margin: 18px 0 8px; border: 1px solid var(--line); border-radius: 3px; background: var(--surface); padding: 0 14px; }
 .sk-fold > summary { cursor: pointer; list-style: none; padding: 12px 0; color: var(--muted); font-size: .95rem; text-align: center; }
 .sk-fold > summary::-webkit-details-marker { display: none; }
 .sk-fold > summary::before { content: "▸ "; }
@@ -3079,3 +3079,141 @@ body.no-scroll { overflow: hidden; }
 .sk-fold[open] { padding-bottom: 14px; }
 a.mode-btn { display: block; text-decoration: none; text-align: center; box-sizing: border-box; line-height: normal; }
 .list-header a { color: var(--primary); }
+
+
+/* ===== トップにそろえる（2026-12-28） =====
+   ページの側に直接書いてある形も、作り直さずにここでそろえる（だから !important を使う） */
+main { background: none; margin-top: 0; padding: 16px 5px 40px; border: 0 !important; border-radius: 0 !important; box-shadow: none !important; }
+.quiz-page { padding: 10px 0 40px; }
+.choice { background: var(--surface); border-color: var(--ink); }
+.choice:hover { background: var(--soft); }
+article.pg, .dg-ep, .dg-all, .dg-ep img, .md-book, .md-dl, .md-body, .rep textarea, .rep select, .rep button, .sk-kome, .dj-kpi div, .dj-blog-list li,
+.hanrei-quote, .hanrei-body, .hanrei-body .hit, .hanrei-chip, .sh-go, details.sh-ans, .sh-rep textarea, .sh-rep button { border-radius: 3px !important; }
+/* 暗い配色では墨の面が明るくなるので、字の色も必ず変数を通す */
+body main .dg-all.dg-all, body main .md-dl.md-dl, body .rep button,  body main .seo-primary-link, body main .src-filter.is-on, #feedback-submit-btn { color: var(--on-primary) !important; }
+/* 色の指定が無いリンクは、ブラウザの青のままになっていた */
+a { color: var(--primary); }
+.qa-dock .qa-form button { background: var(--btn-primary-bg); color: var(--btn-primary-fg); border: 1.5px solid var(--btn-primary-line); font-weight: 700; }
+
+/* ----- 構成もトップにそろえる（2026-12-28 2 回目）: 上の帯・大きい明朝の見出し・箱でなく線で区切る行 ----- */
+/* 上の帯の場所。帯そのものは site-nav.js が入れる。解く画面（obi-nashi）には出さない */
+html:not(.obi-nashi) { --obi: 1; padding-top: 58px; }
+@media print { html:not(.obi-nashi) { padding-top: 0; } }
+
+.breadcrumbs ol { margin-bottom: 18px; }
+.seo-header { border-bottom: 0; margin-bottom: 14px; padding-bottom: 0; }
+.seo-header h1, .list-header h1, .src-title, .pg h1 { color: var(--ink); font-size: 26px !important; line-height: 1.42; letter-spacing: 0.02em; margin: 4px 0 12px; word-break: auto-phrase; }
+.seo-header p:not(.seo-eyebrow), .list-header p { color: var(--muted); font-size: 0.97em; line-height: 1.85; margin: 0 0 8px; }
+.seo-page h2, .pg h2, .src-section-title, .dg-h { font-size: 21px !important; line-height: 1.45; letter-spacing: 0.02em; margin: 44px 0 12px; padding-bottom: 0; border-bottom: 0; word-break: auto-phrase; }
+.seo-page h2.dg-k { font-size: 25px !important; }
+.dg-h { font-size: 18px !important; margin-top: 26px; }
+.pg h3 { font-size: 17px; margin: 24px 0 6px; }
+@media (min-width: 800px) {
+  .seo-header h1, .list-header h1, .src-title, .pg h1 { font-size: 36px !important; margin-bottom: 14px; }
+  .seo-page h2, .pg h2, .src-section-title { font-size: 26px !important; margin-top: 56px; }
+}
+
+/* 一覧: いちばん上に太い墨の線、1 件ごとに細い線 */
+.seo-question-list, .seo-year-grid, .hub-jump, .shiryo-list, .dj-blog-list, .dg-list, .pg .toc { gap: 0 !important; border-top: 2px solid var(--ink); margin: 14px 0 0; padding: 0; }
+.seo-question-list > li, .seo-year-grid > li, .hub-jump > li, .shiryo-list > li, .dg-list > li { border-bottom: 1px solid var(--line); margin: 0; }
+.seo-question-list a, .seo-year-grid a, .hub-jump a, .shiryo-list a, .dg-ep, .dj-blog-list li { background: none; border: 0 !important; border-radius: 0 !important; padding: 15px 0 !important; color: var(--ink); }
+.dj-blog-list li { border-bottom: 1px solid var(--line) !important; }
+.seo-year-grid a { flex-direction: row; justify-content: space-between; align-items: baseline; }
+.seo-year-grid strong, .hub-jump strong, .shiryo-list strong { font-family: var(--font-display); font-size: 19px; line-height: 1.5; }
+.seo-question-list a:hover .seo-question-preview, .seo-year-grid a:hover strong, .hub-jump a:hover strong, .shiryo-list a:hover strong, .dg-ep:hover .dg-topic, .tagmode-row:hover .topic-name { text-decoration: underline; text-decoration-color: var(--seal); text-decoration-thickness: 2px; text-underline-offset: 5px; }
+.hub-list { border-top: 2px solid var(--ink); }
+.hub-links a.hub-main { background: none; border: 1.5px solid var(--ink); color: var(--ink) !important; font-weight: 700; }
+.hub-year strong { font-family: var(--font-display); font-size: 20px; }
+@media (min-width: 800px) { .seo-year-grid { column-gap: 48px !important; } .hub-jump { column-gap: 32px !important; } }
+.md-book { max-width: none !important; border: 0 !important; border-bottom: 1px solid var(--line) !important; padding: 16px 0 !important; margin: 0 !important; }
+.seo-header + .md-book { border-top: 2px solid var(--ink) !important; }
+.md-book b a { font-family: var(--font-display); font-size: 19px; text-decoration: none; }
+.md-years { margin-top: 32px !important; }
+.md-years thead th { border-bottom: 2px solid var(--ink) !important; }
+
+/* 問題と解説（年度別）: 肢ごとの箱をやめて線で区切る */
+.seo-choice-card { border: 0; border-top: 1px solid var(--ink); border-radius: 0; margin: 0; padding: 22px 0 30px; }
+.seo-choice-card h2 { font-size: 20px !important; margin: 0; }
+.seo-context, .hanrei-quote, .pg .def { background: var(--soft); border-left: 0 !important; border-radius: 3px !important; padding: 14px 16px !important; }
+
+/* 年度順の一覧: 問の番号と肢を 1 行に */
+.year-section { border-bottom-color: var(--line); }
+#question-list { border-top: 2px solid var(--ink); }
+.year-section summary { font-size: 20px; padding: 14px 0; }
+.question-grid { gap: 0 48px; padding-bottom: 20px; }
+.question-group { border: 0; border-top: 1px solid var(--line); border-radius: 0; padding: 9px 0; display: grid; grid-template-columns: 3.4em 1fr; align-items: center; }
+.question-group-title { margin: 0; color: var(--ink); }
+.choice-list { flex-wrap: nowrap; }
+.question-link { min-height: 40px; min-width: 40px; }
+
+/* テーマ別・イージー */
+.topic-panel { border: 0; border-radius: 0; padding: 0; margin: 0 0 38px; }
+.topic-panel-title { color: var(--ink); font-size: 21px; letter-spacing: 0.02em; margin: 0; padding-bottom: 10px; border-bottom: 2px solid var(--ink); }
+.tagmode-row { margin: 0; padding: 11px 0; border-bottom: 1px solid var(--line); border-radius: 0; }
+.topic-bar { border-radius: 0; height: 7px; border-color: var(--ink); background: none; }
+.mode-switch { gap: 0; padding: 0; background: none; border: 1.5px solid var(--ink); }
+.mode-switch a { border-radius: 0; padding: 10px 0; color: var(--ink); }
+.mode-switch a[aria-current="page"] { background: var(--ink); color: var(--on-primary); }
+.progress-panel { background: none; border: 0; padding: 0; margin: 14px 0 22px; }
+
+/* 通達・別表、過去問ノート */
+.src-acc { border: 0; border-top: 2px solid var(--ink); border-radius: 0; background: none; }
+.src-acc .src-card { border-top: 0; border-bottom: 1px solid var(--line); }
+.src-card-head { padding: 13px 0 13px 22px; }
+.src-card-head::before { left: 4px; top: 21px; }
+article.pg { background: none; border: 0 !important; border-radius: 0 !important; padding: 8px 0 !important; }
+.pg .toc { column-gap: 48px !important; }
+.pg .toc li { border-bottom: 1px solid var(--line) !important; padding-block: 9px; }
+.acct .card { border: 0 !important; border-top: 1px solid var(--ink) !important; border-radius: 0 !important; padding: 18px 0 !important; }
+.acct button { border-radius: 3px !important; }
+
+/* 左の線を帯の印とそろえる（スマホ 20px） */
+.seo-page, .list-page { padding-top: 4px !important; padding-bottom: 12px !important; }
+@media (max-width: 700px) {
+  .seo-page, .list-page { padding-left: 5px !important; padding-right: 5px !important; }
+  html:not(.obi-nashi) body:has(> article.pg) { padding: 8px 20px; }
+}
+.seo-header h1, .list-header h1, .src-title, article.pg h1 { text-wrap: wrap; }
+article.pg h1 { font-size: 26px !important; }
+article.pg h2 { border-bottom: 0; padding-bottom: 0; margin: 40px 0 10px; }
+@media (min-width: 800px) { article.pg h1 { font-size: 36px !important; } }
+.tested-list { gap: 0 !important; border-top: 2px solid var(--ink); }
+.tested-list > * { background: none !important; border: 0 !important; border-bottom: 1px solid var(--line) !important; border-radius: 0 !important; padding: 14px 0 !important; margin: 0 !important; }
+
+/* ----- 測量士補のトップ（2026-12-28。調査士のトップと同じ部品） ----- */
+.sk-top, .sk-top * { box-sizing: border-box; }
+.sk-top { padding: 4px 5px 20px !important; max-width: 760px; text-align: left; margin: 0; }
+.sk-top h1 { font: 700 38px/1.25 var(--font-display); letter-spacing: 0; margin: 14px 0 10px; }
+.sk-top .sub { color: var(--muted); font-size: 15px; line-height: 1.7; margin: 0 0 20px; }
+.sk-top .tz { display: grid; gap: 10px; }
+.sk-top .go, .sk-top .fuku { width: 100%; margin: 0; text-align: left; border-radius: 3px; border: 1.5px solid var(--ink); font-family: var(--font-body); color: var(--ink); cursor: pointer; }
+.sk-top .go { background: #c83822; border-color: #c83822; color: #fff; padding: 17px 18px 19px; font: 700 23px/1.4 var(--font-display); }
+@media (prefers-color-scheme: dark) { .sk-top .go { background: #8a2a1b; border-color: #8a2a1b; color: #f6efe6; } }
+.sk-top .fuku { background: none; padding: 14px 18px; font: 700 20px/1.5 var(--font-display); }
+.sk-top .hidden { display: none; }
+.sk-top .dash { background: none; border: 0; box-shadow: none; padding: 0; margin: 14px 0 18px; text-align: left; font-size: 14px; }
+.sk-top .dash p { margin: 0; } .sk-top .dash b { font: 700 21px/1.4 var(--font-display); } .sk-top #dash-sub { color: var(--muted); font-size: 13px; }
+.sk-top #mode-select { display: grid; gap: 0; padding: 0; max-width: none; grid-template-columns: 1fr 1fr; border: 1.5px solid var(--ink); border-radius: 3px; }
+.sk-top #mode-select > * { display: block; width: 100%; margin: 0; text-align: left; background: none; border: 0; border-radius: 0; padding: 12px 14px; color: var(--ink); font-family: var(--font-body); text-decoration: none; cursor: pointer; }
+.sk-top #mode-select > * + * { border-left: 1px solid var(--line); }
+.sk-top #mode-select b { display: block; font-size: 16px; line-height: 1.5; } .sk-top #mode-select span { display: block; font-size: 13px; color: var(--muted); line-height: 1.5; font-weight: 400; }
+.sk-top h2 { font: 700 21px/1.45 var(--font-display); margin: 44px 0 6px; }
+.sk-top .sk-section-note { margin: 0 0 12px; text-align: left; }
+.sk-top .sk-grid { display: block; border-top: 2px solid var(--ink); }
+.sk-top .sk-set-btn { display: grid; grid-template-columns: 1fr auto 56px; grid-template-rows: auto; gap: 0 10px; align-items: center; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; background: none; padding: 13px 0; margin: 0; min-height: 0; height: auto; width: 100%; text-align: left; color: var(--ink); }
+.sk-top .sk-set-btn .db-btn-name { font-size: 15.5px; font-weight: 700; } .sk-top .sk-set-btn .db-btn-sub { font-size: 13px; color: var(--muted); }
+.sk-top .sk-bar { box-sizing: border-box; margin: 0; width: 56px; height: 7px; border: 1px solid var(--ink); border-radius: 0; background: none; } .sk-top .sk-bar > span { background: var(--ink); border-radius: 0; }
+.sk-top footer { text-align: left; }
+@media (min-width: 800px) { .sk-top h1 { font-size: 56px; } .sk-top .tz { grid-template-columns: 1.7fr 1fr; gap: 18px; } .sk-top .go.hidden + .fuku { grid-column: 1 / -1; } .sk-top .go { padding: 24px 26px; font-size: 28px; } .sk-top .fuku { padding: 24px 26px; } }
+/* 計算問題のページ */
+body main > .lead, body main > .top { color: var(--muted); }
+body main:has(> nav.years) { padding: 4px 5px 20px; max-width: 760px; }
+body main:has(> nav.years) h1 { font-size: 26px; line-height: 1.42; margin: 8px 0 10px; }
+body nav.years a, body nav.years span { border-radius: 3px; border-color: var(--line); color: var(--ink); padding: 5px 11px; }
+body main > .q { border: 0; border-top: 2px solid var(--ink); border-radius: 0; background: none; padding: 18px 0 24px; margin: 0; }
+body .q h2 { font-family: var(--font-display); font-size: 20px; } body .q h2 .tag { font-family: var(--font-body); border-radius: 3px; }
+body main .rep button { background: var(--ink); color: var(--on-primary) !important; border-color: var(--ink); border-radius: 3px; }
+body .q .pt { border-left: 0; border-radius: 3px; } body .q .f { border-radius: 3px; }
+body table.idx { background: none; } body table.idx td, body table.idx th { border: 0; border-bottom: 1px solid var(--line); padding: 11px 8px 11px 0; } body table.idx tr:first-child > * { border-bottom: 2px solid var(--ink); }
+body .kz svg.new { --primary: #0b6e9e; --seal: #ce4a2f; }
+@media (prefers-color-scheme: dark) { body .kz svg.new { --primary: #4e9ec7; --seal: #d1785a; } }

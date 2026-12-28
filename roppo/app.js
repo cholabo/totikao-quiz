@@ -4,11 +4,11 @@ import {
   getArticleBundle,
   checkAttachments,
   resolveItemFromShard,
-} from './search.js?v=2b3cbb7cb0';
+} from './search.js?v=c436642722';
 
 // この 2 行と import の行は build/pack_site.py がサイト用に書き換える
 const DIST_BASE = './dist';
-const DATA_VERSION = '2b3cbb7cb0';
+const DATA_VERSION = 'c436642722';
 const IS_SITE = document.documentElement.dataset.edition === 'site';
 const BASE_TITLE = document.title;
 const PAGE_SIZE = 30;
@@ -84,6 +84,7 @@ const els = {
   searchForm: $('searchForm'),
   searchInput: $('searchInput'),
   searchClearBtn: $('searchClearBtn'),
+  pan: $('pan'),
   twoPane: $('searchTwoPane'),
   left: $('leftPane'),
   detail: $('searchDetail'),
@@ -277,24 +278,6 @@ function formatRevision(rev) {
   const m = String(rev).match(/_(\d{4})(\d{2})(\d{2})_/);
   if (m) return `${m[1]}-${m[2]}-${m[3]} 施行`;
   return String(rev);
-}
-
-/**
- * jobun_slug から cholabo.jp 外部URLを安全に組み立てる（二重 jobun/ を防ぐ）。
- */
-function buildCholaboJobunUrl(slug) {
-  if (!slug) return null;
-  let path = String(slug).trim().replace(/^\/+/, '');
-  if (!path) return null;
-  if (!path.startsWith('jobun/')) {
-    path = `jobun/${path}`;
-  }
-  if (!path.endsWith('.html')) {
-    path = `${path}.html`;
-  }
-  // 念のため安全な文字のみ許可
-  if (!/^[a-zA-Z0-9/_-]+\.html$/.test(path)) return null;
-  return `https://cholabo.jp/${path}`;
 }
 
 // 登記研究（雑誌の質疑応答）は先例と同じ束に入れているので、番号で見分けて別の名前で出す
@@ -504,6 +487,7 @@ function render({ back = false } = {}) {
   for (const [k, panel] of Object.entries(els.tabPanels)) panel.classList.toggle('active', k === s.view);
   const atHome = s.view === 'search' && leftKey === 'home' && !s.id;
   document.body.classList.toggle('at-home', atHome);
+  renderPan(s);
   closeMenu();
 
   if (els.searchInput.value.trim() !== s.q) els.searchInput.value = s.q;
@@ -544,6 +528,25 @@ function render({ back = false } = {}) {
   }
 }
 
+/** 本文の上の「六法のトップ / 不動産登記法」。どの画面からでも 1 回で戻れるようにする */
+function renderPan(s) {
+  let now = '';
+  // 広い画面では左に一覧が出ているので、押せるのは「六法のトップ」だけでよい
+  const oshi = s.id && isNarrow();
+  if (s.view === 'tables') now = '<span>早見表</span>';
+  else if (s.view === 'mcp') now = '<span>収録データ</span>';
+  else if (s.q) now = oshi ? `<button type="button" data-back-q>「${escapeHtml(s.q)}」の検索</button>` : `<span>「${escapeHtml(s.q)}」の検索</span>`;
+  else {
+    // 狭い画面で関係する資料をたどったときは、いま見ている資料の一覧を出す
+    const key = (!oshi && s.law) || (s.id ? listKeyOf(s.id, getIndexItemById(s.id)) : '');
+    const name = key ? listName(key) : '';
+    if (name) now = oshi ? `<button type="button" data-list="${escapeAttr(key)}">${escapeHtml(name)}</button>` : `<span>${escapeHtml(name)}</span>`;
+  }
+  const home = s.view === 'search' && !s.q && !s.law && !s.id;
+  document.body.classList.toggle('pan-ichiran', now.includes('data-list'));
+  els.pan.innerHTML = home ? '' : `<button type="button" data-view="search">六法のトップ</button>${now ? `<span aria-hidden="true">/</span>${now}` : ''}`;
+}
+
 function markSelected(id) {
   for (const el of els.left.querySelectorAll('[data-open-id]')) {
     el.classList.toggle('selected', el.dataset.openId === id);
@@ -576,6 +579,7 @@ function renderHome() {
   const others = lawRows('peripheral');
   els.left.innerHTML = `
     <div class="home-intro">
+      <p class="home-title" aria-hidden="true">調査士六法</p>
       <p>法令・通達・先例・記録例・判例をまとめて引けます。</p>
     </div>
     <section class="block"><h2 class="block-head">${CATEGORY_META.core}</h2>${lawRows('core').join('')}</section>
@@ -1057,7 +1061,6 @@ async function renderDetailInto(containerEl, id) {
     bodyHtml = '<p class="muted">この資料の本文は表示できません。</p>';
   }
 
-  const jobunUrl = buildCholaboJobunUrl(related.jobun_slug || bundle.xref?.jobun_slug);
   const tested = Array.isArray(related.tested_in) && related.tested_in.length
     ? related.tested_in
     : (Array.isArray(content.tested_in) ? content.tested_in : []);
@@ -1071,7 +1074,6 @@ async function renderDetailInto(containerEl, id) {
       ${rel.count ? `<button type="button" class="jump-btn" data-jump-related>関係する資料 ${rel.count}件 ↓</button>` : ''}
     </header>
     ${bodyHtml}
-    ${jobunUrl ? `<div class="detail-actions"><a class="btn-secondary" href="${escapeAttr(jobunUrl)}" target="_blank" rel="noopener noreferrer">ちょらぼの条文ページ ↗</a></div>` : ''}
     <nav id="detailPager" class="pager" aria-label="前後の項目"></nav>
     ${rel.html}
   `;
@@ -2075,6 +2077,7 @@ function bindEvents() {
     if ((b = on('[data-home]'))) { go({ id: isNarrow() ? '' : parseHash().id }); return; }
     if ((b = on('[data-example]'))) { submitSearch(b.dataset.example); return; }
     if ((b = on('[data-type]'))) { const s = parseHash(); go({ ...s, t: b.dataset.type }, { push: false }); return; }
+    if (on('[data-back-q]')) { const s = parseHash(); go({ q: s.q, t: s.t }); return; }
     if ((b = on('[data-list]'))) {
       const id = parseHash().id;
       state.fromId = id;

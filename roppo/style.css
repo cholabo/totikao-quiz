@@ -1,19 +1,19 @@
 /* ちょらぼ 調査士六法 — 墨と朱トーン（cholabo.jp 調和・外部CDN依存ゼロ） */
 
 :root {
-  --bg: #eff3f4;
+  --bg: #ffffff;
   --surface: #ffffff;
-  --surface-alt: #f7fafb;
-  --ink: #1e2c34;
-  --muted: #5a6d78;
-  --line: #d5e0e5;
-  --line-strong: #b8cad3;
-  --soft: #eef4f7;
-  --primary: #0b6e9e;
-  --primary-deep: #08557a;
-  --primary-soft: #e6f2f8;
+  --surface-alt: #f6f4ef;
+  --ink: #1d1c19;
+  --muted: #5f5d57;
+  --line: #d6d3cb;
+  --line-strong: #8a867c;
+  --soft: #f6f4ef;
+  --primary: #1d1c19;
+  --primary-deep: #1d1c19;
+  --primary-soft: #f1efe9;
   --on-primary: #ffffff;
-  --seal: #ce4a2f;
+  --seal: #c83822;
   --seal-soft: #fbeae6;
   --green: #1f7a44;
   --green-soft: #e5f3ea;
@@ -22,66 +22,66 @@
   --purple: #5b4596;
   --purple-soft: #f0ecf8;
   --focus: #f0b429;
-  --shadow-sm: 0 1px 2px rgba(20, 40, 50, 0.05);
-  --shadow: 0 2px 6px rgba(20, 40, 50, 0.05), 0 8px 24px rgba(20, 40, 50, 0.06);
-  --radius-sm: 8px;
-  --radius-md: 12px;
-  --radius-lg: 16px;
-  --font-display: "Yu Mincho", "Hiragino Mincho ProN", "BIZ UDPMincho", Georgia, serif;
-  --font-body: "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "BIZ UDPGothic", "Meiryo", system-ui, -apple-system, sans-serif;
+  --shadow-sm: none;
+  --shadow: 0 8px 24px #0002;
+  --radius-sm: 3px;
+  --radius-md: 3px;
+  --radius-lg: 3px;
+  --font-display: "Shippori Mincho", "Yu Mincho", "Hiragino Mincho ProN", serif;
+  --font-body: "Zen Kaku Gothic New", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", Meiryo, sans-serif;
   --font-mono: ui-monospace, "Cascadia Mono", "SFMono-Regular", Menlo, Consolas, monospace;
 }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #0c1318;
-    --surface: #131e26;
-    --surface-alt: #18252f;
-    --ink: #d4e0e6;
-    --muted: #8ea1ad;
-    --line: #23333e;
-    --line-strong: #324755;
-    --soft: #182731;
-    --primary: #52a4cc;
-    --primary-deep: #78bfe0;
-    --primary-soft: #16303f;
-    --on-primary: #07131a;
-    --seal: #de6f54;
-    --seal-soft: #2e1b16;
+    --bg: #151412;
+    --surface: #151412;
+    --surface-alt: #201e1b;
+    --ink: #e6e1d6;
+    --muted: #a19c90;
+    --line: #3a3731;
+    --line-strong: #6f6a5f;
+    --soft: #242220;
+    --primary: #e6e1d6;
+    --primary-deep: #e6e1d6;
+    --primary-soft: #2a2724;
+    --on-primary: #151412;
+    --seal: #dd6a51;
+    --seal-soft: #2c1a15;
     --green: #58b07b;
     --green-soft: #162b1f;
     --amber: #e2b453;
     --amber-soft: #2d2410;
     --purple: #a28ce0;
     --purple-soft: #221c33;
-    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
-    --shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+    --shadow-sm: none;
+    --shadow: 0 8px 24px #0008;
   }
 }
 
 :root[data-theme="dark"] {
-  --bg: #0c1318;
-  --surface: #131e26;
-  --surface-alt: #18252f;
-  --ink: #d4e0e6;
-  --muted: #8ea1ad;
-  --line: #23333e;
-  --line-strong: #324755;
-  --soft: #182731;
-  --primary: #52a4cc;
-  --primary-deep: #78bfe0;
-  --primary-soft: #16303f;
-  --on-primary: #07131a;
-  --seal: #de6f54;
-  --seal-soft: #2e1b16;
+  --bg: #151412;
+  --surface: #151412;
+  --surface-alt: #201e1b;
+  --ink: #e6e1d6;
+  --muted: #a19c90;
+  --line: #3a3731;
+  --line-strong: #6f6a5f;
+  --soft: #242220;
+  --primary: #e6e1d6;
+  --primary-deep: #e6e1d6;
+  --primary-soft: #2a2724;
+  --on-primary: #151412;
+  --seal: #dd6a51;
+  --seal-soft: #2c1a15;
   --green: #58b07b;
   --green-soft: #162b1f;
   --amber: #e2b453;
   --amber-soft: #2d2410;
   --purple: #a28ce0;
   --purple-soft: #221c33;
-  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
-  --shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+  --shadow-sm: none;
+  --shadow: 0 8px 24px #0008;
 }
 
 *,
@@ -191,7 +191,7 @@ textarea {
   width: 32px;
   height: 32px;
   border: 2px solid var(--seal);
-  border-radius: 7px;
+  border-radius: 3px;
   color: var(--seal);
   display: grid;
   place-items: center;
@@ -714,7 +714,7 @@ textarea {
   font-weight: 700;
   line-height: 1.6;
   padding: 0 7px;
-  border-radius: 4px;
+  border-radius: 3px;
   white-space: nowrap;
 }
 
@@ -1040,7 +1040,7 @@ textarea {
 
 .senrei-zu .zu-moto {
   background: #fff;
-  border-radius: 4px;
+  border-radius: 3px;
 }
 
 .senrei-zu .zu-senga,
@@ -1697,3 +1697,68 @@ textarea {
     min-height: 42px;
   }
 }
+
+/* ===== サイトのトップにそろえる（2026-12-28）: 白地・墨の線・朱・明朝。一覧は箱に入れず線で区切る ===== */
+.site-header { border-bottom: 0; }
+.header-inner { padding-block: 8px; }
+.brand-mark { transform: rotate(-4deg); }
+.site-title { font-family: var(--font-body); letter-spacing: 0.04em; }
+.search-input { border: 1.5px solid var(--ink); background: none; }
+.block, .card { border: 0; border-radius: 0; background: none; }
+.block { margin: 0 0 40px; }
+.block-head { padding: 0 0 9px; border-bottom: 2px solid var(--ink); background: none; color: var(--ink); font-family: var(--font-display); font-size: 21px; line-height: 1.45; letter-spacing: 0.02em; }
+.block > .block-head + .row { border-top: 0; }
+.row { padding-left: 0; padding-right: 0; border-top: 0; border-bottom: 1px solid var(--line); }
+.block > .row:first-child { border-top: 2px solid var(--ink); }
+.row:hover { background: none; }
+.row:hover .row-name { text-decoration: underline; text-decoration-color: var(--seal); text-decoration-thickness: 2px; text-underline-offset: 5px; }
+.row.selected { background: none; box-shadow: inset 3px 0 var(--seal); padding-left: 12px; }
+.fold > summary.block-head { border-bottom: 2px solid var(--ink); }
+.group-head { padding: 16px 0 7px; background: none; border-top: 0; border-bottom: 1px solid var(--ink); font-family: var(--font-display); font-size: 1.05rem; }
+.sub-head { padding: 14px 0 2px; border-top: 0; }
+.list-top, .pad { padding: 4px 0 14px; }
+.list-title, .detail-title, .view-title { font-family: var(--font-display); font-size: 26px; line-height: 1.42; letter-spacing: 0.02em; }
+.part-head, .detail-section-title { font-family: var(--font-display); font-size: 1.15rem; }
+.detail-card { border: 0; border-radius: 0; background: none; padding: 8px 0; }
+.rel { border: 0; border-radius: 0; }
+.ai-link, .block.ai-link { border: 1.5px solid var(--ink); border-radius: 3px; padding: 16px; }
+.ai-link .row-name { font-family: var(--font-display); font-size: 21px; }
+.home-intro { padding: 6px 0 20px; }
+.chip, .exam-tag, .jump-btn, .chimoku-pill { border-radius: 3px; }
+.chimoku-pill { background: none; border-color: var(--line); color: var(--ink); font-weight: 500; }
+.home-title { display: none; }
+@media (max-width: 899px) { .home-intro .home-title { display: block; margin: 0 0 6px; font: 700 34px/1.3 var(--font-display); letter-spacing: 0.02em; } .card-pad, #subtabContent .card { padding-inline: 0; } }
+.guide h1, .guide h2 { font-family: var(--font-display); letter-spacing: 0.02em; }
+main.guide h1 { font-size: 26px; } main.guide h2 { font-size: 21px; margin-top: 44px; }
+@media (max-width: 899px) {
+  .app-main { padding: 10px 20px 24px; }
+  .header-inner { padding-inline: 16px 10px; }
+  .chips-row { margin-inline: -20px; padding-inline: 20px; }
+  main.guide { padding-inline: 20px; }
+}
+@media (min-width: 900px) { .app-main { padding-top: 20px; } .two-pane > .pane-detail .detail-card { padding: 0 0 0 12px; } main.guide h1 { font-size: 36px; } main.guide h2 { font-size: 26px; } }
+
+/* ===== サイト共通の帯（ほかのページと同じ形。検索の段だけが上に残る）と、六法のトップへ戻る道 ===== */
+.site-bar { box-sizing: border-box; max-width: 1320px; height: 58px; margin: 0 auto; padding: 0 20px; display: flex; justify-content: space-between; align-items: center; gap: 12px; font-size: 14px; line-height: 1.5; }
+.site-bar a { color: var(--ink); text-decoration: none; }
+.site-bar-logo { display: flex; align-items: center; gap: 9px; font-weight: 700; font-size: 18px; letter-spacing: 0.08em; }
+.site-bar-logo i { box-sizing: border-box; width: 30px; height: 30px; display: grid; place-items: center; border: 2px solid var(--seal); border-radius: 3px; color: var(--seal); font: 700 17px/1 var(--font-display); letter-spacing: 0; transform: rotate(-4deg); }
+.site-bar nav { display: flex; gap: 4px; }
+.site-bar nav a { padding: 10px 8px; }
+.pan { display: flex; flex-wrap: wrap; align-items: center; gap: 0 8px; margin: 0 0 8px; color: var(--muted); font-size: 13.5px; line-height: 1.6; }
+.pan:empty { display: none; }
+.pan button, .guide .pan a { min-height: 40px; display: inline-flex; align-items: center; padding: 0; border: 0; background: none; color: var(--ink); font: inherit; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+@media (max-width: 899px) {
+  .at-home:not(.guide-page) .brand { display: none; }
+  body:not(.at-home) .brand { display: flex; }
+  .at-home .header-inner { padding-left: 20px; }
+  body:not(.at-home) .header-inner { padding-left: 8px; gap: 4px; }
+  .guide-page .site-title { position: static; width: auto; height: auto; overflow: visible; clip: auto; }
+  .pan-ichiran .detail-header > .text-btn { display: none; }
+}
+@media (min-width: 900px) {
+  .site-bar { padding: 0 16px; }
+  .narrow-only { display: none !important; }
+  .header-inner { padding-inline: 16px; }
+}
+@media print { .site-bar, .pan { display: none; } }

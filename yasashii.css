@@ -12,7 +12,7 @@
 .ys-intro {
   background: var(--soft);
   border: 1px solid var(--line);
-  border-radius: 14px;
+  border-radius: 3px;
   padding: 14px 16px 6px;
   margin: 0 0 16px;
   text-align: left;
@@ -117,7 +117,7 @@
   background: var(--surface);
   color: var(--ink);
   border: 1px solid var(--line);
-  border-radius: 12px;
+  border-radius: 3px;
   box-shadow: var(--shadow);
   padding: 12px 34px 10px 14px;
   text-align: left;
