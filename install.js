@@ -90,7 +90,7 @@
   // ===== Android の Chrome など =====
   function showAndroidButton() {
     if (!ensureBox()) return;
-    box.innerHTML = `<button type="button" class="install-app-btn" aria-label="アプリとして追加">＋アプリ追加</button>`;
+    box.innerHTML = `<button type="button" class="install-app-btn" >＋ ホーム画面に追加</button>`;
     box.querySelector("button").addEventListener("click", async () => {
       if (!deferredPrompt) return;
       const ev = deferredPrompt;
@@ -124,7 +124,7 @@
   // ===== iPhone・iPad の Safari =====
   function showIosButton() {
     if (hiddenByUser() || !ensureBox()) return;
-    box.innerHTML = `<button type="button" class="install-app-btn" aria-label="アプリとして追加">＋アプリ追加</button>`;
+    box.innerHTML = `<button type="button" class="install-app-btn" >＋ ホーム画面に追加</button>`;
 
     const sheet = document.createElement("div");
     sheet.className = "install-sheet";

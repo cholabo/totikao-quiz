@@ -1,0 +1,93 @@
+/* トップだけの見た目（2026-12-28 作り直し。見本は experiments/top_renewal/ の A）。
+   アプリの画面・ストアの画像と同じ、紙・墨の線・朱・明朝。動きは付けない。
+   色は必ずここの変数を通す。--bg などの名前は install.js・utsusu.js の窓も使っている */
+:root{--bg:#fff;--surface:#fff;--ink:#1d1c19;--muted:#5f5d57;--line:#1d1c1938;--soft:#f1efe9;--primary:#1d1c19;--primary-deep:#1d1c19;--on-primary:#fff;--seal:#c83822;--seal-soft:#fbeae6;--shu:#c83822;--on-shu:#fff;--store:#fff;--store-ink:#1d1c19;--store-sub:#5f5d57;--focus:#f0b429;--shadow:0 8px 24px #0002;--e:none;
+--min:"Shippori Mincho","Yu Mincho","Hiragino Mincho ProN",serif;--font-display:var(--min);--font-body:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic UI",Meiryo,sans-serif;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#151412;--surface:#1e1c19;--ink:#e6e1d6;--muted:#a19c90;--line:#e6e1d633;--soft:#201e1b;--primary:#e6e1d6;--primary-deep:#e6e1d6;--on-primary:#151412;--seal:#dd6a51;--seal-soft:#2c1a15;--shu:#8a2a1b;--on-shu:#f6efe6;--store:#efe8dc;--shadow:0 8px 24px #0008;--e:brightness(.82);color-scheme:dark}}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:var(--font-body);color:var(--ink);background:var(--bg);line-height:1.7;font-feature-settings:"palt"}
+a{color:inherit;text-decoration:none}ul{list-style:none;padding:0}img{display:block;max-width:100%}
+button,input{font:inherit;color:inherit}button{cursor:pointer}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.hidden,[hidden]{display:none!important}
+html:not(.kiroku) .k-only,html.kiroku .n-only{display:none!important}
+h2,h3{font-family:var(--min);font-weight:700}
+h2{font-size:25px;letter-spacing:.02em;margin:0 0 14px}
+.haba,.hd,.hero,.appli{padding-inline:max(20px,calc((100% - 1080px)/2))}
+main>.haba{margin-top:58px}
+
+.hd{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:14px}
+.logo{display:flex;align-items:center;gap:9px;font-weight:700;font-size:18px;letter-spacing:.08em}
+.logo i{font:700 17px/1 var(--min);width:30px;height:30px;display:grid;place-items:center;border:2px solid var(--seal);color:var(--seal);border-radius:3px;transform:rotate(-4deg);letter-spacing:0}
+.hd nav{display:flex;gap:4px;font-size:14px}.hd nav a{padding:10px 8px}
+html:not(.kiroku) .hd{background:var(--shu);color:var(--on-shu)}html:not(.kiroku) .logo i{border-color:currentColor;color:inherit}
+
+/* 初めての人: アプリ */
+.hero{color:var(--on-shu);background-color:var(--shu);background-image:linear-gradient(#ffffff17 1px,transparent 1px),linear-gradient(90deg,#ffffff17 1px,transparent 1px);background-size:36px 36px;padding-top:20px;overflow:hidden}
+.hero h1{font:inherit}.kata{display:block;font-weight:700;font-size:15px}
+.oo{display:block;font-family:var(--min);font-weight:800;font-size:clamp(50px,17.6vw,76px);line-height:1.12;margin:8px 0 14px -.03em;letter-spacing:-.01em;white-space:nowrap}
+.sub{font-size:16px;line-height:1.75}
+.store{display:flex;gap:10px;margin-top:20px}.store a{flex:1;background:var(--store);color:var(--store-ink);font-weight:700;font-size:17px;line-height:1.35;padding:11px 14px;border-radius:3px}.store small{display:block;font-weight:500;font-size:12px;color:var(--store-sub)}
+.web{display:inline-block;margin-top:12px;padding:6px 0;font-weight:700;font-size:15px;text-decoration:underline;text-underline-offset:6px}
+.phone{background:#1b1b19;padding:7px 7px 0;width:min(74vw,290px);height:385px;margin:26px auto 0;position:relative;border-radius:38px 38px 0 0;overflow:hidden}.phone img{border-radius:31px 31px 0 0;height:auto;filter:var(--e)}
+
+/* 解く: 記録のある人には一番上、初めての人には教材の下 */
+html.kiroku main>#toku{margin-top:6px}.go b:empty{display:none}
+.tz{display:grid;gap:10px}
+.go,.fuku{width:100%;text-align:left;border-radius:3px;border:1.5px solid var(--ink)}
+.go{background:var(--shu);color:var(--on-shu);border-color:var(--shu);padding:17px 18px 19px}
+.go span,.fuku span{font-weight:700;font-size:15px}.go b{display:block;font:700 clamp(24px,7.6vw,30px)/1.35 var(--min)}
+.fuku{background:none;padding:11px 18px;display:flex;justify-content:space-between;align-items:baseline}.fuku b{font:700 32px/1.25 var(--min)}.fuku b.owari{font-size:22px;line-height:1.8}.fuku em{font:500 15px var(--font-body);margin-left:3px}
+.dash{margin:10px 0 18px;font-size:14px;font-variant-numeric:tabular-nums}.dash b{font:700 21px/1.4 var(--min)}.dash p+p{color:var(--muted);font-size:13px}
+.bar{height:7px;border:1px solid var(--ink);margin:4px 0 5px}.bar i{display:block;height:100%;width:0;background:var(--ink)}
+.modes{border:1.5px solid var(--ink);border-radius:3px;display:grid;grid-template-columns:1fr 1fr}
+.modes>*{display:block;text-align:left;background:none;border:solid var(--line);border-width:0 1px 1px 0;padding:12px 14px}.modes>:nth-child(2n){border-right:0}.modes>:nth-child(n+3){border-bottom:0}
+.modes b{display:block;font-size:16px;line-height:1.5}.modes span{font-size:13px;color:var(--muted);line-height:1.5}
+#install-app{margin-top:14px}
+.appli{background:var(--soft);padding-block:10px;margin-top:22px;font-size:14px;display:flex;flex-wrap:wrap;align-items:center;gap:0 18px}.appli div{display:flex;flex-wrap:wrap;gap:0 16px;font-weight:700}
+.appli a,.appli button{background:none;border:0;padding:6px 0;font-weight:700;text-decoration:underline;text-underline-offset:4px}
+
+/* 教材 */
+.kz-g{border-top:2px solid var(--ink)}
+.rp{border-bottom:1px solid var(--ink);padding:20px 0 18px}.rp h3{font-size:29px;line-height:1.35}.rp p{font-size:15px;color:var(--muted);line-height:1.7}
+.rp form{display:flex;margin:12px 0 14px}.rp input{flex:1;min-width:0;font-size:16px;background:none;border:1.5px solid var(--ink);border-right:0;border-radius:3px 0 0 3px;padding:10px 12px}.rp input::placeholder{color:var(--muted);opacity:1}
+.rp form button{background:var(--ink);color:var(--bg);border:0;border-radius:0 3px 3px 0;font-weight:700;padding:0 18px;font-size:15px}
+.rp .ai{color:var(--ink);font-size:15px}.rp .ai a{display:inline-block;font-weight:700;text-decoration:underline;text-decoration-color:var(--seal);text-decoration-thickness:2px;text-underline-offset:5px;padding:4px 0}
+.t{display:grid;grid-template-columns:1fr 104px;gap:16px;align-items:center;border-bottom:1px solid var(--ink);padding:18px 0}
+.t h3{font-size:23px;line-height:1.35}.t p{font-size:14.5px;line-height:1.65;color:var(--muted);margin-top:3px}
+.t p span{display:inline-block}
+.t img{width:104px;height:104px;object-fit:cover;object-position:50% 50%;border:1px solid var(--line);background:#fff;filter:var(--e)}.t .hidari{object-position:0 0}.t .zen{object-fit:contain}.t .yoko{height:59px}
+.hoka{display:grid;grid-template-columns:1fr 1fr;column-gap:16px}.hoka a{display:block;padding:13px 0;border-bottom:1px solid var(--line);height:100%}.hoka b{display:block;font-weight:700;font-size:15.5px}.hoka span{display:block;font-size:13px;line-height:1.55;color:var(--muted)}
+.t:hover h3,.hoka a:hover b,.modes>:hover b,.rp h3 a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px;text-decoration-color:var(--seal)}
+
+/* 更新。3 日分だけ見せる。書き足すのは #updates の ul の先頭 */
+.updates-list li{position:relative;padding-left:3.6em;font-size:14px;line-height:1.7;margin-bottom:8px;overflow-wrap:anywhere}
+.updates-list time{position:absolute;left:0;color:var(--muted);font-variant-numeric:tabular-nums}.updates-list a{text-decoration:underline;text-underline-offset:3px}
+.updates:not(.zenbu) li:nth-child(n+4){display:none}
+.motto{background:none;border:0;padding:8px 0;font-size:14px;text-decoration:underline;text-underline-offset:4px}
+footer{margin-top:44px;padding-block:20px 48px;font-size:12.5px;line-height:1.75;color:var(--muted)}footer p{margin-top:12px}footer a{text-decoration:underline;text-underline-offset:3px}
+footer .fl{display:flex;flex-wrap:wrap;gap:2px 18px;border-top:1px solid var(--ink);padding-top:16px;font-size:13.5px}footer .fl a{padding:5px 0;text-decoration:none}
+
+@media(min-width:800px){
+h2{font-size:32px}main>.haba{margin-top:80px}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;padding-top:22px}.hero .tx{align-self:center;padding-bottom:40px}.kata{font-size:19px}.oo{font-size:clamp(74px,9.6vw,112px)}.sub{font-size:19px}.store{max-width:430px}.phone{width:min(330px,100%);height:560px;margin:12px auto 0}
+.web{border:1.5px solid currentColor;border-radius:3px;padding:9px 16px;margin-top:14px;text-decoration:none;font-size:16px}
+html.kiroku main>#toku{margin-top:14px}.tz{grid-template-columns:1.7fr 1fr;gap:18px}.tz .go:only-child,.tz .go.hidden+.fuku{grid-column:1/-1}.go{padding:26px 30px 28px}.go b{font-size:44px}.fuku{padding:26px 30px;display:block}.fuku b{display:block;font-size:44px;line-height:1.35}.fuku b.owari{font-size:34px;line-height:1.75}
+.dash{margin:16px 0 22px;display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:18px}.bar{margin:0}
+.modes{grid-template-columns:repeat(4,1fr)}.modes>*{border-width:0 1px 0 0!important}.modes>:nth-child(2){border-right:1px solid var(--line)}.modes>:last-child{border-right:0!important}
+.kz-g{display:grid;grid-template-columns:1fr 1fr;column-gap:56px}.rp{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:0 56px;padding:28px 0 30px;align-items:center}.rp h3{font-size:42px}.rp p,.rp .ai{font-size:16.5px}.rp form{margin:0 0 14px}.rp input{padding:13px 14px;font-size:17px}
+.t{grid-template-columns:1fr 168px;padding:24px 0}.t h3{font-size:28px}.t p{font-size:16px}.t img{width:168px;height:150px}.t .yoko{height:95px}
+.hoka{column-gap:56px}.hoka b{font-size:17px}.hoka span{font-size:14.5px}
+.updates-list li{font-size:15px}
+}
+@media(min-width:800px) and (max-width:1000px){.t{grid-template-columns:1fr 120px}.t img{width:120px;height:110px}.t .yoko{height:68px}.t p{font-size:15px}}
+/* 動き（2026-12-28）。意味のある所だけ、1 回で止まる: 端末の画面で問題の下に解説が出る・押すと少し沈む（解いた数が伸びるのは index.html の showDone）。
+   スクロールで文字を出す・繰り返す動きは入れない。動きを減らす設定の端末では、解説は最初から出ている */
+.phone .kai{position:absolute;left:7px;top:7px;width:calc(100% - 14px);max-width:none;clip-path:inset(45.8% 0 0 0)}.phone .me{position:absolute;top:70%;width:1px;height:1px}
+@media(prefers-reduced-motion:no-preference){
+.phone .kai{animation:deru .9s cubic-bezier(.3,0,.2,1) .7s both paused}.phone.mieta .kai{animation-play-state:running}
+@keyframes deru{from{opacity:0;clip-path:inset(45.8% 0 54.2% 0)}30%{opacity:1}to{opacity:1;clip-path:inset(45.8% 0 0 0)}}
+.go,.fuku,.store a,.modes>*,.rp form button{transition:transform .08s}
+.go:active,.fuku:active,.store a:active,.modes>*:active,.rp form button:active{transform:translateY(2px)}
+}

@@ -23,138 +23,129 @@
   <meta property="og:locale" content="ja_JP">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://cholabo.jp/ogimage.png">
-  <link rel="stylesheet" href="style.css?v=10.5">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="top.css?v=1.2">
   <link rel="icon" href="favicon.ico" type="image/x-icon" />
   <link rel="manifest" href="manifest.json">
   <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
-  <meta name="theme-color" content="#eff3f4" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0f171c" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#151412" media="(prefers-color-scheme: dark)">
   <meta name="apple-mobile-web-app-title" content="調査士過去問">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"ちょらぼ","alternateName":["cholabo","土地家屋調査士 過去問アプリ"],"url":"https://cholabo.jp/"}</script>
 <script src="/sync.js?v=1.3"></script>
   <!-- 「アプリとして追加」ボタン（2026-12-02）。beforeinstallprompt を取りこぼさないよう head で defer -->
-  <script src="install.js?v=1.2" defer></script></head>
+  <script src="install.js?v=1.3" defer></script>
+  <script>
+    // この端末に記録があるか（2026-12-28）。あれば「続きから・今日の復習」、無ければアプリの紹介を上に出す。
+    // 描く前に決めるので head に置く。キーの名前は common.js と同じ
+    window.kirokuAri = function () {
+      try {
+        const g = k => localStorage.getItem(k);
+        return !!g("yearModeResumeLabel") || !!g("tagModeResume") || (g("bookmarkedLabels") || "[]") !== "[]"
+          || Object.values(JSON.parse(g("learningStateByLabel") || "{}")).some(s => s && s.lastResult);
+      } catch { return false; }
+    };
+    if (window.kirokuAri()) document.documentElement.classList.add("kiroku");
+    else document.querySelectorAll('meta[name="theme-color"]').forEach(m => { m.content = m.media.includes("dark") ? "#8a2a1b" : "#c83822"; });
+  </script>
+</head>
 <body>
-  <main class="title-page">
-    <div class="hero">
-      <div class="hero-in">
-        <div class="hanko" aria-hidden="true">調</div>
-        <p class="brand">ちょらぼ</p>
-        <!-- ログイン（2026-11-16）。sync.js の GOOGLE_CLIENT_ID が入るまでは出ない -->
-        <a id="sokuryo-link" href="sokuryo/" style="position:absolute;top:10px;left:12px;z-index:2;font-size:.8rem;padding:4px 10px;border:1px solid currentColor;border-radius:999px;color:inherit;text-decoration:none;opacity:.85">測量士補</a>
-        <!-- 右上の角。ログインの下に「アプリとして追加」（2026-12-02、管理人）。中身は install.js が入れ、インストール済み・ホーム画面から開いたときは出ない -->
-        <div style="position:absolute;top:10px;right:12px;z-index:2;display:flex;flex-direction:column;align-items:flex-end;gap:6px">
-        <a id="acct-link" href="account.html" hidden style="font-size:.8rem;padding:4px 10px;border:1px solid currentColor;border-radius:999px;color:inherit;text-decoration:none;opacity:.85">ログイン</a>
-        <div id="install-app" hidden></div>
+  <!-- トップ（2026-12-28 作り直し）。見た目は top.css。
+       記録のある端末（html.kiroku）: 続きから・今日の復習が一番上。無い端末: アプリの紹介が一番上で、ブラウザで解く所は教材の下 -->
+  <header class="hd">
+    <a class="logo" href="./"><i aria-hidden="true">調</i>ちょらぼ</a>
+    <nav aria-label="ほかの入口">
+      <a id="sokuryo-link" href="sokuryo/">測量士補</a>
+      <!-- ログイン（2026-11-16）。sync.js の GOOGLE_CLIENT_ID が入るまでは出ない -->
+      <a id="acct-link" href="account.html" hidden>ログイン</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero n-only">
+      <div class="tx">
+        <h1><span class="kata">土地家屋調査士の過去問アプリ</span><span class="oo">22年分、<br>解説つき。</span></h1>
+        <p class="sub">択一 2,188 肢を ◯✕ で。<br>広告も課金もありません。</p>
+        <div class="store">
+          <a href="https://apps.apple.com/jp/app/id6846653284" target="_blank" rel="noopener" data-top="store:ios">App Store<small>iPhone・iPad</small></a>
+          <a href="https://play.google.com/store/apps/details?id=jp.cholabo.app" target="_blank" rel="noopener" data-top="store:android">Google Play<small>Android</small></a>
         </div>
-        <h1 class="wordmark">土地家屋調査士過去問</h1>
-        <p class="subtitle">無料・登録不要｜択一 2,188肢・記述・過去問PDF</p>
+        <a class="web" href="#toku" data-top="web">ブラウザで解く</a>
+      </div>
+      <!-- 解説の画面（.kai）は、その場所（.me）が画面に入ってから 1 回だけ出る -->
+      <div class="phone"><img src="img/top/solve.webp" alt="アプリで過去問を解いて、問題の下に解説が出た画面" loading="lazy"><img class="kai" src="img/top/exp.webp" alt="" loading="lazy"><i class="me"></i></div>
+    </section>
+
+    <!-- 解く。「続きから」は最後に使ったモード（年度順かテーマ別）の続き -->
+    <section id="toku" class="haba">
+      <h2 class="n-only">ブラウザで解く</h2>
+      <div class="tz k-only">
+        <button type="button" id="resume-btn" class="go hidden"><span id="resume-cap">続きから</span><b id="resume-label"></b></button>
+        <button type="button" id="start-review-btn" class="fuku"><span>今日の復習</span><b id="review-n">–</b></button>
+      </div>
+      <div class="dash k-only">
+        <p><b id="dash-done">–</b> / <span id="dash-total">2,188</span> 肢</p>
+        <div class="bar" aria-hidden="true"><i id="dash-bar"></i></div>
+        <p id="dash-sub">進捗を読み込み中...</p>
+      </div>
+      <div class="modes">
+        <button type="button" id="start-normal-btn"><b>年度順</b><span>令和8年〜平成17年</span></button>
+        <!-- テーマ別モード（2026-10-22）。結論パターンごとの代表 1 肢を登記の種類（民法は編）ごとに -->
+        <a id="start-tag-btn" href="tagmode.html"><b>厳選テーマ別</b><span>1,104 肢</span></a>
+        <!-- やさしい版（2026-11-10）。同じ 1,104 肢をやさしい言葉で読むだけのページ -->
+        <a id="start-yasashii-link" href="yasashii.html"><b>イージーモード</b><span>初学者向け</span></a>
+        <button type="button" id="start-timeattack-btn"><b>タイムアタック</b><span>5 分</span></button>
+      </div>
+      <!-- ホーム画面に追加（2026-12-02）。中身は install.js が入れ、追加済み・ホーム画面から開いたときは出ない -->
+      <div id="install-app" hidden></div>
+    </section>
+
+    <div class="appli k-only">
+      <span>アプリでも解けます</span>
+      <div>
+        <a href="https://apps.apple.com/jp/app/id6846653284" target="_blank" rel="noopener" data-top="store:ios">App Store</a>
+        <a href="https://play.google.com/store/apps/details?id=jp.cholabo.app" target="_blank" rel="noopener" data-top="store:android">Google Play</a>
+        <button type="button" id="utsusu-btn" hidden>記録を移す</button>
       </div>
     </div>
 
-    <div id="top-dash" class="dash">
-      <div class="dash-top">
-        <span class="dash-big" id="dash-done">–</span>
-        <span class="dash-cap">/ <span id="dash-total">2,188</span> 完了</span>
+    <!-- 教材。六法が一番上（2026-12-28 管理人）。条文・通達・判例（shiryo.html）は六法に入ったので、検索の入口としてフッターの文字リンクだけ残す -->
+    <nav id="hub" class="haba" aria-labelledby="hub-h">
+      <h2 id="hub-h">調べもの・記述・印刷</h2>
+      <div class="kz-g">
+        <!-- 調査士六法（試作版）。検索の言葉は roppo/#q= で渡す -->
+        <div class="rp">
+          <div>
+            <h3><a href="roppo/">調査士六法</a></h3>
+            <p>条文・先例・判例をまとめて検索（試作版）。</p>
+          </div>
+          <div>
+            <form id="roppo-form" action="roppo/" role="search">
+              <input type="search" name="q" placeholder="例：分筆" aria-label="調査士六法で検索する言葉" autocomplete="off" enterkeyhint="search">
+              <button type="submit">検索</button>
+            </form>
+            <p class="ai">Claude・ChatGPT・Gemini につなぐと、AI が条文や先例を番号つきで答えます。<br><a href="roppo/mcp.html">自分の AI につなぐ</a></p>
+          </div>
+        </div>
+        <!-- 過去問ダウンロード（H17〜R8）と印刷用の過去問集（mondai/gensen/） -->
+        <a class="t" href="mondai/"><div><h3>過去問 PDF</h3><p><span>問題・答案用紙・</span><span>模範解答を 22 年分。</span></p></div><img src="img/top/mondai.webp" alt="" loading="lazy"></a>
+        <a class="t" href="keisan/"><div><h3>座標計算</h3><p><span>電卓の使い方から応用まで。</span><span>13 パターン・39 問。</span></p></div><img class="zen" src="img/top/keisan.webp" alt="" loading="lazy"></a>
+        <a class="t" href="shinsei/"><div><h3>申請書ドリル</h3><p><span>基本の型 59 と過去問 42。</span><span>印刷して手で書けます。</span></p></div><img class="hidari" src="img/top/shinsei.webp" alt="" loading="lazy"></a>
+        <a class="t" href="douga/"><div><h3>動画</h3><p><span>座標計算の講義と、</span><span>聞き流し。</span></p></div><img class="yoko" src="img/top/douga.webp" alt="" loading="lazy"></a>
       </div>
-      <p class="dash-sub" id="dash-sub">進捗を読み込み中...</p>
-      <button type="button" id="utsusu-btn" hidden style="font:inherit;font-size:.86rem;color:inherit;background:none;border:0;padding:8px 0 0;text-decoration:underline;text-underline-offset:4px;cursor:pointer">この記録をアプリに移す ›</button>
-    </div>
-
-    <!-- 2026-10-22: 「過去問を解く」で開く形を試したが、タップが増えるので元の並びに戻した（管理人）。
-         「続きから」は最後に使ったモード（年度順かテーマ別）の続き -->
-    <div id="mode-select">
-      <button id="start-normal-btn" class="mode-btn normal-mode">年度順モード</button>
-      <button id="resume-btn" class="mode-btn resume-mode hidden">続きから</button>
-      <!-- テーマ別モード（2026-10-22）。結論パターンごとの代表 1 肢を登記の種類（民法は編）ごとに。入口は tagmode.html -->
-      <a id="start-tag-btn" class="mode-btn theme-mode" href="tagmode.html">厳選テーマ別モード</a>
-      <!-- やさしい版（2026-11-10 試作）。同じ 1,104 肢をやさしい言葉で読むだけのページ。ボタンにせず文字リンクで常に出す -->
-      <a id="start-yasashii-link" class="yasashii-link" href="yasashii.html">初学者向け：イージーモード<span aria-hidden="true">›</span></a>
-      <button id="start-review-btn" class="mode-btn review-mode">今日の復習</button>
-      <button id="start-timeattack-btn" class="mode-btn ta-mode">タイムアタック（5分）</button>
-    </div>
-
-    <!-- ハブ（案 2026-09-24）。択一の出題モードの下に、記述・読みもの・動画・データベースを同じ形の入口で並べる。
-         色は持たせず、群ごとに小見出し。準備中のものは薄く出して押せない -->
-    <nav id="hub" class="hub" aria-label="コンテンツ">
-      <!-- 2026-12-10: 質問 AI（テスト版）の終了にあわせ「お試し中」を外し、記述 → 読みもの・動画（4枚）→ 資料（2枚）の欠けなし 2 列に整理 -->
-      <section class="hub-group">
-        <h2 class="db-heading">記述</h2>
-        <div class="db-grid">
-          <a class="db-btn" href="shinsei/">
-            <span class="db-btn-mark" aria-hidden="true">申</span>
-            <span class="db-btn-name">申請書ドリル</span>
-            <span class="db-btn-sub">59型＋過去問42・印刷用も</span>
-          </a>
-          <!-- 座標計算（電卓の使い方・入門・応用編・ドリル）。生成は textbook/tools/keisan/export_app.py -->
-          <a class="db-btn" href="keisan/">
-            <span class="db-btn-mark" aria-hidden="true">算</span>
-            <span class="db-btn-name">座標計算</span>
-            <span class="db-btn-sub">13パターン・39問・印刷用も</span>
-          </a>
-        </div>
-      </section>
-      <section class="hub-group">
-        <h2 class="db-heading">読みもの・動画</h2>
-        <div class="db-grid">
-          <!-- 教科書（仮）は民法 総則だけお試し公開中。生成は build/kyokasho_app.py → app/kyokasho/ -->
-          <a class="db-btn" href="kyokasho/">
-            <span class="db-btn-mark" aria-hidden="true">教</span>
-            <span class="db-btn-name">教科書(仮)</span>
-            <span class="db-btn-sub">民法 総則・お試し</span>
-          </a>
-          <a class="db-btn" href="note/map.html">
-            <span class="db-btn-mark" aria-hidden="true">図</span>
-            <span class="db-btn-name">出題マップ</span>
-            <span class="db-btn-sub">問われ方×登記の種類</span>
-          </a>
-          <!-- 読みものは記事が 1 本なので、一覧（blog/）を挟まず記事へ直接（2026-11-13）。記事が増えたら blog/ に戻す -->
-          <a class="db-btn" href="blog/deru-jun/">
-            <span class="db-btn-mark" aria-hidden="true">読</span>
-            <span class="db-btn-name">出る順</span>
-            <span class="db-btn-sub">よく出る結論の順位</span>
-          </a>
-          <!-- 動画（2026-10-09 聞き流し、2026-12-23 座標計算の講義も）。一覧は build/gen_douga.js で作る -->
-          <a class="db-btn" href="douga/">
-            <span class="db-btn-mark" aria-hidden="true">映</span>
-            <span class="db-btn-name">動画</span>
-            <span class="db-btn-sub">座標計算・聞き流し</span>
-          </a>
-        </div>
-      </section>
-      <section class="hub-group">
-        <h2 class="db-heading">資料</h2>
-        <div class="db-grid">
-          <!-- 調査士六法（2026-12-25 公開・試作版）。作るのは roppo/build/pack_site.py（--app を付ける）。資料の欄は 3 つなので横いっぱいにする -->
-          <a class="db-btn" href="roppo/" style="grid-column:1/-1">
-            <span class="db-btn-mark" aria-hidden="true">六</span>
-            <span class="db-btn-name">調査士六法（試作版）</span>
-            <span class="db-btn-sub">条文・先例・判例をまとめて検索</span>
-          </a>
-          <!-- 過去問ダウンロード（2026-09-26 公開）。H17〜R8 の問題・答案用紙 PDF。2026-12-08 厳選テーマ別の印刷用 PDF（mondai/gensen/）も -->
-          <a class="db-btn" href="mondai/">
-            <span class="db-btn-mark" aria-hidden="true">刷</span>
-            <span class="db-btn-name">過去問 PDF</span>
-            <span class="db-btn-sub">22年分・印刷用過去問集</span>
-          </a>
-          <!-- 条文・通達等・判例の 3 つを 1 つに（2026-11-13）。入口は shiryo.html。件数は中身とずれるので書かない。
-               年度別の過去問（kakomon/）は検索から来る人の玄関なので、ボタンをやめてフッターの文字リンクに -->
-          <a class="db-btn" href="shiryo.html">
-            <span class="db-btn-mark" aria-hidden="true">法</span>
-            <span class="db-btn-name">条文・通達・判例</span>
-            <span class="db-btn-sub">解説の根拠の原文</span>
-          </a>
-        </div>
-      </section>
+      <div class="hoka">
+        <a href="note/map.html"><b>出題マップ・出る順</b><span>よく出る所の一覧</span></a>
+        <a href="kyokasho/"><b>教科書（仮）</b><span>民法 総則</span></a>
+      </div>
     </nav>
 
-    <!-- 更新情報。直した肢と日付だけを小さく。4 行ぶん見せて、あとはスクロール。
-         指摘をくれた人への返事も兼ねる。新しいものを上に足す（README「いまの状態」と同じ日付）。
+    <!-- 更新情報。新しいものを ul の先頭に足す。見せるのは 3 日分で、残りは「これまでの更新」。
          1 日 1 項目・スマホ幅で 2 行（40 字ほど）まで。同じ日の 2 回目の公開はその日の項目を書き直す（2026-10-22） -->
-    <section id="updates" class="updates" aria-label="更新情報">
-      <h2 class="updates-heading">更新</h2>
+    <section id="updates" class="updates haba" aria-label="更新情報">
+      <h2>更新</h2>
       <ul class="updates-list">
-        <li><time datetime="2026-12-28">12/28</time>過去問アプリの Android 版（<a href="https://play.google.com/store/apps/details?id=jp.cholabo.app" target="_blank" rel="noopener" style="color:inherit">Google Play</a>／<a href="https://apps.apple.com/jp/app/id6846653284" target="_blank" rel="noopener" style="color:inherit">App Store</a>）、六法を Gemini に対応・検索も修正</li>
+        <li><time datetime="2026-12-28">12/28</time>トップを作り直し、過去問アプリの Android 版（<a href="https://play.google.com/store/apps/details?id=jp.cholabo.app" target="_blank" rel="noopener">Google Play</a>）、六法を Gemini に対応</li>
         <li><time datetime="2026-12-27">12/27</time>スマホで横に崩れるページと、右にはみ出す表・図を修正</li>
         <li><time datetime="2026-12-26">12/26</time>調査士六法を Claude の公式の一覧から追加できるように、入口も大きく</li>
         <li><time datetime="2026-12-25">12/25</time>調査士六法を公開（AI にもつなげます）、記録を iPhone アプリへ移せるように</li>
@@ -212,24 +203,37 @@
         <li><time datetime="2026-09-13">9/13</time>解説を結論文＋根拠カードの形に。H18-2-イ・R6-4-エ を修正</li>
         <li><time datetime="2026-09-12">9/12</time>H18-15-オ・H26-6-オ の解説を修正</li>
       </ul>
+      <button type="button" class="motto" id="updates-more">これまでの更新</button>
     </section>
+  </main>
 
-    <footer>
-      <p>
-        <a href="https://x.com/ryota_totikao" target="_blank">@ryota_totikao</a>
-      </p>
-      <p><a href="kakomon/">年度別の過去問</a>　/　<a href="about.html">このサイトについて・免責事項</a>　/　<a href="privacy.html">アクセス解析とプライバシー</a></p>
-      <p style="text-align: left; line-height: 1.6; font-size: 0.8em; margin-top: 20px;">
+  <footer class="haba">
+    <div class="fl">
+      <a href="kakomon/">年度別の過去問</a>
+      <a href="shiryo.html">条文・通達・判例</a>
+      <a href="about.html">このサイトについて・免責事項</a>
+      <a href="privacy.html">アクセス解析とプライバシー</a>
+      <a href="https://x.com/ryota_totikao" target="_blank" rel="noopener">X @ryota_totikao</a>
+    </div>
+    <p>
         ちょらぼ（cholabo）は、土地家屋調査士試験の過去問を無料で解けるサイトです。平成17年度から令和8年度までの択一 2,188 肢に解説を付け、問題・答案用紙・模範解答の PDF も置いています。
       </p>
-      <p style="text-align: left; line-height: 1.6; font-size: 0.8em; margin-top: 20px;">
+      <p>
         出典：<a href="https://www.moj.go.jp/shikaku_saiyo_index5.html" rel="noopener">「土地家屋調査士試験」（法務省）</a>を加工して作成<br>
         肢ごとの◯✕に組み替えています。加工したのは当サイトであり、法務省が作成・公表したものではありません。<br>
         本サイトは個人の学習支援を目的とした非公式なものです。
       </p>
-    </footer>
-  </main>
+  </footer>
 
+  <script>
+    // 記録の無い端末では、解く所を教材の下へ移す。ログインの同期で記録が入ったら上へ戻す
+    function okikae() {
+      const ari = window.kirokuAri(), toku = document.getElementById("toku"), hub = document.getElementById("hub");
+      document.documentElement.classList.toggle("kiroku", ari);
+      if (ari) document.querySelector("main .hero").after(toku); else hub.after(toku);
+    }
+    okikae();
+  </script>
   <script src="common.js?v=1.10"></script>
   <script>
     // ログインの入口（2026-11-16）。引き継ぎコード（backup.html / restore.html）は同日に廃止（管理人。ログインで足りる）
@@ -238,7 +242,7 @@
       if (!S || !S.enabled || !a) return;
       const draw = () => { a.textContent = S.signedIn() ? "同期 ✓" : "ログイン"; a.title = S.signedIn() ? "ログイン中。ほかの端末と同期しています" : "ログインすると端末をまたいで続きから解けます"; };
       a.hidden = false; draw();
-      window.addEventListener("cholabo-sync", draw);
+      window.addEventListener("cholabo-sync", () => { draw(); if (window.kirokuAri() !== document.documentElement.classList.contains("kiroku")) { okikae(); updateTopProgress(); } });
     })();
     // 択一の記録をアプリに移す番号（2026-12-23）。窓の中身は utsusu.js（押したときに読む）。
     // false のあいだは入口を出さない。true にするのは、サーバー（/hikitsugi）と、番号を入れられる版のアプリが出てから。手元（localhost）と ?utsusu=1（公開前の確かめ・ストアの審査用）では出る
@@ -264,13 +268,15 @@
           const validQuestions = questions.filter(q => q.label);
           const p = summarizeProgress(validQuestions, loadLearningState());
           const pass = getPassCount();
-          document.getElementById("dash-done").textContent = n(p.completed);
           document.getElementById("dash-total").textContent = n(p.total);
           document.getElementById("dash-sub").textContent =
             `未回答 ${n(p.unanswered)} ・ 復習 ${n(p.review)}` + (pass > 0 ? ` ・ ${pass}周完了` : "");
+          showDone(p.completed, p.total);
           // 今日の復習の肢数（期限が来た復習対象とブックマーク）。規則は書かず数だけ見せる（2026-10-23）
           const due = todayReviewLabels(validQuestions, loadLearningState(), loadBookmarks()).length;
-          document.getElementById("start-review-btn").textContent = due > 0 ? `今日の復習 ${n(due)} 肢` : "今日の復習は完了";
+          const r = document.getElementById("review-n");
+          r.classList.toggle("owari", !due);
+          if (due > 0) r.innerHTML = `${n(due)}<em>肢</em>`; else r.textContent = "完了";
           updateResumeButton(validQuestions);
         })
         .catch(() => {
@@ -278,12 +284,58 @@
         });
     }
 
+    // 解いた数と棒。前にトップを開いたときより増えていれば、そこから今の数まで 1 回だけ伸ばす（2026-12-28）
+    let doneFrame = 0;
+    function showDone(now, total) {
+      const draw = v => {
+        document.getElementById("dash-done").textContent = v.toLocaleString("ja-JP");
+        document.getElementById("dash-bar").style.width = `${total ? v / total * 100 : 0}%`;
+      };
+      let before = now;
+      try {
+        const seen = localStorage.getItem("topDoneSeen");
+        if (seen !== null) before = Number(seen) || 0;
+        localStorage.setItem("topDoneSeen", String(now));
+      } catch { /* 覚えられなければ動かさない */ }
+      cancelAnimationFrame(doneFrame);
+      if (before >= now || matchMedia("(prefers-reduced-motion: reduce)").matches) return draw(now);
+      draw(before);
+      const start = performance.now() + 350;
+      (function step(t) {
+        const p = Math.min(1, Math.max(0, (t - start) / 700));
+        draw(Math.round(before + (now - before) * (1 - (1 - p) ** 3)));
+        if (p < 1) doneFrame = requestAnimationFrame(step);
+      })(performance.now());
+    }
+
+    // 端末の画面の解説。出る所が見えてから動かす
+    (function () {
+      const phone = document.querySelector(".phone");
+      if (!("IntersectionObserver" in window)) return phone.classList.add("mieta");
+      const io = new IntersectionObserver(es => {
+        if (!es.some(e => e.isIntersecting)) return;
+        phone.classList.add("mieta");
+        io.disconnect();
+      }, { rootMargin: "0px 0px -60px 0px" });
+      io.observe(phone.querySelector(".me"));
+    })();
+
+    // 「R5-8-ウ」を「令和5年 第8問 ウ」にする。形の違うものはそのまま
+    function yomi(label) {
+      const m = /^([HRＨＲ])(\d+)-(\d+)-(.+)$/.exec(label || "");
+      return m ? `${m[1] === "R" ? "令和" : "平成"}${m[2]}年 第${m[3]}問 ${m[4]}` : label;
+    }
+    function setResume(cap, label) {
+      document.getElementById("resume-cap").textContent = cap;
+      document.getElementById("resume-label").textContent = yomi(label);
+    }
+
     // 「続きから」は最後に使ったモードの続き。テーマ別で止まっていればそちら、それ以外は年度順
     function updateResumeButton(questions) {
       const button = document.getElementById("resume-btn");
       const tag = loadTagResume();
       if (localStorage.getItem("quizMode") === "tag" && tag) {
-        button.textContent = `続きから（テーマ別・${tag.label}）`;
+        setResume("続きから（テーマ別）", tag.label);
         resumeAction = () => startTagMode(tag.g, tag.label);
         button.classList.remove("hidden");
         return;
@@ -298,7 +350,7 @@
         const done = summarizeProgress(questions, loadLearningState()).unanswered === 0;
         if (done && questions.length) {
           restartLabel = getFirstLabel(questions);
-          button.textContent = "もう一周する";
+          setResume("もう一周する", restartLabel);
           resumeAction = () => startYearMode(restartLabel);
           button.classList.remove("hidden");
           return;
@@ -309,9 +361,7 @@
 
       // 一周し終えると先頭に巻き戻してあるので、そのときは次の周への入口として見せる
       const pass = getPassCount();
-      button.textContent = (pass > 0 && resumeLabel === getFirstLabel(questions))
-        ? `${pass + 1}周目をはじめる`
-        : `続きから（${resumeLabel}）`;
+      setResume((pass > 0 && resumeLabel === getFirstLabel(questions)) ? `${pass + 1}周目をはじめる` : "続きから", resumeLabel);
       resumeAction = () => startYearMode(resumeLabel);
       button.classList.remove("hidden");
     }
@@ -327,15 +377,27 @@
         }
       });
     });
-    document.querySelectorAll("#hub a.db-btn, #sokuryo-link").forEach(a => {
-      a.addEventListener("click", () => {
-        try {
-          const href = a.getAttribute("href") || "";
-          if (typeof window.gtag === "function") window.gtag("event", "top_click", { button: "hub:" + href });
-        } catch {
-          // 計測の失敗で画面を止めない
-        }
-      });
+    const keisoku = button => {
+      try {
+        if (typeof window.gtag === "function") window.gtag("event", "top_click", { button });
+      } catch {
+        // 計測の失敗で画面を止めない
+      }
+    };
+    document.querySelectorAll("#hub a, #sokuryo-link, footer .fl a").forEach(a => a.addEventListener("click", () => keisoku("hub:" + a.getAttribute("href"))));
+    document.querySelectorAll("[data-top]").forEach(a => a.addEventListener("click", () => keisoku(a.dataset.top)));
+
+    // 六法の検索。入れた言葉は計測に送らない
+    document.getElementById("roppo-form").addEventListener("submit", e => {
+      e.preventDefault();
+      const q = e.target.q.value.trim();
+      keisoku("hub:roppo/kensaku");
+      location.href = "roppo/" + (q ? "#" + new URLSearchParams({ q }) : "");
+    });
+
+    document.getElementById("updates-more").addEventListener("click", e => {
+      document.getElementById("updates").classList.add("zenbu");
+      e.target.remove();
     });
 
     document.getElementById("resume-btn").addEventListener("click", () => {
