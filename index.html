@@ -154,6 +154,7 @@
     <section id="updates" class="updates" aria-label="更新情報">
       <h2 class="updates-heading">更新</h2>
       <ul class="updates-list">
+        <li><time datetime="2026-12-28">12/28</time>過去問アプリの Android 版を公開（<a href="https://play.google.com/store/apps/details?id=jp.cholabo.app" target="_blank" rel="noopener" style="color:inherit">Google Play</a>／<a href="https://apps.apple.com/jp/app/id6846653284" target="_blank" rel="noopener" style="color:inherit">App Store</a>）</li>
         <li><time datetime="2026-12-27">12/27</time>スマホで横に崩れるページと、右にはみ出す表・図を修正</li>
         <li><time datetime="2026-12-26">12/26</time>調査士六法を Claude の公式の一覧から追加できるように、入口も大きく</li>
         <li><time datetime="2026-12-25">12/25</time>調査士六法を公開（AI にもつなげます）、記録を iPhone アプリへ移せるように</li>
@@ -249,7 +250,7 @@
       b.hidden = false;
       b.addEventListener("click", () => {
         if (window.Utsusu) return window.Utsusu.open();
-        const s = document.createElement("script"); s.src = "utsusu.js?v=1.0"; s.onload = () => window.Utsusu.open(); s.onerror = () => { s.remove(); alert("読み込めませんでした。通信を確かめてください。"); }; document.head.append(s);
+        const s = document.createElement("script"); s.src = "utsusu.js?v=1.1"; s.onload = () => window.Utsusu.open(); s.onerror = () => { s.remove(); alert("読み込めませんでした。通信を確かめてください。"); }; document.head.append(s);
       });
     })();
     let restartLabel = "";

@@ -21,6 +21,7 @@
   let endpoint = "https://cholabo-account.cholabo.workers.dev";
   try { endpoint = (localStorage.getItem("acct.endpoint") || endpoint).replace(/\/$/, ""); } catch (e) { /* そのまま */ }
   const STORE = "https://apps.apple.com/jp/app/id6846653284";
+  const PLAY = "https://play.google.com/store/apps/details?id=jp.cholabo.app";   // 2026-12-28 一般公開
   const CSS = `
 .utsusu{box-sizing:border-box;border:1px solid var(--line);border-radius:10px;padding:20px 18px;width:min(400px,calc(100vw - 32px));background:var(--surface);color:var(--ink);line-height:1.7;box-shadow:0 12px 40px rgba(0,0,0,.35)}
 .utsusu::backdrop{background:rgba(20,30,36,.5)}
@@ -30,7 +31,7 @@
 .utsusu .ut-lim{text-align:center;color:var(--muted);font-size:.8rem;margin:0 0 12px}
 .utsusu .ut-main{display:block;width:100%;padding:12px;font:inherit;font-size:1rem;border:0;border-radius:6px;background:var(--ink);color:var(--surface);cursor:pointer}
 .utsusu .ut-sub{font-size:.8rem;margin-top:12px}
-.utsusu .ut-foot{display:flex;justify-content:space-between;margin-top:14px}
+.utsusu .ut-foot{display:flex;justify-content:space-between;align-items:baseline;margin-top:14px;font-size:.88rem}
 .utsusu .ut-foot a,.utsusu .ut-foot button{font:inherit;font-size:.88rem;color:var(--ink);background:none;border:0;padding:6px 0;text-decoration:underline;text-underline-offset:4px;cursor:pointer}`;
   let box = null, last = null;   // last＝いま使える番号（窓を開き直しても、作り直さない）
 
@@ -46,7 +47,7 @@
     if (!box.open) box.showModal();
   }
   function draw(html) {
-    box.innerHTML = `<h2 id="ut-h">アプリに記録を移す</h2>${html}<div class="ut-foot"><a href="${STORE}" target="_blank" rel="noopener">アプリを入れる（iPhone）</a><button type="button" id="ut-x">とじる</button></div>`;
+    box.innerHTML = `<h2 id="ut-h">アプリに記録を移す</h2>${html}<div class="ut-foot"><span>アプリを入れる: <a href="${STORE}" target="_blank" rel="noopener">iPhone</a>　<a href="${PLAY}" target="_blank" rel="noopener">Android</a></span><button type="button" id="ut-x">とじる</button></div>`;
     document.getElementById("ut-x").addEventListener("click", () => box.close());
   }
   async function make(rows, n, key) {
