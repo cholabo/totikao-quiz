@@ -1,0 +1,26 @@
+/* スキンの売り場・使うページ・特商法の表 */
+.sk-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 28px}
+.sk-item,.sk-set{border-top:2px solid var(--ink);padding-top:14px}.sk-set{margin-top:40px}
+.sk-item h3,.sk-set h3{font-family:var(--font-display);font-size:20px;margin:12px 0 4px}.sk-set h3{margin-top:0}
+.sk-item p,.sk-set p{margin:0 0 6px}
+.sk-ne b{font-family:var(--font-display);font-size:22px}
+.sk-mihon{border:1px solid var(--line);border-radius:3px;background-color:var(--bg);color:var(--ink);padding:18px 16px}
+.sk-c{background:var(--surface);border:1px solid var(--line);border-radius:3px;padding:14px}
+.sk-mihon p{margin:0}.sk-k{color:var(--muted);font-size:12px}.sk-q{font-size:14px;line-height:1.75}
+.sk-b{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 0 8px}.sk-b span{border:1.5px solid var(--ink);border-radius:3px;text-align:center;font:600 20px/38px var(--font-display)}
+.sk-b span:first-child{border-color:var(--correct);background:var(--correct-soft);color:var(--correct)}
+.sk-mihon .sk-s{color:var(--correct);font-weight:700;font-size:14px}
+.sk-osu{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.sk-osu button,.sk-osu a.sk-kau,.sk-modosu button,.sk-narabi button,.sk-form button,.sk-kagi button{font:700 15px/1.4 var(--font-body);width:auto;min-height:46px;margin:0;padding:10px 16px;border-radius:3px;border:1.5px solid var(--ink);background:var(--surface);color:var(--ink);cursor:pointer;text-decoration:none;box-shadow:none}
+.sk-osu a.sk-kau,.sk-form button,.sk-narabi button[aria-pressed="true"],.sk-tamesu[aria-pressed="true"]{background:var(--btn-primary-bg)!important;color:var(--btn-primary-fg)!important}
+.sk-osu span.sk-kau{color:var(--muted);font-size:14px;padding:0 4px}
+.sk-modosu{position:sticky;bottom:12px;margin:24px 0 0;text-align:center;z-index:2}
+.sk-jun{padding-left:1.4em}.sk-jun li{margin:0 0 8px}
+.sk-narabi{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.sk-form{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.sk-form label{width:100%;font-weight:700}
+.sk-form input{flex:1 1 200px;min-width:0;min-height:46px;box-sizing:border-box;padding:8px 12px;font:16px/1.4 var(--font-body);letter-spacing:.06em;color:var(--ink);background:var(--surface);border:1.5px solid var(--ink);border-radius:3px}
+.sk-kagi{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.sk-kagi b{font-size:22px;letter-spacing:.06em}
+#sk-msg:empty{display:none}#sk-msg{font-weight:700}
+.sk-toku{width:100%;border-collapse:collapse}.sk-toku th,.sk-toku td{text-align:left;vertical-align:top;padding:12px 0;border-bottom:1px solid var(--line)}.sk-toku th{width:9.5em;padding-right:12px}
+[hidden]{display:none!important}
+@media(max-width:600px){.sk-list{grid-template-columns:minmax(0,1fr)}.sk-toku th,.sk-toku td{display:block;width:auto}.sk-toku th{border:0;padding:12px 0 0}.sk-toku td{padding:2px 0 12px}}

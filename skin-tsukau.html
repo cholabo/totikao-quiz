@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-C34PHRSJN4"></script>
+  <script>
+    // 支払いのあとは #k=合言葉 で開く。計測に合言葉が送られないように、先に読み取って URL から消す
+    (() => { const m = location.hash.match(/^#k=([0-9A-Za-z-]+)/); if (m) { window.skinWord = m[1]; history.replaceState(null, "", location.pathname); } })();
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag("js", new Date());
+    gtag("config", "G-C34PHRSJN4");
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>スキンを使う｜ちょらぼ</title>
+  <meta name="description" content="買ったスキンを使うページです。合言葉を入れると、画面の配色を選べます。">
+  <link rel="canonical" href="https://cholabo.jp/skin-tsukau.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ちょらぼ">
+  <meta property="og:title" content="スキンを使う｜ちょらぼ">
+  <meta property="og:description" content="買ったスキンを使うページです。合言葉を入れると、画面の配色を選べます。">
+  <meta property="og:url" content="https://cholabo.jp/skin-tsukau.html">
+  <meta property="og:image" content="https://cholabo.jp/ogimage.png">
+  <meta property="og:locale" content="ja_JP">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://cholabo.jp/ogimage.png">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#151412" media="(prefers-color-scheme: dark)">
+  <link rel="stylesheet" href="style.css?v=11.0">
+  <link rel="stylesheet" href="skin.css?v=1.0">
+  <link rel="stylesheet" href="skin-page.css?v=1.0">
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <script src="skin.js?v=1.0"></script>
+</head>
+<body>
+  <main class="seo-page privacy-page">
+    <nav class="breadcrumbs" aria-label="パンくずリスト">
+      <ol>
+        <li><a href="index.html">トップ</a></li>
+        <li><a href="skin.html">画面のスキン</a></li>
+        <li aria-current="page">スキンを使う</li>
+      </ol>
+    </nav>
+
+    <header class="seo-header">
+      <h1>スキンを使う</h1>
+      <p>買ったときの合言葉を入れると、画面の配色を選べるようになります。</p>
+    </header>
+
+    <section id="sk-kagi" hidden>
+      <h2>お買い上げありがとうございます</h2>
+      <p>この端末では、もう使えます。別の端末で使うときのために、合言葉を控えておいてください。</p>
+      <p class="sk-kagi"><b id="sk-word"></b><button type="button" id="sk-copy">コピー</button></p>
+    </section>
+
+    <section id="sk-erabu" hidden>
+      <h2>配色を選ぶ</h2>
+      <div id="sk-narabi" class="sk-narabi" role="group" aria-label="配色"></div>
+      <p>選んだ配色は、この端末のこのブラウザに保存します。</p>
+    </section>
+
+    <section>
+      <h2>合言葉を入れる</h2>
+      <form id="sk-form" class="sk-form">
+        <label for="sk-in">合言葉</label>
+        <input id="sk-in" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX-XXXX">
+        <button type="submit">使えるようにする</button>
+      </form>
+      <p id="sk-msg" role="status"></p>
+      <p>ホーム画面に置いたちょらぼとブラウザでは、保存する場所が別になることがあります。色が変わらないときは、使うほうでこのページを開いて、合言葉を入れてください。</p>
+      <p>合言葉をなくしたとき、うまくいかないときは、<a href="mailto:ryota.totikaoku@gmail.com">ryota.totikaoku@gmail.com</a> へご連絡ください。</p>
+    </section>
+
+    <div class="seo-cta-row">
+      <a class="seo-secondary-link" href="skin.html">スキンの種類を見る</a>
+      <a class="seo-secondary-link" href="index.html">過去問アプリのトップへ</a>
+    </div>
+    <script>
+      (() => {
+        const $ = id => document.getElementById(id), msg = $("sk-msg");
+        function erabu() {
+          const own = Skin.own(), now = Skin.now(); $("sk-erabu").hidden = !own.length;
+          $("sk-narabi").replaceChildren(...[["", "元の配色"], ...Skin.LIST.filter(s => own.includes(s[0]))].map(([id, name]) => {
+            const b = document.createElement("button"); b.type = "button"; b.textContent = name; b.setAttribute("aria-pressed", now === id);
+            b.onclick = () => { Skin.use(id); erabu(); }; return b;
+          }));
+        }
+        async function ireru(word, bought) {
+          const ids = await Skin.unlock(word);
+          if (ids === null) { msg.textContent = "このブラウザでは保存できませんでした。プライベートブラウズを切って、もう一度お試しください。"; if (bought) mise(word); return; }
+          if (!ids.length) { msg.textContent = "合言葉が違うようです。もう一度確かめてください。"; return; }
+          if (!ids.includes(Skin.now())) Skin.use(ids[0]);
+          msg.textContent = "使えるようになりました。"; if (bought) mise(word); erabu();
+        }
+        const mise = w => { $("sk-word").textContent = w; $("sk-kagi").hidden = false; };
+        $("sk-copy").onclick = async () => { try { await navigator.clipboard.writeText($("sk-word").textContent); $("sk-copy").textContent = "コピーしました"; } catch { $("sk-copy").textContent = "長押しでコピーしてください"; } };
+        $("sk-form").onsubmit = e => { e.preventDefault(); ireru($("sk-in").value, false); };
+        erabu(); if (window.skinWord) ireru(window.skinWord, true);
+      })();
+    </script>
+
+    <footer class="seo-footer">
+      <p>本サイトは個人の学習支援を目的とした非公式サイトであり、法務省その他の公的機関とは関係ありません。
+      運営者・出典・免責事項は<a href="about.html">このサイトについて</a>をご覧ください。</p>
+    </footer>
+  </main>
+  <script src="site-nav.js" defer></script>
+</body>
+</html>
